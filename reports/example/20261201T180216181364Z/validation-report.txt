@@ -1,0 +1,16 @@
+Validation Report
+Conforms: False
+Results (2):
+Constraint Violation in DatatypeConstraintComponent (http://www.w3.org/ns/shacl#DatatypeConstraintComponent):
+	Severity: sh:Violation
+	Source Shape: [ sh:datatype rdf:langString ; sh:message Literal("A form must have at least one written representation expressed as a language-tagged string. A phonetic representation alone is insufficient to satisfy this requirement.") ; sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Written Representation") ; sh:path ontolex:writtenRep ; sh:severity sh:Violation ]
+	Focus Node: :catForm
+	Value Node: Literal("cat")
+	Result Path: ontolex:writtenRep
+	Message: A form must have at least one written representation expressed as a language-tagged string. A phonetic representation alone is insufficient to satisfy this requirement.
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:description Literal("A lexical sense should refer to an ontological resource.") ; sh:message Literal("No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.") ; sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Reference Existence") ; sh:path [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ] ; sh:severity sh:Warning ]
+	Focus Node: :catSense
+	Result Path: [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ]
+	Message: No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.

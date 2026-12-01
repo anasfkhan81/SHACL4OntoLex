@@ -1,0 +1,20 @@
+@prefix : <https://example.org/test/> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+:cat a ontolex:LexicalEntry ;
+    rdfs:label "cat"@en ;
+    ontolex:canonicalForm :catForm ;
+    ontolex:sense :catSense .
+
+:catForm a ontolex:Form ;
+    ontolex:writtenRep "cat" .
+
+:catSense a ontolex:LexicalSense .
+
+:dog a ontolex:LexicalEntry ;
+    rdfs:label "dog"@en ;
+    ontolex:canonicalForm :dogForm .
+
+:dogForm a ontolex:Form ;
+    ontolex:writtenRep "dog"@en .

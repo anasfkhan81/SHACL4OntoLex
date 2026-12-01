@@ -1,0 +1,28 @@
+{
+    "dataset": "C:\\Users\\ANASFAHADASLAMKHAN\\Github\\SHACL4OntoLex\\datasets\\example.ttl",
+    "dataset_sha256": "25138d8311741b0eb0b2525991cd6a384e7b8bcdcfdd0770fd6c9c9121fd595a",
+    "shapes": "C:\\Users\\ANASFAHADASLAMKHAN\\Github\\SHACL4OntoLex\\shapes\\ontolex-shapes.ttl",
+    "shapes_sha256": "56624ea4bcf7a03482aee672f77d013aba0c7b01e7d0093809c1460497a10a3f",
+    "validation_date_utc": "2026-12-01T18:02:16.181364+00:00",
+    "inference": "none",
+    "allow_warnings": false,
+    "allow_infos": false,
+    "conforms": false,
+    "rdf_triples": 12,
+    "explicit_lexical_entries": 2,
+    "explicit_forms": 2,
+    "explicit_senses": 1,
+    "explicit_lexical_concepts": 0,
+    "explicit_lexicons": 0,
+    "validation_results": 2,
+    "violations": 1,
+    "warnings": 1,
+    "infos": 0,
+    "distinct_focus_nodes": 2,
+    "loading_seconds": 0.005,
+    "validation_seconds": 0.008,
+    "software_versions": {
+        "rdflib": "7.6.0",
+        "pyshacl": "0.40.2"
+    }
+}
