@@ -1,0 +1,573 @@
+@base <https://example.org/shacl4ontolex/> .
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix synsem: <http://www.w3.org/ns/lemon/synsem#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix decomp: <http://www.w3.org/ns/lemon/decomp#> .
+@prefix vartrans: <http://www.w3.org/ns/lemon/vartrans#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+# Markdown lines 92-124
+<LexicalEntryShape> a sh:NodeShape ;
+    sh:targetClass ontolex:LexicalEntry ;
+    sh:property [
+        sh:name "Lexical Forms" ;
+        sh:description "A lexical entry must be associated with at least one lexical form, either directly via lexicalForm or via canonicalForm or otherForm." ;
+        sh:path [ sh:alternativePath (
+            ontolex:lexicalForm ontolex:canonicalForm ontolex:otherForm
+        ) ] ;
+        sh:class ontolex:Form ;
+        sh:nodeKind sh:BlankNodeOrIRI ;
+        sh:minCount 1 ;
+        sh:severity sh:Violation ;
+    ] ;
+    sh:property [
+        sh:name "Canonical Form" ;
+        sh:description "A lexical entry may be associated with at most one canonical form." ;
+        sh:path ontolex:canonicalForm ;
+        sh:class ontolex:Form ;
+        sh:nodeKind sh:BlankNodeOrIRI ;
+        sh:maxCount 1 ;
+        sh:severity sh:Violation ;
+    ] ;
+    sh:property [
+        sh:name "Part of Speech" ;
+        sh:description "A lexical entry should not be associated with more than one part of speech." ;
+        sh:path lexinfo:partOfSpeech ;
+        sh:maxCount 1 ;
+        sh:severity sh:Warning ;
+    ] .
+
+# Markdown lines 168-218
+<FormShape> a sh:NodeShape ;
+    sh:targetClass ontolex:Form ;
+    sh:property [
+        sh:name "Written Representation" ;
+        sh:path ontolex:writtenRep ;
+        sh:datatype rdf:langString ;
+        sh:minCount 1 ;
+        sh:message "A form must have at least one written representation expressed as a language-tagged string. A phonetic representation alone is insufficient to satisfy this requirement." ;
+        sh:severity sh:Violation ;
+    ] ;
+    sh:property [
+        sh:name "Phonetic Representation" ;
+        sh:path ontolex:phoneticRep ;
+        sh:datatype rdf:langString ;
+        sh:severity sh:Violation ;
+    ] ;
+    sh:property [
+        sh:name "Representation" ;
+        sh:path ontolex:representation ;
+        sh:datatype rdf:langString ;
+        sh:severity sh:Violation ;
+    ] .
+
+# Extension of the shape defined in section 3.1
+<LexicalEntryShape>
+    sh:property [
+        sh:name "Morphological Pattern" ;
+        sh:path ontolex:morphologicalPattern ;
+        sh:nodeKind sh:BlankNodeOrIRI ;
+        sh:severity sh:Violation ;
+    ] ;
+    sh:property [
+        sh:name "Morphological Pattern Cardinality" ;
+        sh:path ontolex:morphologicalPattern ;
+        sh:maxCount 1 ;
+        sh:severity sh:Warning ;
+    ] .
+
+<CanonicalFormLabelShape> a sh:NodeShape ;
+    sh:targetSubjectsOf ontolex:canonicalForm ;
+    sh:property [
+        sh:name "Lexical Entry Label" ;
+        sh:path rdfs:label ;
+        sh:minCount 1 ;
+        sh:severity sh:Warning ;
+    ] .
+
+# Markdown lines 260-283
+<LexicalEntryShape>
+    sh:property [
+        sh:name "Denotes" ;
+        sh:description "Relates a lexical entry to an ontological resource that represents its meaning." ;
+        sh:path ontolex:denotes ;
+        sh:nodeKind sh:BlankNodeOrIRI ;
+        sh:message "The value of ontolex:denotes must be an IRI or a blank node, not a literal." ;
+        sh:severity sh:Violation ;
+    ] .
+
+<IsDenotedByShape> a sh:NodeShape ;
+    sh:targetSubjectsOf ontolex:isDenotedBy ;
+    sh:property [
+        sh:name "Is Denoted By" ;
+        sh:description "Relates an ontological resource to a lexical entry that denotes it." ;
+        sh:path ontolex:isDenotedBy ;
+        sh:class ontolex:LexicalEntry ;
+        sh:nodeKind sh:BlankNodeOrIRI ;
+        sh:message "The value of ontolex:isDenotedBy must be a lexical entry." ;
+        sh:severity sh:Violation ;
+    ] .
+
+# Markdown lines 328-394
+<LexicalSenseShape> a sh:NodeShape ;
+    sh:targetClass ontolex:LexicalSense ;
+    sh:property [
+        sh:name "Associated Lexical Entry" ;
+        sh:description "Each lexical sense must be associated with exactly one lexical entry." ;
+        sh:path [ sh:alternativePath (
+            ontolex:isSenseOf
+            [ sh:inversePath ontolex:sense ]
+        ) ] ;
+        sh:class ontolex:LexicalEntry ;
+        sh:nodeKind sh:BlankNodeOrIRI ;
+        sh:minCount 1 ;
+        sh:maxCount 1 ;
+        sh:message "A lexical sense must be associated with exactly one lexical entry, either through isSenseOf or through the inverse of sense." ;
+        sh:severity sh:Violation ;
+    ] ;
+    sh:property [
+        sh:name "Reference Existence" ;
+        sh:description "A lexical sense should refer to an ontological resource." ;
+        sh:path [ sh:alternativePath (
+            ontolex:reference
+            [ sh:inversePath ontolex:isReferenceOf ]
+        ) ] ;
+        sh:minCount 1 ;
+        sh:message "No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources." ;
+        sh:severity sh:Warning ;
+    ] ;
+    sh:property [
+        sh:name "Reference Cardinality and Node Kind" ;
+        sh:path [ sh:alternativePath (
+            ontolex:reference
+            [ sh:inversePath ontolex:isReferenceOf ]
+        ) ] ;
+        sh:maxCount 1 ;
+        sh:nodeKind sh:BlankNodeOrIRI ;
+        sh:message "A lexical sense must not refer to more than one ontological resource, and its reference must not be a literal." ;
+        sh:severity sh:Violation ;
+    ] .
+
+<LexicalEntryShape>
+    sh:property [
+        sh:name "Lexical Sense" ;
+        sh:description "The sense property relates a lexical entry to one of its lexical senses." ;
+        sh:path ontolex:sense ;
+        sh:class ontolex:LexicalSense ;
+        sh:nodeKind sh:BlankNodeOrIRI ;
+        sh:message "The value of ontolex:sense must be a lexical sense." ;
+        sh:severity sh:Violation ;
+    ] .
+
+<IsReferenceOfShape> a sh:NodeShape ;
+    sh:targetSubjectsOf ontolex:isReferenceOf ;
+    sh:property [
+        sh:name "Is Reference Of" ;
+        sh:path ontolex:isReferenceOf ;
+        sh:nodeKind sh:BlankNodeOrIRI ;
+        sh:or (
+            [ sh:class ontolex:LexicalSense ]
+            [ sh:class synsem:OntoMap ]
+        ) ;
+        sh:message "The value of ontolex:isReferenceOf must be either a lexical sense or an ontological mapping." ;
+        sh:severity sh:Violation ;
+    ] .
+
+# Markdown lines 433-449
+<LexicalSenseShape>
+    sh:property [
+        sh:name "Usage" ;
+        sh:description """
+            Relates a lexical sense to a resource
+            describing usage conditions or pragmatic
+            implications associated with that sense.
+        """ ;
+        sh:path ontolex:usage ;
+        sh:nodeKind sh:BlankNodeOrIRI ;
+        sh:message """
+            The value of ontolex:usage must be an
+            RDF resource (an IRI or a blank node),
+            not a literal.
+        """ ;
+        sh:severity sh:Violation ;
+    ] .
+
+# Markdown lines 517-573
+<LexicalEntryShape>
+    sh:property [
+        sh:name "Evokes" ;
+        sh:description "Relates a lexical entry to a lexical concept that it evokes." ;
+        sh:path ontolex:evokes ;
+        sh:class ontolex:LexicalConcept ;
+        sh:nodeKind sh:BlankNodeOrIRI ;
+        sh:message "The value of ontolex:evokes must be a lexical concept." ;
+        sh:severity sh:Violation ;
+    ] .
+
+<LexicalSenseShape>
+    sh:property [
+        sh:name "Is Lexicalized Sense Of" ;
+        sh:path ontolex:isLexicalizedSenseOf ;
+        sh:class ontolex:LexicalConcept ;
+        sh:nodeKind sh:BlankNodeOrIRI ;
+        sh:message "The value of ontolex:isLexicalizedSenseOf must be a lexical concept." ;
+        sh:severity sh:Violation ;
+    ] .
+
+<LexicalConceptShape> a sh:NodeShape ;
+    sh:targetClass ontolex:LexicalConcept ;
+    sh:property [
+        sh:name "Is Evoked By" ;
+        sh:path ontolex:isEvokedBy ;
+        sh:class ontolex:LexicalEntry ;
+        sh:nodeKind sh:BlankNodeOrIRI ;
+        sh:message "The value of ontolex:isEvokedBy must be a lexical entry." ;
+        sh:severity sh:Violation ;
+    ] ;
+    sh:property [
+        sh:name "Lexicalized Sense" ;
+        sh:path ontolex:lexicalizedSense ;
+        sh:class ontolex:LexicalSense ;
+        sh:nodeKind sh:BlankNodeOrIRI ;
+        sh:message "The value of ontolex:lexicalizedSense must be a lexical sense." ;
+        sh:severity sh:Violation ;
+    ] ;
+    sh:property [
+        sh:name "Is Concept Of" ;
+        sh:path ontolex:isConceptOf ;
+        sh:nodeKind sh:BlankNodeOrIRI ;
+        sh:message "The value of ontolex:isConceptOf must be an RDF resource, not a literal." ;
+        sh:severity sh:Violation ;
+    ] .
+
+<ConceptPropertyShape> a sh:NodeShape ;
+    sh:targetSubjectsOf ontolex:concept ;
+    sh:property [
+        sh:name "Concept" ;
+        sh:path ontolex:concept ;
+        sh:class ontolex:LexicalConcept ;
+        sh:nodeKind sh:BlankNodeOrIRI ;
+        sh:message "The value of ontolex:concept must be a lexical concept." ;
+        sh:severity sh:Violation ;
+    ] .
+
+# Markdown lines 583-593
+<ConceptSetShape> a sh:NodeShape ;
+    sh:targetClass ontolex:ConceptSet ;
+    sh:property [
+        sh:name "Concept Set Membership" ;
+        sh:description "A concept set must contain at least one lexical concept." ;
+        sh:path [ sh:inversePath skos:inScheme ] ;
+        sh:qualifiedValueShape [ sh:class ontolex:LexicalConcept ] ;
+        sh:qualifiedMinCount 1 ;
+        sh:message "A concept set must contain at least one lexical concept linked to it through skos:inScheme." ;
+        sh:severity sh:Violation ;
+    ] .
+
+# Markdown lines 632-652
+<LexicalEntryShape>
+    sh:property [
+        sh:name "Syntactic Behaviour" ;
+        sh:path synsem:synBehavior ;
+        sh:class synsem:SyntacticFrame ;
+        sh:nodeKind sh:BlankNodeOrIRI ;
+        sh:severity sh:Violation ;
+    ] .
+
+<SyntacticFrameShape> a sh:NodeShape ;
+    sh:targetClass synsem:SyntacticFrame ;
+    sh:property [
+        sh:name "Syntactic Argument" ;
+        sh:path synsem:synArg ;
+        sh:class synsem:SyntacticArgument ;
+        sh:nodeKind sh:BlankNodeOrIRI ;
+        sh:severity sh:Violation ;
+    ] .
+
+# Markdown lines 660-706
+<OntoCorrespondenceShape> a sh:PropertyShape ;
+    sh:name "Ontological Correspondence" ;
+    sh:path [ sh:alternativePath (
+        synsem:ontoCorrespondence synsem:isA
+        synsem:subjOfProp synsem:objOfProp
+    ) ] ;
+    sh:class synsem:SyntacticArgument ;
+    sh:nodeKind sh:BlankNodeOrIRI ;
+    sh:severity sh:Violation .
+
+<LexicalSenseShape>
+    sh:property <OntoCorrespondenceShape> .
+
+<OntoMapShape> a sh:NodeShape ;
+    sh:targetClass synsem:OntoMap ;
+    sh:property <OntoCorrespondenceShape> ;
+    sh:property [
+        sh:name "Ontology Mapping" ;
+        sh:path synsem:ontoMapping ;
+        sh:class ontolex:LexicalSense ;
+        sh:nodeKind sh:BlankNodeOrIRI ;
+        sh:severity sh:Violation ;
+    ] ;
+    sh:property [
+        sh:name "Ontology Mapping Cardinality" ;
+        sh:path synsem:ontoMapping ;
+        sh:maxCount 1 ;
+        sh:severity sh:Warning ;
+    ] ;
+    sh:property [
+        sh:name "Ontological Reference" ;
+        sh:path [ sh:alternativePath (
+            ontolex:reference [ sh:inversePath ontolex:isReferenceOf ]
+        ) ] ;
+        sh:nodeKind sh:BlankNodeOrIRI ;
+        sh:maxCount 1 ;
+        sh:severity sh:Violation ;
+    ] .
+
+<SyntacticArgumentShape> a sh:NodeShape ;
+    sh:targetClass synsem:SyntacticArgument ;
+    sh:property [
+        sh:name "Syntactic Marker" ;
+        sh:path synsem:marker ;
+        sh:nodeKind sh:BlankNodeOrIRI ;
+        sh:severity sh:Violation ;
+    ] .
+
+# Markdown lines 714-735
+<OntoMapShape>
+    sh:property [
+        sh:name "Ontology Submapping" ;
+        sh:path synsem:submap ;
+        sh:class synsem:OntoMap ;
+        sh:nodeKind sh:BlankNodeOrIRI ;
+        sh:severity sh:Violation ;
+    ] .
+
+<SyntacticArgumentShape>
+    sh:property [
+        sh:name "Optional Argument" ;
+        sh:path synsem:optional ;
+        sh:datatype xsd:boolean ;
+        sh:severity sh:Violation ;
+    ] ;
+    sh:property [
+        sh:name "Optional Argument Cardinality" ;
+        sh:path synsem:optional ;
+        sh:maxCount 1 ;
+        sh:severity sh:Warning ;
+    ] .
+
+# Markdown lines 743-752
+<LexicalSenseShape>
+    sh:property [
+        sh:name "Semantic Conditions" ;
+        sh:path [ sh:alternativePath (
+            synsem:condition synsem:propertyDomain synsem:propertyRange
+        ) ] ;
+        sh:nodeKind sh:BlankNodeOrIRI ;
+        sh:message "Semantic conditions must be represented by RDF resources, not literals." ;
+        sh:severity sh:Violation ;
+    ] .
+
+# Markdown lines 780-789
+<LexicalEntryShape>
+    sh:property [
+        sh:path decomp:subterm ;
+        sh:class ontolex:LexicalEntry ;
+        sh:severity sh:Violation ;
+        sh:message "A subterm must be a lexical entry." ;
+    ] ;
+    sh:property <ConstituentPropertyShape> .
+
+# Markdown lines 797-811
+<ConstituentPropertyShape> a sh:PropertyShape ;
+    sh:path decomp:constituent ;
+    sh:class decomp:Component ;
+    sh:severity sh:Violation ;
+    sh:message "A constituent must be a component." .
+
+<ComponentShape> a sh:NodeShape ;
+    sh:targetClass decomp:Component ;
+    sh:property <ConstituentPropertyShape> ;
+    sh:property [
+        sh:path decomp:correspondsTo ;
+        sh:nodeKind sh:BlankNodeOrIRI ;
+        sh:severity sh:Violation ;
+        sh:message "A corresponding resource must not be a literal." ;
+    ] .
+
+# Markdown lines 842-916
+<LexicalEntryShape>
+    sh:property [
+        sh:path vartrans:lexicalRel ;
+        sh:class ontolex:LexicalEntry ;
+        sh:severity sh:Violation ;
+        sh:message "A lexical relation must point to a lexical entry." ;
+    ] .
+
+<LexicalSenseShape>
+    sh:property [
+        sh:path [ sh:alternativePath (vartrans:senseRel vartrans:translation) ] ;
+        sh:class ontolex:LexicalSense ;
+        sh:severity sh:Violation ;
+        sh:message "A sense relation or translation must point to a lexical sense." ;
+    ] .
+
+<LexicalConceptShape>
+    sh:property [
+        sh:path vartrans:conceptRel ;
+        sh:class ontolex:LexicalConcept ;
+        sh:severity sh:Violation ;
+        sh:message "A conceptual relation must point to a lexical concept." ;
+    ] .
+
+<LexicoSemanticRelationShape> a sh:NodeShape ;
+    sh:targetClass vartrans:LexicoSemanticRelation, vartrans:LexicalRelation,
+        vartrans:SenseRelation, vartrans:ConceptualRelation,
+        vartrans:TerminologicalRelation, vartrans:Translation ;
+    sh:property [
+        sh:path [ sh:alternativePath (vartrans:relates vartrans:source vartrans:target) ] ;
+        sh:minCount 2 ;
+        sh:maxCount 2 ;
+        sh:or ( [ sh:class ontolex:LexicalEntry ]
+                [ sh:class ontolex:LexicalSense ]
+                [ sh:class ontolex:LexicalConcept ] ) ;
+        sh:severity sh:Violation ;
+        sh:message "A lexico-semantic relation must relate exactly two lexical entries, senses or concepts." ;
+    ] ;
+    sh:property [
+        sh:path vartrans:category ;
+        sh:nodeKind sh:BlankNodeOrIRI ;
+        sh:severity sh:Violation ;
+        sh:message "A relation category must be an RDF resource." ;
+    ] .
+
+<LexicalRelationShape> a sh:NodeShape ;
+    sh:targetClass vartrans:LexicalRelation ;
+    sh:property [
+        sh:path [ sh:alternativePath (vartrans:relates vartrans:source vartrans:target) ] ;
+        sh:class ontolex:LexicalEntry ;
+        sh:severity sh:Violation ;
+        sh:message "A lexical relation must relate lexical entries." ;
+    ] .
+
+<SenseRelationShape> a sh:NodeShape ;
+    sh:targetClass vartrans:SenseRelation, vartrans:TerminologicalRelation, vartrans:Translation ;
+    sh:property [
+        sh:path [ sh:alternativePath (vartrans:relates vartrans:source vartrans:target) ] ;
+        sh:class ontolex:LexicalSense ;
+        sh:severity sh:Violation ;
+        sh:message "A sense relation must relate lexical senses." ;
+    ] .
+
+<ConceptualRelationShape> a sh:NodeShape ;
+    sh:targetClass vartrans:ConceptualRelation ;
+    sh:property [
+        sh:path [ sh:alternativePath (vartrans:relates vartrans:source vartrans:target) ] ;
+        sh:class ontolex:LexicalConcept ;
+        sh:severity sh:Violation ;
+        sh:message "A conceptual relation must relate lexical concepts." ;
+    ] .
+
+# Markdown lines 934-940
+<LexicalEntryShape>
+    sh:property [
+        sh:path vartrans:translatableAs ;
+        sh:class ontolex:LexicalEntry ;
+        sh:severity sh:Violation ;
+        sh:message "The target of translatableAs must be a lexical entry." ;
+    ] .
+
+# Markdown lines 948-955
+<TranslationSetShape> a sh:NodeShape ;
+    sh:targetClass vartrans:TranslationSet ;
+    sh:property [
+        sh:path vartrans:trans ;
+        sh:class vartrans:Translation ;
+        sh:severity sh:Violation ;
+        sh:message "A translation set must contain translations." ;
+    ] .
+
+# Markdown lines 976-979
+
+
+# Markdown lines 991-1016
+<LexiconShape> a sh:NodeShape ;
+    sh:targetClass lime:Lexicon ;
+    sh:property [ sh:path lime:entry ; sh:minCount 1 ; sh:severity sh:Warning ;
+        sh:message "A lexicon should contain at least one lexical entry." ] ;
+    sh:property [ sh:path lime:entry ; sh:class ontolex:LexicalEntry ; sh:severity sh:Violation ;
+        sh:message "Lexicon members must be lexical entries." ] ;
+    sh:property [ sh:path lime:language ; sh:minCount 1 ; sh:maxCount 1 ; sh:severity sh:Violation ;
+        sh:message "A lexicon must specify exactly one language." ] ;
+    sh:property <LanguagePropertyShape>, <LexicalEntriesCountShape> ;
+    sh:property [ sh:path lime:linguisticCatalog ; sh:nodeKind sh:BlankNodeOrIRI ; sh:severity sh:Violation ;
+        sh:message "A linguistic catalogue must be an RDF resource." ] .
+
+<LanguagePropertyShape> a sh:PropertyShape ;
+    sh:path lime:language ;
+    sh:or ( [ sh:datatype xsd:language ] [ sh:datatype xsd:string ] ) ;
+    sh:severity sh:Violation ;
+    sh:message "A language must be an xsd:language or xsd:string literal." .
+
+<LexicalEntriesCountShape> a sh:PropertyShape ;
+    sh:path lime:lexicalEntries ; sh:datatype xsd:integer ; sh:minInclusive 0 ;
+    sh:severity sh:Violation ; sh:message "The number of lexical entries must be a non-negative integer." .
+
+<LexicalEntryShape> sh:property <LanguagePropertyShape> ;
+    sh:property [ sh:path lime:language ; sh:maxCount 1 ; sh:severity sh:Warning ;
+        sh:message "A lexical entry should specify at most one language." ] .
+<ConceptSetShape> sh:property <LanguagePropertyShape> .
+
+# Markdown lines 1024-1034
+<LexicalizationSetShape> a sh:NodeShape ;
+    sh:targetClass lime:LexicalizationSet ;
+    sh:property <ReferenceDatasetShape>, <LexiconDatasetShape>, <LanguagePropertyShape> ;
+    sh:property [ sh:path lime:lexicalizationModel ; sh:nodeKind sh:BlankNodeOrIRI ; sh:severity sh:Violation ;
+        sh:message "A lexicalization model must be an RDF resource." ] .
+<ReferenceDatasetShape> a sh:PropertyShape ;
+    sh:path lime:referenceDataset ; sh:nodeKind sh:BlankNodeOrIRI ; sh:severity sh:Violation ;
+    sh:message "A reference dataset must be an RDF resource." .
+<LexiconDatasetShape> a sh:PropertyShape ;
+    sh:path lime:lexiconDataset ; sh:class lime:Lexicon ; sh:severity sh:Violation ;
+    sh:message "A lexicon dataset must be a lexicon." .
+
+# Markdown lines 1042-1049
+<PartitionPropertyShape> a sh:PropertyShape ;
+    sh:path lime:partition ; sh:or ( [ sh:class lime:LexicalizationSet ] [ sh:class lime:LexicalLinkset ] ) ;
+    sh:severity sh:Violation ; sh:message "A partition must be a lexicalization set or lexical linkset." .
+<ResourceTypePropertyShape> a sh:PropertyShape ;
+    sh:path lime:resourceType ; sh:nodeKind sh:BlankNodeOrIRI ; sh:severity sh:Violation ;
+    sh:message "A resource type must be an RDF resource." .
+<LexicalizationSetShape> sh:property <PartitionPropertyShape>, <ResourceTypePropertyShape> .
+<LexicalLinksetShape> sh:property <PartitionPropertyShape>, <ResourceTypePropertyShape> .
+
+# Markdown lines 1057-1064
+<LexicalLinksetShape> a sh:NodeShape ;
+    sh:targetClass lime:LexicalLinkset ;
+    sh:property <ReferenceDatasetShape>, <ConceptualDatasetShape> .
+<ConceptualDatasetShape> a sh:PropertyShape ;
+    sh:path lime:conceptualDataset ; sh:class ontolex:ConceptSet ; sh:severity sh:Violation ;
+    sh:message "A conceptual dataset must be a concept set." .
+<ConceptSetShape> sh:property [ sh:path lime:concepts ; sh:datatype xsd:integer ; sh:minInclusive 0 ;
+    sh:severity sh:Violation ; sh:message "The number of concepts must be a non-negative integer." ] .
+
+# Markdown lines 1072-1074
+<ConceptualizationSetShape> a sh:NodeShape ;
+    sh:targetClass lime:ConceptualizationSet ;
+    sh:property <LexiconDatasetShape>, <ConceptualDatasetShape> .
+
+# Markdown lines 1082-1089
+<LexicalStatisticsShape> a sh:NodeShape ;
+    sh:targetClass lime:LexicalizationSet, lime:LexicalLinkset, lime:ConceptualizationSet ;
+    sh:property [ sh:path [ sh:alternativePath ( lime:lexicalEntries lime:references lime:lexicalizations lime:concepts lime:links lime:conceptualizations ) ] ;
+        sh:datatype xsd:integer ; sh:minInclusive 0 ; sh:severity sh:Violation ;
+        sh:message "Lexical statistics expressed as counts must be non-negative integers." ] ;
+    sh:property [ sh:path [ sh:alternativePath ( lime:avgNumOfLexicalizations lime:avgNumOfLinks lime:percentage lime:avgAmbiguity lime:avgSynonymy ) ] ;
+        sh:datatype xsd:decimal ; sh:minInclusive 0 ; sh:severity sh:Violation ;
+        sh:message "Lexical statistics expressed as decimals must be non-negative decimals." ] .
