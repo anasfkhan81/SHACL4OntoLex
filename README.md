@@ -1,5 +1,104 @@
 # SHACL4OntoLex
 
+## Table of contents
+
+**Quick start:** [Installation](#6-getting-started) · [Run the validator](#76-using-the-research-validation-script-recommended) · [Run the tests](#104-running-all-the-tests) · [New contributor tasks](#19-suggested-starting-tasks-for-new-contributors)
+
+- [1. Introduction](#1-introduction)
+- [2. Background: RDF, OWL, OntoLex and SHACL](#2-background-rdf-owl-ontolex-and-shacl)
+  - [2.1 RDF](#21-rdf)
+  - [2.2 OntoLex-lemon](#22-ontolex-lemon)
+  - [2.3 OWL and automated reasoning](#23-owl-and-automated-reasoning)
+  - [2.4 SHACL](#24-shacl)
+- [3. Our approach to validation](#3-our-approach-to-validation)
+  - [3.1 Sources of constraints](#31-sources-of-constraints)
+  - [3.2 General design principles](#32-general-design-principles)
+  - [3.3 Errors and warnings](#33-errors-and-warnings)
+  - [3.4 Validation without inference](#34-validation-without-inference)
+  - [3.5 Property domains](#35-property-domains)
+- [4. Scope of the current shapes](#4-scope-of-the-current-shapes)
+  - [4.1 OntoLex Core](#41-ontolex-core)
+  - [4.2 Synsem](#42-synsem)
+  - [4.3 Decomp](#43-decomp)
+  - [4.4 Vartrans](#44-vartrans)
+  - [4.5 LIME](#45-lime)
+  - [4.6 Linguistic descriptions and exclusions](#46-linguistic-descriptions-and-exclusions)
+- [5. Repository structure](#5-repository-structure)
+  - [Important files](#important-files)
+- [6. Getting started](#6-getting-started)
+  - [6.1 Required software](#61-required-software)
+  - [6.2 Opening a terminal](#62-opening-a-terminal)
+  - [6.3 Downloading the repository](#63-downloading-the-repository)
+  - [6.4 Creating a Python virtual environment](#64-creating-a-python-virtual-environment)
+  - [6.5 Activating the virtual environment](#65-activating-the-virtual-environment)
+  - [6.6 Installing the required packages](#66-installing-the-required-packages)
+- [7. Validating an OntoLex dataset](#7-validating-an-ontolex-dataset)
+  - [7.1 Creating a small example dataset](#71-creating-a-small-example-dataset)
+  - [7.2 Running SHACL validation](#72-running-shacl-validation)
+  - [7.3 Introducing a deliberate error](#73-introducing-a-deliberate-error)
+  - [7.4 Validating another dataset](#74-validating-another-dataset)
+  - [7.5 Saving validation reports](#75-saving-validation-reports)
+  - [7.6 Using the research validation script (recommended)](#76-using-the-research-validation-script-recommended)
+  - [7.7 Validating your own datasets](#77-validating-your-own-datasets)
+  - [7.8 Output files and how to use them](#78-output-files-and-how-to-use-them)
+  - [7.9 Optional validation settings](#79-optional-validation-settings)
+  - [7.10 Reproducibility and responsible data handling](#710-reproducibility-and-responsible-data-handling)
+- [8. Understanding a validation report](#8-understanding-a-validation-report)
+  - [8.1 Multiple violations for a single value](#81-multiple-violations-for-a-single-value)
+  - [8.2 Interpreting warnings](#82-interpreting-warnings)
+- [9. Understanding the SHACL shapes](#9-understanding-the-shacl-shapes)
+  - [9.1 Frequently used constraint components](#91-frequently-used-constraint-components)
+  - [9.2 Alternative property paths](#92-alternative-property-paths)
+- [10. The automated test suite](#10-the-automated-test-suite)
+  - [10.1 Why automated testing is important](#101-why-automated-testing-is-important)
+  - [10.2 Positive and negative tests](#102-positive-and-negative-tests)
+  - [10.3 Organisation of the tests](#103-organisation-of-the-tests)
+  - [10.4 Running all the tests](#104-running-all-the-tests)
+  - [10.5 Running tests for an individual module](#105-running-tests-for-an-individual-module)
+  - [10.6 Running an individual test](#106-running-an-individual-test)
+  - [10.7 Investigating failed tests](#107-investigating-failed-tests)
+- [11. How the tests are implemented](#11-how-the-tests-are-implemented)
+  - [11.1 Test cases](#111-test-cases)
+  - [11.2 Shared RDF examples](#112-shared-rdf-examples)
+  - [11.3 Parametrised tests](#113-parametrised-tests)
+  - [11.4 Validation procedure](#114-validation-procedure)
+  - [11.5 Passing a negative test](#115-passing-a-negative-test)
+- [12. Preliminary structural checks](#12-preliminary-structural-checks)
+  - [File existence](#file-existence)
+  - [Turtle syntax](#turtle-syntax)
+  - [Meta-SHACL validation](#meta-shacl-validation)
+- [13. Automated testing on GitHub](#13-automated-testing-on-github)
+- [14. Current development status](#14-current-development-status)
+- [15. Next research task: constraint coverage audit](#15-next-research-task-constraint-coverage-audit)
+  - [15.1 Why coverage matters](#151-why-coverage-matters)
+  - [15.2 Proposed audit methodology](#152-proposed-audit-methodology)
+  - [15.3 Proposed audit outputs](#153-proposed-audit-outputs)
+  - [15.4 Limitations of automated coverage measurement](#154-limitations-of-automated-coverage-measurement)
+- [16. Future research task: evaluation using real-world datasets](#16-future-research-task-evaluation-using-real-world-datasets)
+  - [16.1 Selecting datasets](#161-selecting-datasets)
+  - [16.2 Recording information about each dataset](#162-recording-information-about-each-dataset)
+  - [16.3 Analysing validation results](#163-analysing-validation-results)
+- [17. Comparison with other OntoLex validation approaches](#17-comparison-with-other-ontolex-validation-approaches)
+- [18. Contributing to the project](#18-contributing-to-the-project)
+  - [18.1 Before modifying the shapes](#181-before-modifying-the-shapes)
+  - [18.2 Adding tests](#182-adding-tests)
+  - [18.3 Using Git](#183-using-git)
+  - [18.4 Good development practices](#184-good-development-practices)
+- [19. Suggested starting tasks for new contributors](#19-suggested-starting-tasks-for-new-contributors)
+  - [Task 1: Familiarisation](#task-1-familiarisation)
+  - [Task 2: Installation](#task-2-installation)
+  - [Task 3: Practical validation](#task-3-practical-validation)
+  - [Task 4: Understanding the tests](#task-4-understanding-the-tests)
+  - [Task 5: Empirical evaluation (ready to begin)](#task-5-empirical-evaluation-ready-to-begin)
+  - [Task 6: Constraint coverage audit (deferred)](#task-6-constraint-coverage-audit-deferred)
+- [20. Glossary](#20-glossary)
+- [21. References and further reading](#21-references-and-further-reading)
+  - [Semantic Web standards](#semantic-web-standards)
+  - [Linguistic linked data](#linguistic-linked-data)
+  - [Software documentation](#software-documentation)
+- [22. License](#22-license)
+- [23. Project status](#23-project-status)
+
 ## 1. Introduction
 
 SHACL4OntoLex is a research project concerned with the validation of linguistic linked data represented using the OntoLex-lemon model.
@@ -337,6 +436,14 @@ SHACL4OntoLex/
 |   |-- test_vartrans.py
 |   `-- test_lime.py
 |
+|-- scripts/
+|   `-- validate_dataset.py
+|
+|-- datasets/
+|   `-- example.ttl
+|
+|-- reports/ (generated locally)
+|
 |-- legacy/
 |   |-- ontolex-shapes-original.ttl
 |   `-- test_lex.ttl
@@ -354,6 +461,9 @@ SHACL4OntoLex/
 | `docs/SHACL4OntoLex.md` | Detailed discussion and justification of the shapes |
 | `tests/` | Automated tests for the shapes |
 | `requirements.txt` | Python packages required to run the tests |
+| `scripts/validate_dataset.py` | Reusable dataset validation and reporting pipeline |
+| `datasets/example.ttl` | Demonstration dataset with deliberate problems |
+| `reports/` | Locally generated experiment outputs |
 | `legacy/` | Earlier material retained for historical reference |
 | `.github/workflows/` | Configuration for automated testing on GitHub |
 | `.gitignore` | Specifies temporary and local files that Git should ignore |
@@ -361,7 +471,7 @@ SHACL4OntoLex/
 
 The detailed documentation follows the section numbering of the OntoLex Community Report. Some of its explanations are currently written in Italian.
 
-The repository will be extended with additional directories for the coverage audit and empirical evaluation.
+The repository also includes a dataset validation script and a demonstration dataset. The coverage audit remains planned.
 
 ## 6. Getting started
 
@@ -593,6 +703,76 @@ pyshacl -s shapes/ontolex-shapes.ttl -i none -f turtle -o validation-report.ttl 
 ```
 
 RDF validation reports are particularly useful for research because they can be analysed automatically.
+
+### 7.6 Using the research validation script (recommended)
+
+The repository includes `scripts/validate_dataset.py`, which runs pySHACL and saves structured reports automatically. No Python programming is required.
+
+From the repository root, activate the virtual environment (Section 6) and run:
+
+```bash
+python scripts/validate_dataset.py datasets/example.ttl
+```
+
+Unlike the manually created `example.ttl` in Section 7.1, the supplied `datasets/example.ttl` deliberately contains two problems: a written representation without a language tag and a lexical sense without a reference. The demonstration run produced one violation and one warning, affecting two resources. Non-conformance is therefore expected.
+
+### 7.7 Validating your own datasets
+
+Download an RDF file, place it in `datasets/`, and use its actual filename. For example, if you have downloaded a file named `my-lexicon.ttl`, run:
+
+```bash
+python scripts/validate_dataset.py datasets/my-lexicon.ttl
+```
+
+The filename above is illustrative: the file must exist before running the command. If you see `Dataset not found`, check the filename and directory. On Windows use `Get-ChildItem datasets`; on macOS/Linux use `ls datasets`.
+
+The script accepts local RDF graphs. Common formats are detected from file extensions; if necessary specify the format explicitly, for example `--format xml` for RDF/XML or `--format nt` for N-Triples. Remote SPARQL endpoints and selection of individual named graphs are not currently supported.
+
+### 7.8 Output files and how to use them
+
+Each run normally creates a timestamped directory under `reports/<dataset-name>/`. Open this directory in your file manager (on Windows, `Invoke-Item reports`).
+
+| File | Purpose |
+| --- | --- |
+| `validation-report.txt` | Human-readable report; start here to understand individual problems |
+| `validation-report.ttl` | RDF validation report for programmatic analysis or SPARQL |
+| `results.csv` | Individual validation results, including focus node, value, path, source shape, component and message |
+| `summary.csv` | Counts grouped by severity, source shape, constraint component and path, with distinct focus-node counts |
+| `metadata.json` | Dataset and shapes paths, SHA-256 checksums, software versions, inference settings, counts and timings |
+
+Open the CSV files in Excel or another spreadsheet application. If all columns appear in one column, import the file using a comma delimiter and UTF-8 encoding.
+
+Start with `summary.csv` to identify recurring issues, then filter `results.csv` to examine individual examples. Consult the text report and the detailed methodological documentation before deciding whether a result indicates a genuine linguistic problem.
+
+Identifiers beginning with `_:` are RDF blank nodes. Anonymous shapes and complex property paths may appear as long identifiers rather than readable names. For instance, the missing-reference warning uses an alternative path involving `ontolex:reference` and the inverse of `ontolex:isReferenceOf`. Consult the RDF or text report to interpret these identifiers. Improving their presentation remains a future task.
+
+Do not add distinct-focus-node counts across groups to calculate a dataset-wide total: the same resource may occur in multiple groups. Use the overall count in `metadata.json` instead. Explicit class counts in that file do not automatically include instances of subclasses. Nested report details, where present, may also contribute to result counts.
+
+### 7.9 Optional validation settings
+
+Display all available options:
+
+```bash
+python scripts/validate_dataset.py --help
+```
+
+Run the supplied example with RDFS inference:
+
+```bash
+python scripts/validate_dataset.py datasets/example.ttl --inference rdfs
+```
+
+The default is `none`; other supported settings are `owlrl` and `both`. No separate ontology file is loaded by the script. Inference therefore depends on the information available to the validator, and does not automatically load the OntoLex ontologies.
+
+Use `--shapes PATH` to select another shapes file, `--output DIRECTORY` to choose an output directory, and `--format FORMAT` to specify the RDF input format. Use a fresh output directory for each experiment to avoid overwriting reports.
+
+### 7.10 Reproducibility and responsible data handling
+
+The metadata records SHA-256 checksums (digital fingerprints) of the input and shapes files, together with the versions of RDFLib and pySHACL. Retain the original input files and record their source, licence, download date and any preprocessing separately. Checksums identify file contents but do not replace this provenance information.
+
+The default Git ignore rules are intended to exclude local datasets (except the demonstration file) and generated reports. Check `git status` before committing and do not upload third-party datasets or reports without checking their licences and any confidentiality requirements.
+
+The pipeline has been demonstrated on the small supplied example. Its behaviour and performance on large or heterogeneous real-world datasets remain to be evaluated. It loads the graph into memory, and its reporting may be slow for very large numbers of results.
 
 ## 8. Understanding a validation report
 
@@ -1026,7 +1206,9 @@ However, the project is not yet complete.
 | Consolidation of shapes into one Turtle file | Completed |
 | Preliminary structural tests | Passed |
 | Controlled behavioural tests | Passed locally |
-| Systematic constraint coverage audit | Planned |
+| Dataset validation and CSV reporting pipeline | Demonstration passed |
+| Reproducibility metadata | Implemented; not independently inspected |
+| Systematic constraint coverage audit | Deferred; planned |
 | Refactoring of shared test infrastructure | Planned |
 | Validation of real-world datasets | Planned |
 | Comparison with other OntoLex validators | Planned |
@@ -1130,7 +1312,7 @@ The audit methodology must address these issues before reporting formal coverage
 
 ## 16. Future research task: evaluation using real-world datasets
 
-Once the controlled test suite has been audited, the next major task will be to validate existing linguistic linked data resources.
+Exploratory validation of existing linguistic linked data resources can begin now using the pipeline in Section 7. The coverage audit is deferred and should be completed before making claims about comprehensive test coverage.
 
 The objective is to investigate how the shapes behave when applied to RDF datasets developed by different researchers and institutions.
 
@@ -1315,10 +1497,9 @@ Researchers joining the project are encouraged to proceed in the following order
 
 ### Task 3: Practical validation
 
-- Create the small example lexicon described in Section 7 of this README.
-- Validate it using pySHACL.
-- Introduce deliberate errors.
-- Examine the resulting validation reports.
+- Run the supplied demonstration dataset using the script in Section 7.6.
+- Open the generated CSV and text reports and identify the expected warning and violation.
+- Optionally create the separate minimal example in Section 7.1 and experiment with pySHACL directly.
 
 ### Task 4: Understanding the tests
 
@@ -1328,20 +1509,20 @@ Researchers joining the project are encouraged to proceed in the following order
 - Run individual tests.
 - Experiment with an additional test case on a separate development branch.
 
-### Task 5: Constraint coverage audit
+### Task 5: Empirical evaluation (ready to begin)
+
+- Identify suitable OntoLex datasets.
+- Record information about the datasets.
+- Run the validator.
+- Analyse and classify the results.
+
+### Task 6: Constraint coverage audit (deferred)
 
 - Examine the current shapes graph.
 - Develop an inventory of constraints.
 - Investigate how validation reports can be collected automatically.
 - Identify potential gaps in the existing tests.
 - Document the findings.
-
-### Task 6: Empirical evaluation
-
-- Identify suitable OntoLex datasets.
-- Record information about the datasets.
-- Run the validator.
-- Analyse and classify the results.
 
 These tasks are intended to provide a gradual introduction to the project, including both its linguistic and technical aspects.
 
