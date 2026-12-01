@@ -1,0 +1,1662 @@
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+[] a sh:ValidationReport ;
+    sh:conforms false ;
+    sh:result [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#चाबी_entry> ;
+            sh:resultMessage "Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#चाबी_entry>->rdfs:label" ;
+            sh:resultPath rdfs:label ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb26aa2c513faab5f19c992249d0af488489dec1d50170b874f7fc6e2f4fd836648 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#बरमा_entry> ;
+            sh:resultMessage "Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#बरमा_entry>->rdfs:label" ;
+            sh:resultPath rdfs:label ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb26aa2c513faab5f19c992249d0af488489dec1d50170b874f7fc6e2f4fd836648 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#बासन_sense> ;
+            sh:resultMessage "No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources." ;
+            sh:resultPath _:cb1a72600e74421ae55208c3ac7265394951e5092bcc2695611ff44d08d5b12ac18 ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb2fab774811fdf104d83389f7757a198b04ea3f2cbdabe077f7f828a386ee8e094 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#अँग्रेज़_sense> ;
+            sh:resultMessage "No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources." ;
+            sh:resultPath _:cb1a72600e74421ae55208c3ac7265394951e5092bcc2695611ff44d08d5b12ac18 ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb2fab774811fdf104d83389f7757a198b04ea3f2cbdabe077f7f828a386ee8e094 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#कोचवान_sense> ;
+            sh:resultMessage "No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources." ;
+            sh:resultPath _:cb1a72600e74421ae55208c3ac7265394951e5092bcc2695611ff44d08d5b12ac18 ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb2fab774811fdf104d83389f7757a198b04ea3f2cbdabe077f7f828a386ee8e094 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#कलापट्टी_sense_1> ;
+            sh:resultMessage "No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources." ;
+            sh:resultPath _:cb1a72600e74421ae55208c3ac7265394951e5092bcc2695611ff44d08d5b12ac18 ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb2fab774811fdf104d83389f7757a198b04ea3f2cbdabe077f7f828a386ee8e094 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#पुलिस_sense> ;
+            sh:resultMessage "No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources." ;
+            sh:resultPath _:cb1a72600e74421ae55208c3ac7265394951e5092bcc2695611ff44d08d5b12ac18 ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb2fab774811fdf104d83389f7757a198b04ea3f2cbdabe077f7f828a386ee8e094 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#कुनिया_sense> ;
+            sh:resultMessage "No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources." ;
+            sh:resultPath _:cb1a72600e74421ae55208c3ac7265394951e5092bcc2695611ff44d08d5b12ac18 ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb2fab774811fdf104d83389f7757a198b04ea3f2cbdabe077f7f828a386ee8e094 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#आया_sense> ;
+            sh:resultMessage "No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources." ;
+            sh:resultPath _:cb1a72600e74421ae55208c3ac7265394951e5092bcc2695611ff44d08d5b12ac18 ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb2fab774811fdf104d83389f7757a198b04ea3f2cbdabe077f7f828a386ee8e094 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#तूसदान_entry> ;
+            sh:resultMessage "Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#तूसदान_entry>->rdfs:label" ;
+            sh:resultPath rdfs:label ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb26aa2c513faab5f19c992249d0af488489dec1d50170b874f7fc6e2f4fd836648 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#तंबाकू_sense> ;
+            sh:resultMessage "No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources." ;
+            sh:resultPath _:cb1a72600e74421ae55208c3ac7265394951e5092bcc2695611ff44d08d5b12ac18 ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb2fab774811fdf104d83389f7757a198b04ea3f2cbdabe077f7f828a386ee8e094 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#आलपीन_sense_2> ;
+            sh:resultMessage "No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources." ;
+            sh:resultPath _:cb1a72600e74421ae55208c3ac7265394951e5092bcc2695611ff44d08d5b12ac18 ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb2fab774811fdf104d83389f7757a198b04ea3f2cbdabe077f7f828a386ee8e094 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#मारतौल_entry> ;
+            sh:resultMessage "Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#मारतौल_entry>->rdfs:label" ;
+            sh:resultPath rdfs:label ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb26aa2c513faab5f19c992249d0af488489dec1d50170b874f7fc6e2f4fd836648 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#जुआरी_sense> ;
+            sh:resultMessage "No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources." ;
+            sh:resultPath _:cb1a72600e74421ae55208c3ac7265394951e5092bcc2695611ff44d08d5b12ac18 ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb2fab774811fdf104d83389f7757a198b04ea3f2cbdabe077f7f828a386ee8e094 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#फ़रमा_entry> ;
+            sh:resultMessage "Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#फ़रमा_entry>->rdfs:label" ;
+            sh:resultPath rdfs:label ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb26aa2c513faab5f19c992249d0af488489dec1d50170b874f7fc6e2f4fd836648 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#सालसा_sense> ;
+            sh:resultMessage "No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources." ;
+            sh:resultPath _:cb1a72600e74421ae55208c3ac7265394951e5092bcc2695611ff44d08d5b12ac18 ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb2fab774811fdf104d83389f7757a198b04ea3f2cbdabe077f7f828a386ee8e094 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#मिस्तरी_entry> ;
+            sh:resultMessage "Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#मिस्तरी_entry>->rdfs:label" ;
+            sh:resultPath rdfs:label ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb26aa2c513faab5f19c992249d0af488489dec1d50170b874f7fc6e2f4fd836648 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#मरमर_sense> ;
+            sh:resultMessage "No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources." ;
+            sh:resultPath _:cb1a72600e74421ae55208c3ac7265394951e5092bcc2695611ff44d08d5b12ac18 ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb2fab774811fdf104d83389f7757a198b04ea3f2cbdabe077f7f828a386ee8e094 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#जंगला_sense_1> ;
+            sh:resultMessage "No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources." ;
+            sh:resultPath _:cb1a72600e74421ae55208c3ac7265394951e5092bcc2695611ff44d08d5b12ac18 ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb2fab774811fdf104d83389f7757a198b04ea3f2cbdabe077f7f828a386ee8e094 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#भाप_sense_2> ;
+            sh:resultMessage "No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources." ;
+            sh:resultPath _:cb1a72600e74421ae55208c3ac7265394951e5092bcc2695611ff44d08d5b12ac18 ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb2fab774811fdf104d83389f7757a198b04ea3f2cbdabe077f7f828a386ee8e094 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#मस्तूल_sense> ;
+            sh:resultMessage "No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources." ;
+            sh:resultPath _:cb1a72600e74421ae55208c3ac7265394951e5092bcc2695611ff44d08d5b12ac18 ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb2fab774811fdf104d83389f7757a198b04ea3f2cbdabe077f7f828a386ee8e094 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#किराँची_sense_1> ;
+            sh:resultMessage "No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources." ;
+            sh:resultPath _:cb1a72600e74421ae55208c3ac7265394951e5092bcc2695611ff44d08d5b12ac18 ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb2fab774811fdf104d83389f7757a198b04ea3f2cbdabe077f7f828a386ee8e094 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#काज_sense> ;
+            sh:resultMessage "No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources." ;
+            sh:resultPath _:cb1a72600e74421ae55208c3ac7265394951e5092bcc2695611ff44d08d5b12ac18 ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb2fab774811fdf104d83389f7757a198b04ea3f2cbdabe077f7f828a386ee8e094 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#चाबी_sense> ;
+            sh:resultMessage "No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources." ;
+            sh:resultPath _:cb1a72600e74421ae55208c3ac7265394951e5092bcc2695611ff44d08d5b12ac18 ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb2fab774811fdf104d83389f7757a198b04ea3f2cbdabe077f7f828a386ee8e094 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#जंगला_sense_2> ;
+            sh:resultMessage "No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources." ;
+            sh:resultPath _:cb1a72600e74421ae55208c3ac7265394951e5092bcc2695611ff44d08d5b12ac18 ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb2fab774811fdf104d83389f7757a198b04ea3f2cbdabe077f7f828a386ee8e094 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#अचार_entry> ;
+            sh:resultMessage "Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#अचार_entry>->rdfs:label" ;
+            sh:resultPath rdfs:label ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb26aa2c513faab5f19c992249d0af488489dec1d50170b874f7fc6e2f4fd836648 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#गोभी_sense_1> ;
+            sh:resultMessage "No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources." ;
+            sh:resultPath _:cb1a72600e74421ae55208c3ac7265394951e5092bcc2695611ff44d08d5b12ac18 ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb2fab774811fdf104d83389f7757a198b04ea3f2cbdabe077f7f828a386ee8e094 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#पाव-रोटी_entry> ;
+            sh:resultMessage "Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#पाव-रोटी_entry>->rdfs:label" ;
+            sh:resultPath rdfs:label ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb26aa2c513faab5f19c992249d0af488489dec1d50170b874f7fc6e2f4fd836648 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#अंग्रेज़_entry> ;
+            sh:resultMessage "Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#अंग्रेज़_entry>->rdfs:label" ;
+            sh:resultPath rdfs:label ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb26aa2c513faab5f19c992249d0af488489dec1d50170b874f7fc6e2f4fd836648 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#अस्तबल_entry> ;
+            sh:resultMessage "Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#अस्तबल_entry>->rdfs:label" ;
+            sh:resultPath rdfs:label ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb26aa2c513faab5f19c992249d0af488489dec1d50170b874f7fc6e2f4fd836648 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#तंबूरा_entry> ;
+            sh:resultMessage "Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#तंबूरा_entry>->rdfs:label" ;
+            sh:resultPath rdfs:label ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb26aa2c513faab5f19c992249d0af488489dec1d50170b874f7fc6e2f4fd836648 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#आलपीन_sense_1> ;
+            sh:resultMessage "No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources." ;
+            sh:resultPath _:cb1a72600e74421ae55208c3ac7265394951e5092bcc2695611ff44d08d5b12ac18 ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb2fab774811fdf104d83389f7757a198b04ea3f2cbdabe077f7f828a386ee8e094 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#क़मीज़_sense> ;
+            sh:resultMessage "No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources." ;
+            sh:resultPath _:cb1a72600e74421ae55208c3ac7265394951e5092bcc2695611ff44d08d5b12ac18 ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb2fab774811fdf104d83389f7757a198b04ea3f2cbdabe077f7f828a386ee8e094 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#फ़ालतू_entry> ;
+            sh:resultMessage "Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#फ़ालतू_entry>->rdfs:label" ;
+            sh:resultPath rdfs:label ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb26aa2c513faab5f19c992249d0af488489dec1d50170b874f7fc6e2f4fd836648 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#गिरजा_sense_2> ;
+            sh:resultMessage "No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources." ;
+            sh:resultPath _:cb1a72600e74421ae55208c3ac7265394951e5092bcc2695611ff44d08d5b12ac18 ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb2fab774811fdf104d83389f7757a198b04ea3f2cbdabe077f7f828a386ee8e094 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#तंबाकू_entry> ;
+            sh:resultMessage "Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#तंबाकू_entry>->rdfs:label" ;
+            sh:resultPath rdfs:label ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb26aa2c513faab5f19c992249d0af488489dec1d50170b874f7fc6e2f4fd836648 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#फ़ीता_sense_2> ;
+            sh:resultMessage "No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources." ;
+            sh:resultPath _:cb1a72600e74421ae55208c3ac7265394951e5092bcc2695611ff44d08d5b12ac18 ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb2fab774811fdf104d83389f7757a198b04ea3f2cbdabe077f7f828a386ee8e094 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#गोदाम_entry> ;
+            sh:resultMessage "Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#गोदाम_entry>->rdfs:label" ;
+            sh:resultPath rdfs:label ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb26aa2c513faab5f19c992249d0af488489dec1d50170b874f7fc6e2f4fd836648 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#कंपू_sense_4> ;
+            sh:resultMessage "No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources." ;
+            sh:resultPath _:cb1a72600e74421ae55208c3ac7265394951e5092bcc2695611ff44d08d5b12ac18 ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb2fab774811fdf104d83389f7757a198b04ea3f2cbdabe077f7f828a386ee8e094 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#अलमारी_entry> ;
+            sh:resultMessage "Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#अलमारी_entry>->rdfs:label" ;
+            sh:resultPath rdfs:label ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb26aa2c513faab5f19c992249d0af488489dec1d50170b874f7fc6e2f4fd836648 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#कंडीलिया_entry> ;
+            sh:resultMessage "Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#कंडीलिया_entry>->rdfs:label" ;
+            sh:resultPath rdfs:label ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb26aa2c513faab5f19c992249d0af488489dec1d50170b874f7fc6e2f4fd836648 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#गोभी_sense_2> ;
+            sh:resultMessage "No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources." ;
+            sh:resultPath _:cb1a72600e74421ae55208c3ac7265394951e5092bcc2695611ff44d08d5b12ac18 ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb2fab774811fdf104d83389f7757a198b04ea3f2cbdabe077f7f828a386ee8e094 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#बस_sense> ;
+            sh:resultMessage "No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources." ;
+            sh:resultPath _:cb1a72600e74421ae55208c3ac7265394951e5092bcc2695611ff44d08d5b12ac18 ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb2fab774811fdf104d83389f7757a198b04ea3f2cbdabe077f7f828a386ee8e094 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#सलाद_entry> ;
+            sh:resultMessage "Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#सलाद_entry>->rdfs:label" ;
+            sh:resultPath rdfs:label ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb26aa2c513faab5f19c992249d0af488489dec1d50170b874f7fc6e2f4fd836648 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#गोदाम_sense> ;
+            sh:resultMessage "No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources." ;
+            sh:resultPath _:cb1a72600e74421ae55208c3ac7265394951e5092bcc2695611ff44d08d5b12ac18 ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb2fab774811fdf104d83389f7757a198b04ea3f2cbdabe077f7f828a386ee8e094 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#तौलिया_sense> ;
+            sh:resultMessage "No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources." ;
+            sh:resultPath _:cb1a72600e74421ae55208c3ac7265394951e5092bcc2695611ff44d08d5b12ac18 ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb2fab774811fdf104d83389f7757a198b04ea3f2cbdabe077f7f828a386ee8e094 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#मस्तूल_entry> ;
+            sh:resultMessage "Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#मस्तूल_entry>->rdfs:label" ;
+            sh:resultPath rdfs:label ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb26aa2c513faab5f19c992249d0af488489dec1d50170b874f7fc6e2f4fd836648 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#कारतूस_sense> ;
+            sh:resultMessage "No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources." ;
+            sh:resultPath _:cb1a72600e74421ae55208c3ac7265394951e5092bcc2695611ff44d08d5b12ac18 ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb2fab774811fdf104d83389f7757a198b04ea3f2cbdabe077f7f828a386ee8e094 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#हलमरिया_sense> ;
+            sh:resultMessage "No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources." ;
+            sh:resultPath _:cb1a72600e74421ae55208c3ac7265394951e5092bcc2695611ff44d08d5b12ac18 ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb2fab774811fdf104d83389f7757a198b04ea3f2cbdabe077f7f828a386ee8e094 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#गिरजा_entry> ;
+            sh:resultMessage "Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#गिरजा_entry>->rdfs:label" ;
+            sh:resultPath rdfs:label ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb26aa2c513faab5f19c992249d0af488489dec1d50170b874f7fc6e2f4fd836648 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#काजू_sense> ;
+            sh:resultMessage "No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources." ;
+            sh:resultPath _:cb1a72600e74421ae55208c3ac7265394951e5092bcc2695611ff44d08d5b12ac18 ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb2fab774811fdf104d83389f7757a198b04ea3f2cbdabe077f7f828a386ee8e094 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#परात_sense> ;
+            sh:resultMessage "No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources." ;
+            sh:resultPath _:cb1a72600e74421ae55208c3ac7265394951e5092bcc2695611ff44d08d5b12ac18 ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb2fab774811fdf104d83389f7757a198b04ea3f2cbdabe077f7f828a386ee8e094 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#कंदील_entry> ;
+            sh:resultMessage "Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#कंदील_entry>->rdfs:label" ;
+            sh:resultPath rdfs:label ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb26aa2c513faab5f19c992249d0af488489dec1d50170b874f7fc6e2f4fd836648 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#जुआ_sense> ;
+            sh:resultMessage "No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources." ;
+            sh:resultPath _:cb1a72600e74421ae55208c3ac7265394951e5092bcc2695611ff44d08d5b12ac18 ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb2fab774811fdf104d83389f7757a198b04ea3f2cbdabe077f7f828a386ee8e094 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#कारतूस_entry> ;
+            sh:resultMessage "Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#कारतूस_entry>->rdfs:label" ;
+            sh:resultPath rdfs:label ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb26aa2c513faab5f19c992249d0af488489dec1d50170b874f7fc6e2f4fd836648 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#मास-कबार_sense> ;
+            sh:resultMessage "No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources." ;
+            sh:resultPath _:cb1a72600e74421ae55208c3ac7265394951e5092bcc2695611ff44d08d5b12ac18 ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb2fab774811fdf104d83389f7757a198b04ea3f2cbdabe077f7f828a386ee8e094 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#बाप्तिस्मा_sense> ;
+            sh:resultMessage "No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources." ;
+            sh:resultPath _:cb1a72600e74421ae55208c3ac7265394951e5092bcc2695611ff44d08d5b12ac18 ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb2fab774811fdf104d83389f7757a198b04ea3f2cbdabe077f7f828a386ee8e094 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#आलमनक_sense> ;
+            sh:resultMessage "No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources." ;
+            sh:resultPath _:cb1a72600e74421ae55208c3ac7265394951e5092bcc2695611ff44d08d5b12ac18 ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb2fab774811fdf104d83389f7757a198b04ea3f2cbdabe077f7f828a386ee8e094 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#गिरजा_sense_1> ;
+            sh:resultMessage "No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources." ;
+            sh:resultPath _:cb1a72600e74421ae55208c3ac7265394951e5092bcc2695611ff44d08d5b12ac18 ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb2fab774811fdf104d83389f7757a198b04ea3f2cbdabe077f7f828a386ee8e094 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#डीसिल्वा_sense> ;
+            sh:resultMessage "No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources." ;
+            sh:resultPath _:cb1a72600e74421ae55208c3ac7265394951e5092bcc2695611ff44d08d5b12ac18 ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb2fab774811fdf104d83389f7757a198b04ea3f2cbdabe077f7f828a386ee8e094 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#बोतल_entry> ;
+            sh:resultMessage "Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#बोतल_entry>->rdfs:label" ;
+            sh:resultPath rdfs:label ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb26aa2c513faab5f19c992249d0af488489dec1d50170b874f7fc6e2f4fd836648 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#मेज़_sense> ;
+            sh:resultMessage "No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources." ;
+            sh:resultPath _:cb1a72600e74421ae55208c3ac7265394951e5092bcc2695611ff44d08d5b12ac18 ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb2fab774811fdf104d83389f7757a198b04ea3f2cbdabe077f7f828a386ee8e094 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#नीलाम_sense> ;
+            sh:resultMessage "No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources." ;
+            sh:resultPath _:cb1a72600e74421ae55208c3ac7265394951e5092bcc2695611ff44d08d5b12ac18 ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb2fab774811fdf104d83389f7757a198b04ea3f2cbdabe077f7f828a386ee8e094 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#अचार_sense> ;
+            sh:resultMessage "No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources." ;
+            sh:resultPath _:cb1a72600e74421ae55208c3ac7265394951e5092bcc2695611ff44d08d5b12ac18 ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb2fab774811fdf104d83389f7757a198b04ea3f2cbdabe077f7f828a386ee8e094 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#पिरिच_entry> ;
+            sh:resultMessage "Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#पिरिच_entry>->rdfs:label" ;
+            sh:resultPath rdfs:label ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb26aa2c513faab5f19c992249d0af488489dec1d50170b874f7fc6e2f4fd836648 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#जंगला_entry> ;
+            sh:resultMessage "Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#जंगला_entry>->rdfs:label" ;
+            sh:resultPath rdfs:label ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb26aa2c513faab5f19c992249d0af488489dec1d50170b874f7fc6e2f4fd836648 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#क्रिस्तान_sense> ;
+            sh:resultMessage "No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources." ;
+            sh:resultPath _:cb1a72600e74421ae55208c3ac7265394951e5092bcc2695611ff44d08d5b12ac18 ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb2fab774811fdf104d83389f7757a198b04ea3f2cbdabe077f7f828a386ee8e094 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#पादरी_entry> ;
+            sh:resultMessage "Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#पादरी_entry>->rdfs:label" ;
+            sh:resultPath rdfs:label ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb26aa2c513faab5f19c992249d0af488489dec1d50170b874f7fc6e2f4fd836648 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#अंबर_entry> ;
+            sh:resultMessage "Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#अंबर_entry>->rdfs:label" ;
+            sh:resultPath rdfs:label ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb26aa2c513faab5f19c992249d0af488489dec1d50170b874f7fc6e2f4fd836648 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#गुदाम_entry> ;
+            sh:resultMessage "Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#गुदाम_entry>->rdfs:label" ;
+            sh:resultPath rdfs:label ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb26aa2c513faab5f19c992249d0af488489dec1d50170b874f7fc6e2f4fd836648 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#क़मीज़_entry> ;
+            sh:resultMessage "Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#क़मीज़_entry>->rdfs:label" ;
+            sh:resultPath rdfs:label ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb26aa2c513faab5f19c992249d0af488489dec1d50170b874f7fc6e2f4fd836648 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#करमरिया_sense> ;
+            sh:resultMessage "No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources." ;
+            sh:resultPath _:cb1a72600e74421ae55208c3ac7265394951e5092bcc2695611ff44d08d5b12ac18 ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb2fab774811fdf104d83389f7757a198b04ea3f2cbdabe077f7f828a386ee8e094 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#बिस्कुट_sense> ;
+            sh:resultMessage "No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources." ;
+            sh:resultPath _:cb1a72600e74421ae55208c3ac7265394951e5092bcc2695611ff44d08d5b12ac18 ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb2fab774811fdf104d83389f7757a198b04ea3f2cbdabe077f7f828a386ee8e094 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#गुदाम_sense> ;
+            sh:resultMessage "No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources." ;
+            sh:resultPath _:cb1a72600e74421ae55208c3ac7265394951e5092bcc2695611ff44d08d5b12ac18 ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb2fab774811fdf104d83389f7757a198b04ea3f2cbdabe077f7f828a386ee8e094 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#अस्तबल_sense> ;
+            sh:resultMessage "No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources." ;
+            sh:resultPath _:cb1a72600e74421ae55208c3ac7265394951e5092bcc2695611ff44d08d5b12ac18 ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb2fab774811fdf104d83389f7757a198b04ea3f2cbdabe077f7f828a386ee8e094 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#पादरी_sense> ;
+            sh:resultMessage "No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources." ;
+            sh:resultPath _:cb1a72600e74421ae55208c3ac7265394951e5092bcc2695611ff44d08d5b12ac18 ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb2fab774811fdf104d83389f7757a198b04ea3f2cbdabe077f7f828a386ee8e094 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#ओलंदेज़_entry> ;
+            sh:resultMessage "Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#ओलंदेज़_entry>->rdfs:label" ;
+            sh:resultPath rdfs:label ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb26aa2c513faab5f19c992249d0af488489dec1d50170b874f7fc6e2f4fd836648 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#फ़ालतू_sense_1> ;
+            sh:resultMessage "No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources." ;
+            sh:resultPath _:cb1a72600e74421ae55208c3ac7265394951e5092bcc2695611ff44d08d5b12ac18 ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb2fab774811fdf104d83389f7757a198b04ea3f2cbdabe077f7f828a386ee8e094 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#परात_entry> ;
+            sh:resultMessage "Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#परात_entry>->rdfs:label" ;
+            sh:resultPath rdfs:label ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb26aa2c513faab5f19c992249d0af488489dec1d50170b874f7fc6e2f4fd836648 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#पिस्तौल_sense> ;
+            sh:resultMessage "No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources." ;
+            sh:resultPath _:cb1a72600e74421ae55208c3ac7265394951e5092bcc2695611ff44d08d5b12ac18 ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb2fab774811fdf104d83389f7757a198b04ea3f2cbdabe077f7f828a386ee8e094 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#छापा_sense> ;
+            sh:resultMessage "No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources." ;
+            sh:resultPath _:cb1a72600e74421ae55208c3ac7265394951e5092bcc2695611ff44d08d5b12ac18 ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb2fab774811fdf104d83389f7757a198b04ea3f2cbdabe077f7f828a386ee8e094 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#मस्तीसा_entry> ;
+            sh:resultMessage "Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#मस्तीसा_entry>->rdfs:label" ;
+            sh:resultPath rdfs:label ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb26aa2c513faab5f19c992249d0af488489dec1d50170b874f7fc6e2f4fd836648 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#तुरंज_entry> ;
+            sh:resultMessage "Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#तुरंज_entry>->rdfs:label" ;
+            sh:resultPath rdfs:label ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb26aa2c513faab5f19c992249d0af488489dec1d50170b874f7fc6e2f4fd836648 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#फ़ीता_sense_3> ;
+            sh:resultMessage "No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources." ;
+            sh:resultPath _:cb1a72600e74421ae55208c3ac7265394951e5092bcc2695611ff44d08d5b12ac18 ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb2fab774811fdf104d83389f7757a198b04ea3f2cbdabe077f7f828a386ee8e094 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#अंग्रेज़_sense> ;
+            sh:resultMessage "No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources." ;
+            sh:resultPath _:cb1a72600e74421ae55208c3ac7265394951e5092bcc2695611ff44d08d5b12ac18 ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb2fab774811fdf104d83389f7757a198b04ea3f2cbdabe077f7f828a386ee8e094 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#करमरिया_entry> ;
+            sh:resultMessage "Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#करमरिया_entry>->rdfs:label" ;
+            sh:resultPath rdfs:label ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb26aa2c513faab5f19c992249d0af488489dec1d50170b874f7fc6e2f4fd836648 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#बजरा_entry> ;
+            sh:resultMessage "Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#बजरा_entry>->rdfs:label" ;
+            sh:resultPath rdfs:label ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb26aa2c513faab5f19c992249d0af488489dec1d50170b874f7fc6e2f4fd836648 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#रतल_sense> ;
+            sh:resultMessage "No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources." ;
+            sh:resultPath _:cb1a72600e74421ae55208c3ac7265394951e5092bcc2695611ff44d08d5b12ac18 ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb2fab774811fdf104d83389f7757a198b04ea3f2cbdabe077f7f828a386ee8e094 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#लैंप_sense> ;
+            sh:resultMessage "No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources." ;
+            sh:resultPath _:cb1a72600e74421ae55208c3ac7265394951e5092bcc2695611ff44d08d5b12ac18 ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb2fab774811fdf104d83389f7757a198b04ea3f2cbdabe077f7f828a386ee8e094 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#गोभी_entry> ;
+            sh:resultMessage "Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#गोभी_entry>->rdfs:label" ;
+            sh:resultPath rdfs:label ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb26aa2c513faab5f19c992249d0af488489dec1d50170b874f7fc6e2f4fd836648 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#इस्पात_entry> ;
+            sh:resultMessage "Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#इस्पात_entry>->rdfs:label" ;
+            sh:resultPath rdfs:label ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb26aa2c513faab5f19c992249d0af488489dec1d50170b874f7fc6e2f4fd836648 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#तौलिया_entry> ;
+            sh:resultMessage "Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#तौलिया_entry>->rdfs:label" ;
+            sh:resultPath rdfs:label ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb26aa2c513faab5f19c992249d0af488489dec1d50170b874f7fc6e2f4fd836648 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#अनीसून_sense> ;
+            sh:resultMessage "No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources." ;
+            sh:resultPath _:cb1a72600e74421ae55208c3ac7265394951e5092bcc2695611ff44d08d5b12ac18 ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb2fab774811fdf104d83389f7757a198b04ea3f2cbdabe077f7f828a386ee8e094 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#कलापट्टी_entry> ;
+            sh:resultMessage "Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#कलापट्टी_entry>->rdfs:label" ;
+            sh:resultPath rdfs:label ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb26aa2c513faab5f19c992249d0af488489dec1d50170b874f7fc6e2f4fd836648 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#इस्पात_sense> ;
+            sh:resultMessage "No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources." ;
+            sh:resultPath _:cb1a72600e74421ae55208c3ac7265394951e5092bcc2695611ff44d08d5b12ac18 ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb2fab774811fdf104d83389f7757a198b04ea3f2cbdabe077f7f828a386ee8e094 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#कैथोलिक_sense> ;
+            sh:resultMessage "No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources." ;
+            sh:resultPath _:cb1a72600e74421ae55208c3ac7265394951e5092bcc2695611ff44d08d5b12ac18 ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb2fab774811fdf104d83389f7757a198b04ea3f2cbdabe077f7f828a386ee8e094 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#चपात_entry> ;
+            sh:resultMessage "Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#चपात_entry>->rdfs:label" ;
+            sh:resultPath rdfs:label ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb26aa2c513faab5f19c992249d0af488489dec1d50170b874f7fc6e2f4fd836648 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#आमीन_sense> ;
+            sh:resultMessage "No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources." ;
+            sh:resultPath _:cb1a72600e74421ae55208c3ac7265394951e5092bcc2695611ff44d08d5b12ac18 ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb2fab774811fdf104d83389f7757a198b04ea3f2cbdabe077f7f828a386ee8e094 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#पीपा_sense> ;
+            sh:resultMessage "No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources." ;
+            sh:resultPath _:cb1a72600e74421ae55208c3ac7265394951e5092bcc2695611ff44d08d5b12ac18 ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb2fab774811fdf104d83389f7757a198b04ea3f2cbdabe077f7f828a386ee8e094 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#अस्पताल_sense> ;
+            sh:resultMessage "No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources." ;
+            sh:resultPath _:cb1a72600e74421ae55208c3ac7265394951e5092bcc2695611ff44d08d5b12ac18 ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb2fab774811fdf104d83389f7757a198b04ea3f2cbdabe077f7f828a386ee8e094 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#चपात_sense> ;
+            sh:resultMessage "No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources." ;
+            sh:resultPath _:cb1a72600e74421ae55208c3ac7265394951e5092bcc2695611ff44d08d5b12ac18 ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb2fab774811fdf104d83389f7757a198b04ea3f2cbdabe077f7f828a386ee8e094 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#पीरू_entry> ;
+            sh:resultMessage "Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#पीरू_entry>->rdfs:label" ;
+            sh:resultPath rdfs:label ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb26aa2c513faab5f19c992249d0af488489dec1d50170b874f7fc6e2f4fd836648 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#नीलाम_entry> ;
+            sh:resultMessage "Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#नीलाम_entry>->rdfs:label" ;
+            sh:resultPath rdfs:label ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb26aa2c513faab5f19c992249d0af488489dec1d50170b874f7fc6e2f4fd836648 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#अगस्त_sense> ;
+            sh:resultMessage "No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources." ;
+            sh:resultPath _:cb1a72600e74421ae55208c3ac7265394951e5092bcc2695611ff44d08d5b12ac18 ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb2fab774811fdf104d83389f7757a198b04ea3f2cbdabe077f7f828a386ee8e094 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#मिस्त्री_entry> ;
+            sh:resultMessage "Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#मिस्त्री_entry>->rdfs:label" ;
+            sh:resultPath rdfs:label ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb26aa2c513faab5f19c992249d0af488489dec1d50170b874f7fc6e2f4fd836648 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#कारबाइन_entry> ;
+            sh:resultMessage "Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#कारबाइन_entry>->rdfs:label" ;
+            sh:resultPath rdfs:label ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb26aa2c513faab5f19c992249d0af488489dec1d50170b874f7fc6e2f4fd836648 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#पपीता_entry> ;
+            sh:resultMessage "Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#पपीता_entry>->rdfs:label" ;
+            sh:resultPath rdfs:label ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb26aa2c513faab5f19c992249d0af488489dec1d50170b874f7fc6e2f4fd836648 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#पपीता_sense> ;
+            sh:resultMessage "No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources." ;
+            sh:resultPath _:cb1a72600e74421ae55208c3ac7265394951e5092bcc2695611ff44d08d5b12ac18 ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb2fab774811fdf104d83389f7757a198b04ea3f2cbdabe077f7f828a386ee8e094 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#पुलिस_entry> ;
+            sh:resultMessage "Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#पुलिस_entry>->rdfs:label" ;
+            sh:resultPath rdfs:label ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb26aa2c513faab5f19c992249d0af488489dec1d50170b874f7fc6e2f4fd836648 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#क्रूस_entry> ;
+            sh:resultMessage "Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#क्रूस_entry>->rdfs:label" ;
+            sh:resultPath rdfs:label ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb26aa2c513faab5f19c992249d0af488489dec1d50170b874f7fc6e2f4fd836648 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#पिरिच_sense_1> ;
+            sh:resultMessage "No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources." ;
+            sh:resultPath _:cb1a72600e74421ae55208c3ac7265394951e5092bcc2695611ff44d08d5b12ac18 ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb2fab774811fdf104d83389f7757a198b04ea3f2cbdabe077f7f828a386ee8e094 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#कमरा_entry> ;
+            sh:resultMessage "Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#कमरा_entry>->rdfs:label" ;
+            sh:resultPath rdfs:label ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb26aa2c513faab5f19c992249d0af488489dec1d50170b874f7fc6e2f4fd836648 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#कंपू_sense_1> ;
+            sh:resultMessage "No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources." ;
+            sh:resultPath _:cb1a72600e74421ae55208c3ac7265394951e5092bcc2695611ff44d08d5b12ac18 ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb2fab774811fdf104d83389f7757a198b04ea3f2cbdabe077f7f828a386ee8e094 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#जुआरी_entry> ;
+            sh:resultMessage "Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#जुआरी_entry>->rdfs:label" ;
+            sh:resultPath rdfs:label ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb26aa2c513faab5f19c992249d0af488489dec1d50170b874f7fc6e2f4fd836648 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#बटन_sense_1> ;
+            sh:resultMessage "No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources." ;
+            sh:resultPath _:cb1a72600e74421ae55208c3ac7265394951e5092bcc2695611ff44d08d5b12ac18 ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb2fab774811fdf104d83389f7757a198b04ea3f2cbdabe077f7f828a386ee8e094 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#जेंटू_sense> ;
+            sh:resultMessage "No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources." ;
+            sh:resultPath _:cb1a72600e74421ae55208c3ac7265394951e5092bcc2695611ff44d08d5b12ac18 ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb2fab774811fdf104d83389f7757a198b04ea3f2cbdabe077f7f828a386ee8e094 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#पिरिच_sense_2> ;
+            sh:resultMessage "No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources." ;
+            sh:resultPath _:cb1a72600e74421ae55208c3ac7265394951e5092bcc2695611ff44d08d5b12ac18 ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb2fab774811fdf104d83389f7757a198b04ea3f2cbdabe077f7f828a386ee8e094 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#जुआ_entry> ;
+            sh:resultMessage "Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#जुआ_entry>->rdfs:label" ;
+            sh:resultPath rdfs:label ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb26aa2c513faab5f19c992249d0af488489dec1d50170b874f7fc6e2f4fd836648 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#किराँची_entry> ;
+            sh:resultMessage "Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#किराँची_entry>->rdfs:label" ;
+            sh:resultPath rdfs:label ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb26aa2c513faab5f19c992249d0af488489dec1d50170b874f7fc6e2f4fd836648 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#चाय_sense_1> ;
+            sh:resultMessage "No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources." ;
+            sh:resultPath _:cb1a72600e74421ae55208c3ac7265394951e5092bcc2695611ff44d08d5b12ac18 ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb2fab774811fdf104d83389f7757a198b04ea3f2cbdabe077f7f828a386ee8e094 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#रतल_entry> ;
+            sh:resultMessage "Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#रतल_entry>->rdfs:label" ;
+            sh:resultPath rdfs:label ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb26aa2c513faab5f19c992249d0af488489dec1d50170b874f7fc6e2f4fd836648 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#कारबाइन_sense> ;
+            sh:resultMessage "No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources." ;
+            sh:resultPath _:cb1a72600e74421ae55208c3ac7265394951e5092bcc2695611ff44d08d5b12ac18 ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb2fab774811fdf104d83389f7757a198b04ea3f2cbdabe077f7f828a386ee8e094 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#अनीसून_entry> ;
+            sh:resultMessage "Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#अनीसून_entry>->rdfs:label" ;
+            sh:resultPath rdfs:label ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb26aa2c513faab5f19c992249d0af488489dec1d50170b874f7fc6e2f4fd836648 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#तूफ़ान_entry> ;
+            sh:resultMessage "Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#तूफ़ान_entry>->rdfs:label" ;
+            sh:resultPath rdfs:label ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb26aa2c513faab5f19c992249d0af488489dec1d50170b874f7fc6e2f4fd836648 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#बाप्तिस्मा_entry> ;
+            sh:resultMessage "Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#बाप्तिस्मा_entry>->rdfs:label" ;
+            sh:resultPath rdfs:label ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb26aa2c513faab5f19c992249d0af488489dec1d50170b874f7fc6e2f4fd836648 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#फ़रमा_sense> ;
+            sh:resultMessage "No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources." ;
+            sh:resultPath _:cb1a72600e74421ae55208c3ac7265394951e5092bcc2695611ff44d08d5b12ac18 ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb2fab774811fdf104d83389f7757a198b04ea3f2cbdabe077f7f828a386ee8e094 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#कंपू_sense_3> ;
+            sh:resultMessage "No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources." ;
+            sh:resultPath _:cb1a72600e74421ae55208c3ac7265394951e5092bcc2695611ff44d08d5b12ac18 ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb2fab774811fdf104d83389f7757a198b04ea3f2cbdabe077f7f828a386ee8e094 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#दिसंबर_entry> ;
+            sh:resultMessage "Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#दिसंबर_entry>->rdfs:label" ;
+            sh:resultPath rdfs:label ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb26aa2c513faab5f19c992249d0af488489dec1d50170b874f7fc6e2f4fd836648 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#साबुन_sense> ;
+            sh:resultMessage "No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources." ;
+            sh:resultPath _:cb1a72600e74421ae55208c3ac7265394951e5092bcc2695611ff44d08d5b12ac18 ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb2fab774811fdf104d83389f7757a198b04ea3f2cbdabe077f7f828a386ee8e094 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#दिसंबर_sense> ;
+            sh:resultMessage "No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources." ;
+            sh:resultPath _:cb1a72600e74421ae55208c3ac7265394951e5092bcc2695611ff44d08d5b12ac18 ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb2fab774811fdf104d83389f7757a198b04ea3f2cbdabe077f7f828a386ee8e094 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#अनन्नास_sense> ;
+            sh:resultMessage "No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources." ;
+            sh:resultPath _:cb1a72600e74421ae55208c3ac7265394951e5092bcc2695611ff44d08d5b12ac18 ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb2fab774811fdf104d83389f7757a198b04ea3f2cbdabe077f7f828a386ee8e094 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#भाप_sense_1> ;
+            sh:resultMessage "No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources." ;
+            sh:resultPath _:cb1a72600e74421ae55208c3ac7265394951e5092bcc2695611ff44d08d5b12ac18 ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb2fab774811fdf104d83389f7757a198b04ea3f2cbdabe077f7f828a386ee8e094 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#पीरू_sense> ;
+            sh:resultMessage "No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources." ;
+            sh:resultPath _:cb1a72600e74421ae55208c3ac7265394951e5092bcc2695611ff44d08d5b12ac18 ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb2fab774811fdf104d83389f7757a198b04ea3f2cbdabe077f7f828a386ee8e094 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#वरमेल्हो_entry> ;
+            sh:resultMessage "Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#वरमेल्हो_entry>->rdfs:label" ;
+            sh:resultPath rdfs:label ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb26aa2c513faab5f19c992249d0af488489dec1d50170b874f7fc6e2f4fd836648 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#बरामदा_sense> ;
+            sh:resultMessage "No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources." ;
+            sh:resultPath _:cb1a72600e74421ae55208c3ac7265394951e5092bcc2695611ff44d08d5b12ac18 ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb2fab774811fdf104d83389f7757a198b04ea3f2cbdabe077f7f828a386ee8e094 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#बिस्कुट_entry> ;
+            sh:resultMessage "Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#बिस्कुट_entry>->rdfs:label" ;
+            sh:resultPath rdfs:label ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb26aa2c513faab5f19c992249d0af488489dec1d50170b874f7fc6e2f4fd836648 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#मिस्त्री_sense> ;
+            sh:resultMessage "No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources." ;
+            sh:resultPath _:cb1a72600e74421ae55208c3ac7265394951e5092bcc2695611ff44d08d5b12ac18 ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb2fab774811fdf104d83389f7757a198b04ea3f2cbdabe077f7f828a386ee8e094 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#रसीद_entry> ;
+            sh:resultMessage "Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#रसीद_entry>->rdfs:label" ;
+            sh:resultPath rdfs:label ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb26aa2c513faab5f19c992249d0af488489dec1d50170b874f7fc6e2f4fd836648 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#अक्तूबर_sense> ;
+            sh:resultMessage "No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources." ;
+            sh:resultPath _:cb1a72600e74421ae55208c3ac7265394951e5092bcc2695611ff44d08d5b12ac18 ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb2fab774811fdf104d83389f7757a198b04ea3f2cbdabe077f7f828a386ee8e094 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#पीपा_entry> ;
+            sh:resultMessage "Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#पीपा_entry>->rdfs:label" ;
+            sh:resultPath rdfs:label ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb26aa2c513faab5f19c992249d0af488489dec1d50170b874f7fc6e2f4fd836648 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#भाप_entry> ;
+            sh:resultMessage "Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#भाप_entry>->rdfs:label" ;
+            sh:resultPath rdfs:label ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb26aa2c513faab5f19c992249d0af488489dec1d50170b874f7fc6e2f4fd836648 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#साबुन_entry> ;
+            sh:resultMessage "Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#साबुन_entry>->rdfs:label" ;
+            sh:resultPath rdfs:label ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb26aa2c513faab5f19c992249d0af488489dec1d50170b874f7fc6e2f4fd836648 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#तूसदान_sense> ;
+            sh:resultMessage "No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources." ;
+            sh:resultPath _:cb1a72600e74421ae55208c3ac7265394951e5092bcc2695611ff44d08d5b12ac18 ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb2fab774811fdf104d83389f7757a198b04ea3f2cbdabe077f7f828a386ee8e094 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#मिस्तरी_sense> ;
+            sh:resultMessage "No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources." ;
+            sh:resultPath _:cb1a72600e74421ae55208c3ac7265394951e5092bcc2695611ff44d08d5b12ac18 ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb2fab774811fdf104d83389f7757a198b04ea3f2cbdabe077f7f828a386ee8e094 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#कंपू_sense_2> ;
+            sh:resultMessage "No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources." ;
+            sh:resultPath _:cb1a72600e74421ae55208c3ac7265394951e5092bcc2695611ff44d08d5b12ac18 ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb2fab774811fdf104d83389f7757a198b04ea3f2cbdabe077f7f828a386ee8e094 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#आलपीन_entry> ;
+            sh:resultMessage "Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#आलपीन_entry>->rdfs:label" ;
+            sh:resultPath rdfs:label ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb26aa2c513faab5f19c992249d0af488489dec1d50170b874f7fc6e2f4fd836648 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#तूफ़ान_sense_2> ;
+            sh:resultMessage "No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources." ;
+            sh:resultPath _:cb1a72600e74421ae55208c3ac7265394951e5092bcc2695611ff44d08d5b12ac18 ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb2fab774811fdf104d83389f7757a198b04ea3f2cbdabe077f7f828a386ee8e094 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#अँग्रेज़_entry> ;
+            sh:resultMessage "Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#अँग्रेज़_entry>->rdfs:label" ;
+            sh:resultPath rdfs:label ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb26aa2c513faab5f19c992249d0af488489dec1d50170b874f7fc6e2f4fd836648 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#फ़ालतू_sense_3> ;
+            sh:resultMessage "No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources." ;
+            sh:resultPath _:cb1a72600e74421ae55208c3ac7265394951e5092bcc2695611ff44d08d5b12ac18 ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb2fab774811fdf104d83389f7757a198b04ea3f2cbdabe077f7f828a386ee8e094 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#किराँची_sense_2> ;
+            sh:resultMessage "No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources." ;
+            sh:resultPath _:cb1a72600e74421ae55208c3ac7265394951e5092bcc2695611ff44d08d5b12ac18 ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb2fab774811fdf104d83389f7757a198b04ea3f2cbdabe077f7f828a386ee8e094 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#साया_entry> ;
+            sh:resultMessage "Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#साया_entry>->rdfs:label" ;
+            sh:resultPath rdfs:label ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb26aa2c513faab5f19c992249d0af488489dec1d50170b874f7fc6e2f4fd836648 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#बैंगन_entry> ;
+            sh:resultMessage "Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#बैंगन_entry>->rdfs:label" ;
+            sh:resultPath rdfs:label ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb26aa2c513faab5f19c992249d0af488489dec1d50170b874f7fc6e2f4fd836648 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#अस्पताल_entry> ;
+            sh:resultMessage "Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#अस्पताल_entry>->rdfs:label" ;
+            sh:resultPath rdfs:label ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb26aa2c513faab5f19c992249d0af488489dec1d50170b874f7fc6e2f4fd836648 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#अंबर_sense> ;
+            sh:resultMessage "No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources." ;
+            sh:resultPath _:cb1a72600e74421ae55208c3ac7265394951e5092bcc2695611ff44d08d5b12ac18 ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb2fab774811fdf104d83389f7757a198b04ea3f2cbdabe077f7f828a386ee8e094 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#बैंगन_sense> ;
+            sh:resultMessage "No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources." ;
+            sh:resultPath _:cb1a72600e74421ae55208c3ac7265394951e5092bcc2695611ff44d08d5b12ac18 ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb2fab774811fdf104d83389f7757a198b04ea3f2cbdabe077f7f828a386ee8e094 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#मुसंबी_entry> ;
+            sh:resultMessage "Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#मुसंबी_entry>->rdfs:label" ;
+            sh:resultPath rdfs:label ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb26aa2c513faab5f19c992249d0af488489dec1d50170b874f7fc6e2f4fd836648 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#फ़ालतू_sense_2> ;
+            sh:resultMessage "No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources." ;
+            sh:resultPath _:cb1a72600e74421ae55208c3ac7265394951e5092bcc2695611ff44d08d5b12ac18 ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb2fab774811fdf104d83389f7757a198b04ea3f2cbdabe077f7f828a386ee8e094 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#बालटी_entry> ;
+            sh:resultMessage "Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#बालटी_entry>->rdfs:label" ;
+            sh:resultPath rdfs:label ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb26aa2c513faab5f19c992249d0af488489dec1d50170b874f7fc6e2f4fd836648 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#बालटी_sense> ;
+            sh:resultMessage "No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources." ;
+            sh:resultPath _:cb1a72600e74421ae55208c3ac7265394951e5092bcc2695611ff44d08d5b12ac18 ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb2fab774811fdf104d83389f7757a198b04ea3f2cbdabe077f7f828a386ee8e094 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#ओलंदेज़_sense> ;
+            sh:resultMessage "No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources." ;
+            sh:resultPath _:cb1a72600e74421ae55208c3ac7265394951e5092bcc2695611ff44d08d5b12ac18 ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb2fab774811fdf104d83389f7757a198b04ea3f2cbdabe077f7f828a386ee8e094 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#तुरंज_sense> ;
+            sh:resultMessage "No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources." ;
+            sh:resultPath _:cb1a72600e74421ae55208c3ac7265394951e5092bcc2695611ff44d08d5b12ac18 ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb2fab774811fdf104d83389f7757a198b04ea3f2cbdabe077f7f828a386ee8e094 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#कप्तान_sense> ;
+            sh:resultMessage "No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources." ;
+            sh:resultPath _:cb1a72600e74421ae55208c3ac7265394951e5092bcc2695611ff44d08d5b12ac18 ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb2fab774811fdf104d83389f7757a198b04ea3f2cbdabe077f7f828a386ee8e094 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#सितंबर_entry> ;
+            sh:resultMessage "Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#सितंबर_entry>->rdfs:label" ;
+            sh:resultPath rdfs:label ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb26aa2c513faab5f19c992249d0af488489dec1d50170b874f7fc6e2f4fd836648 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#बटन_entry> ;
+            sh:resultMessage "Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#बटन_entry>->rdfs:label" ;
+            sh:resultPath rdfs:label ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb26aa2c513faab5f19c992249d0af488489dec1d50170b874f7fc6e2f4fd836648 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#शर्ती_sense_2> ;
+            sh:resultMessage "No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources." ;
+            sh:resultPath _:cb1a72600e74421ae55208c3ac7265394951e5092bcc2695611ff44d08d5b12ac18 ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb2fab774811fdf104d83389f7757a198b04ea3f2cbdabe077f7f828a386ee8e094 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#कप्तान_entry> ;
+            sh:resultMessage "Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#कप्तान_entry>->rdfs:label" ;
+            sh:resultPath rdfs:label ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb26aa2c513faab5f19c992249d0af488489dec1d50170b874f7fc6e2f4fd836648 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#बोतल_sense> ;
+            sh:resultMessage "No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources." ;
+            sh:resultPath _:cb1a72600e74421ae55208c3ac7265394951e5092bcc2695611ff44d08d5b12ac18 ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb2fab774811fdf104d83389f7757a198b04ea3f2cbdabe077f7f828a386ee8e094 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#मेज़_entry> ;
+            sh:resultMessage "Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#मेज़_entry>->rdfs:label" ;
+            sh:resultPath rdfs:label ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb26aa2c513faab5f19c992249d0af488489dec1d50170b874f7fc6e2f4fd836648 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#इस्तरी_entry> ;
+            sh:resultMessage "Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#इस्तरी_entry>->rdfs:label" ;
+            sh:resultPath rdfs:label ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb26aa2c513faab5f19c992249d0af488489dec1d50170b874f7fc6e2f4fd836648 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#क्रिस्तान_entry> ;
+            sh:resultMessage "Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#क्रिस्तान_entry>->rdfs:label" ;
+            sh:resultPath rdfs:label ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb26aa2c513faab5f19c992249d0af488489dec1d50170b874f7fc6e2f4fd836648 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#बरामदा_entry> ;
+            sh:resultMessage "Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#बरामदा_entry>->rdfs:label" ;
+            sh:resultPath rdfs:label ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb26aa2c513faab5f19c992249d0af488489dec1d50170b874f7fc6e2f4fd836648 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#कोचवान_entry> ;
+            sh:resultMessage "Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#कोचवान_entry>->rdfs:label" ;
+            sh:resultPath rdfs:label ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb26aa2c513faab5f19c992249d0af488489dec1d50170b874f7fc6e2f4fd836648 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#चाय_entry> ;
+            sh:resultMessage "Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#चाय_entry>->rdfs:label" ;
+            sh:resultPath rdfs:label ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb26aa2c513faab5f19c992249d0af488489dec1d50170b874f7fc6e2f4fd836648 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#कर्नल_sense> ;
+            sh:resultMessage "No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources." ;
+            sh:resultPath _:cb1a72600e74421ae55208c3ac7265394951e5092bcc2695611ff44d08d5b12ac18 ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb2fab774811fdf104d83389f7757a198b04ea3f2cbdabe077f7f828a386ee8e094 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#क्रूस_sense_2> ;
+            sh:resultMessage "No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources." ;
+            sh:resultPath _:cb1a72600e74421ae55208c3ac7265394951e5092bcc2695611ff44d08d5b12ac18 ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb2fab774811fdf104d83389f7757a198b04ea3f2cbdabe077f7f828a386ee8e094 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#मुसंबी_sense> ;
+            sh:resultMessage "No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources." ;
+            sh:resultPath _:cb1a72600e74421ae55208c3ac7265394951e5092bcc2695611ff44d08d5b12ac18 ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb2fab774811fdf104d83389f7757a198b04ea3f2cbdabe077f7f828a386ee8e094 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#काज_entry> ;
+            sh:resultMessage "Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#काज_entry>->rdfs:label" ;
+            sh:resultPath rdfs:label ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb26aa2c513faab5f19c992249d0af488489dec1d50170b874f7fc6e2f4fd836648 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#अगस्त_entry> ;
+            sh:resultMessage "Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#अगस्त_entry>->rdfs:label" ;
+            sh:resultPath rdfs:label ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb26aa2c513faab5f19c992249d0af488489dec1d50170b874f7fc6e2f4fd836648 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#कुनिया_entry> ;
+            sh:resultMessage "Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#कुनिया_entry>->rdfs:label" ;
+            sh:resultPath rdfs:label ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb26aa2c513faab5f19c992249d0af488489dec1d50170b874f7fc6e2f4fd836648 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#बंबा_entry> ;
+            sh:resultMessage "Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#बंबा_entry>->rdfs:label" ;
+            sh:resultPath rdfs:label ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb26aa2c513faab5f19c992249d0af488489dec1d50170b874f7fc6e2f4fd836648 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#मरमर_entry> ;
+            sh:resultMessage "Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#मरमर_entry>->rdfs:label" ;
+            sh:resultPath rdfs:label ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb26aa2c513faab5f19c992249d0af488489dec1d50170b874f7fc6e2f4fd836648 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#छापा_entry> ;
+            sh:resultMessage "Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#छापा_entry>->rdfs:label" ;
+            sh:resultPath rdfs:label ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb26aa2c513faab5f19c992249d0af488489dec1d50170b874f7fc6e2f4fd836648 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#आमीन_entry> ;
+            sh:resultMessage "Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#आमीन_entry>->rdfs:label" ;
+            sh:resultPath rdfs:label ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb26aa2c513faab5f19c992249d0af488489dec1d50170b874f7fc6e2f4fd836648 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#कंपू_entry> ;
+            sh:resultMessage "Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#कंपू_entry>->rdfs:label" ;
+            sh:resultPath rdfs:label ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb26aa2c513faab5f19c992249d0af488489dec1d50170b874f7fc6e2f4fd836648 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#अलमारी_sense> ;
+            sh:resultMessage "No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources." ;
+            sh:resultPath _:cb1a72600e74421ae55208c3ac7265394951e5092bcc2695611ff44d08d5b12ac18 ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb2fab774811fdf104d83389f7757a198b04ea3f2cbdabe077f7f828a386ee8e094 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#लैंप_entry> ;
+            sh:resultMessage "Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#लैंप_entry>->rdfs:label" ;
+            sh:resultPath rdfs:label ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb26aa2c513faab5f19c992249d0af488489dec1d50170b874f7fc6e2f4fd836648 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#चाय_sense_2> ;
+            sh:resultMessage "No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources." ;
+            sh:resultPath _:cb1a72600e74421ae55208c3ac7265394951e5092bcc2695611ff44d08d5b12ac18 ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb2fab774811fdf104d83389f7757a198b04ea3f2cbdabe077f7f828a386ee8e094 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#सागू_sense> ;
+            sh:resultMessage "No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources." ;
+            sh:resultPath _:cb1a72600e74421ae55208c3ac7265394951e5092bcc2695611ff44d08d5b12ac18 ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb2fab774811fdf104d83389f7757a198b04ea3f2cbdabe077f7f828a386ee8e094 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#कलापट्टी_sense_2> ;
+            sh:resultMessage "No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources." ;
+            sh:resultPath _:cb1a72600e74421ae55208c3ac7265394951e5092bcc2695611ff44d08d5b12ac18 ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb2fab774811fdf104d83389f7757a198b04ea3f2cbdabe077f7f828a386ee8e094 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#हलमरिया_entry> ;
+            sh:resultMessage "Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#हलमरिया_entry>->rdfs:label" ;
+            sh:resultPath rdfs:label ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb26aa2c513faab5f19c992249d0af488489dec1d50170b874f7fc6e2f4fd836648 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#डीसिल्वा_entry> ;
+            sh:resultMessage "Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#डीसिल्वा_entry>->rdfs:label" ;
+            sh:resultPath rdfs:label ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb26aa2c513faab5f19c992249d0af488489dec1d50170b874f7fc6e2f4fd836648 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#आलमनक_entry> ;
+            sh:resultMessage "Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#आलमनक_entry>->rdfs:label" ;
+            sh:resultPath rdfs:label ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb26aa2c513faab5f19c992249d0af488489dec1d50170b874f7fc6e2f4fd836648 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#बरमा_sense> ;
+            sh:resultMessage "No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources." ;
+            sh:resultPath _:cb1a72600e74421ae55208c3ac7265394951e5092bcc2695611ff44d08d5b12ac18 ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb2fab774811fdf104d83389f7757a198b04ea3f2cbdabe077f7f828a386ee8e094 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#बंबा_sense_1> ;
+            sh:resultMessage "No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources." ;
+            sh:resultPath _:cb1a72600e74421ae55208c3ac7265394951e5092bcc2695611ff44d08d5b12ac18 ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb2fab774811fdf104d83389f7757a198b04ea3f2cbdabe077f7f828a386ee8e094 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#बासन_entry> ;
+            sh:resultMessage "Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#बासन_entry>->rdfs:label" ;
+            sh:resultPath rdfs:label ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb26aa2c513faab5f19c992249d0af488489dec1d50170b874f7fc6e2f4fd836648 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#कंदील_sense> ;
+            sh:resultMessage "No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources." ;
+            sh:resultPath _:cb1a72600e74421ae55208c3ac7265394951e5092bcc2695611ff44d08d5b12ac18 ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb2fab774811fdf104d83389f7757a198b04ea3f2cbdabe077f7f828a386ee8e094 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#शर्ती_entry> ;
+            sh:resultMessage "Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#शर्ती_entry>->rdfs:label" ;
+            sh:resultPath rdfs:label ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb26aa2c513faab5f19c992249d0af488489dec1d50170b874f7fc6e2f4fd836648 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#अनन्नास_entry> ;
+            sh:resultMessage "Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#अनन्नास_entry>->rdfs:label" ;
+            sh:resultPath rdfs:label ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb26aa2c513faab5f19c992249d0af488489dec1d50170b874f7fc6e2f4fd836648 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#मस्तीसा_sense> ;
+            sh:resultMessage "No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources." ;
+            sh:resultPath _:cb1a72600e74421ae55208c3ac7265394951e5092bcc2695611ff44d08d5b12ac18 ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb2fab774811fdf104d83389f7757a198b04ea3f2cbdabe077f7f828a386ee8e094 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#बजरा_sense> ;
+            sh:resultMessage "No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources." ;
+            sh:resultPath _:cb1a72600e74421ae55208c3ac7265394951e5092bcc2695611ff44d08d5b12ac18 ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb2fab774811fdf104d83389f7757a198b04ea3f2cbdabe077f7f828a386ee8e094 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#करूबीम_entry> ;
+            sh:resultMessage "Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#करूबीम_entry>->rdfs:label" ;
+            sh:resultPath rdfs:label ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb26aa2c513faab5f19c992249d0af488489dec1d50170b874f7fc6e2f4fd836648 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#करूबीम_sense> ;
+            sh:resultMessage "No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources." ;
+            sh:resultPath _:cb1a72600e74421ae55208c3ac7265394951e5092bcc2695611ff44d08d5b12ac18 ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb2fab774811fdf104d83389f7757a198b04ea3f2cbdabe077f7f828a386ee8e094 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#पाव-रोटी_sense> ;
+            sh:resultMessage "No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources." ;
+            sh:resultPath _:cb1a72600e74421ae55208c3ac7265394951e5092bcc2695611ff44d08d5b12ac18 ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb2fab774811fdf104d83389f7757a198b04ea3f2cbdabe077f7f828a386ee8e094 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#साया_sense> ;
+            sh:resultMessage "No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources." ;
+            sh:resultPath _:cb1a72600e74421ae55208c3ac7265394951e5092bcc2695611ff44d08d5b12ac18 ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb2fab774811fdf104d83389f7757a198b04ea3f2cbdabe077f7f828a386ee8e094 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#लंगूचा_sense> ;
+            sh:resultMessage "No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources." ;
+            sh:resultPath _:cb1a72600e74421ae55208c3ac7265394951e5092bcc2695611ff44d08d5b12ac18 ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb2fab774811fdf104d83389f7757a198b04ea3f2cbdabe077f7f828a386ee8e094 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#सागू_entry> ;
+            sh:resultMessage "Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#सागू_entry>->rdfs:label" ;
+            sh:resultPath rdfs:label ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb26aa2c513faab5f19c992249d0af488489dec1d50170b874f7fc6e2f4fd836648 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#मारतौल_sense> ;
+            sh:resultMessage "No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources." ;
+            sh:resultPath _:cb1a72600e74421ae55208c3ac7265394951e5092bcc2695611ff44d08d5b12ac18 ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb2fab774811fdf104d83389f7757a198b04ea3f2cbdabe077f7f828a386ee8e094 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#शर्ती_sense_1> ;
+            sh:resultMessage "No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources." ;
+            sh:resultPath _:cb1a72600e74421ae55208c3ac7265394951e5092bcc2695611ff44d08d5b12ac18 ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb2fab774811fdf104d83389f7757a198b04ea3f2cbdabe077f7f828a386ee8e094 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#काजू_entry> ;
+            sh:resultMessage "Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#काजू_entry>->rdfs:label" ;
+            sh:resultPath rdfs:label ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb26aa2c513faab5f19c992249d0af488489dec1d50170b874f7fc6e2f4fd836648 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#सालसा_entry> ;
+            sh:resultMessage "Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#सालसा_entry>->rdfs:label" ;
+            sh:resultPath rdfs:label ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb26aa2c513faab5f19c992249d0af488489dec1d50170b874f7fc6e2f4fd836648 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#बंबा_sense_2> ;
+            sh:resultMessage "No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources." ;
+            sh:resultPath _:cb1a72600e74421ae55208c3ac7265394951e5092bcc2695611ff44d08d5b12ac18 ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb2fab774811fdf104d83389f7757a198b04ea3f2cbdabe077f7f828a386ee8e094 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#वरमेल्हो_sense> ;
+            sh:resultMessage "No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources." ;
+            sh:resultPath _:cb1a72600e74421ae55208c3ac7265394951e5092bcc2695611ff44d08d5b12ac18 ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb2fab774811fdf104d83389f7757a198b04ea3f2cbdabe077f7f828a386ee8e094 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#जेंटू_entry> ;
+            sh:resultMessage "Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#जेंटू_entry>->rdfs:label" ;
+            sh:resultPath rdfs:label ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb26aa2c513faab5f19c992249d0af488489dec1d50170b874f7fc6e2f4fd836648 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#तूफ़ान_sense_1> ;
+            sh:resultMessage "No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources." ;
+            sh:resultPath _:cb1a72600e74421ae55208c3ac7265394951e5092bcc2695611ff44d08d5b12ac18 ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb2fab774811fdf104d83389f7757a198b04ea3f2cbdabe077f7f828a386ee8e094 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#आया_entry> ;
+            sh:resultMessage "Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#आया_entry>->rdfs:label" ;
+            sh:resultPath rdfs:label ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb26aa2c513faab5f19c992249d0af488489dec1d50170b874f7fc6e2f4fd836648 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#फ़ीता_sense_1> ;
+            sh:resultMessage "No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources." ;
+            sh:resultPath _:cb1a72600e74421ae55208c3ac7265394951e5092bcc2695611ff44d08d5b12ac18 ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb2fab774811fdf104d83389f7757a198b04ea3f2cbdabe077f7f828a386ee8e094 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#इस्तरी_sense> ;
+            sh:resultMessage "No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources." ;
+            sh:resultPath _:cb1a72600e74421ae55208c3ac7265394951e5092bcc2695611ff44d08d5b12ac18 ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb2fab774811fdf104d83389f7757a198b04ea3f2cbdabe077f7f828a386ee8e094 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#कमरा_sense> ;
+            sh:resultMessage "No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources." ;
+            sh:resultPath _:cb1a72600e74421ae55208c3ac7265394951e5092bcc2695611ff44d08d5b12ac18 ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb2fab774811fdf104d83389f7757a198b04ea3f2cbdabe077f7f828a386ee8e094 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#कैथोलिक_entry> ;
+            sh:resultMessage "Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#कैथोलिक_entry>->rdfs:label" ;
+            sh:resultPath rdfs:label ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb26aa2c513faab5f19c992249d0af488489dec1d50170b874f7fc6e2f4fd836648 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#बटन_sense_2> ;
+            sh:resultMessage "No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources." ;
+            sh:resultPath _:cb1a72600e74421ae55208c3ac7265394951e5092bcc2695611ff44d08d5b12ac18 ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb2fab774811fdf104d83389f7757a198b04ea3f2cbdabe077f7f828a386ee8e094 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#अक्तूबर_entry> ;
+            sh:resultMessage "Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#अक्तूबर_entry>->rdfs:label" ;
+            sh:resultPath rdfs:label ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb26aa2c513faab5f19c992249d0af488489dec1d50170b874f7fc6e2f4fd836648 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#लंगूचा_entry> ;
+            sh:resultMessage "Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#लंगूचा_entry>->rdfs:label" ;
+            sh:resultPath rdfs:label ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb26aa2c513faab5f19c992249d0af488489dec1d50170b874f7fc6e2f4fd836648 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#मास-कबार_entry> ;
+            sh:resultMessage "Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#मास-कबार_entry>->rdfs:label" ;
+            sh:resultPath rdfs:label ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb26aa2c513faab5f19c992249d0af488489dec1d50170b874f7fc6e2f4fd836648 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#पिस्तौल_entry> ;
+            sh:resultMessage "Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#पिस्तौल_entry>->rdfs:label" ;
+            sh:resultPath rdfs:label ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb26aa2c513faab5f19c992249d0af488489dec1d50170b874f7fc6e2f4fd836648 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#सलाद_sense> ;
+            sh:resultMessage "No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources." ;
+            sh:resultPath _:cb1a72600e74421ae55208c3ac7265394951e5092bcc2695611ff44d08d5b12ac18 ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb2fab774811fdf104d83389f7757a198b04ea3f2cbdabe077f7f828a386ee8e094 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#तंबूरा_sense> ;
+            sh:resultMessage "No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources." ;
+            sh:resultPath _:cb1a72600e74421ae55208c3ac7265394951e5092bcc2695611ff44d08d5b12ac18 ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb2fab774811fdf104d83389f7757a198b04ea3f2cbdabe077f7f828a386ee8e094 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#क्रूस_sense_1> ;
+            sh:resultMessage "No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources." ;
+            sh:resultPath _:cb1a72600e74421ae55208c3ac7265394951e5092bcc2695611ff44d08d5b12ac18 ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb2fab774811fdf104d83389f7757a198b04ea3f2cbdabe077f7f828a386ee8e094 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#कर्नल_entry> ;
+            sh:resultMessage "Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#कर्नल_entry>->rdfs:label" ;
+            sh:resultPath rdfs:label ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb26aa2c513faab5f19c992249d0af488489dec1d50170b874f7fc6e2f4fd836648 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#सितंबर_sense> ;
+            sh:resultMessage "No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources." ;
+            sh:resultPath _:cb1a72600e74421ae55208c3ac7265394951e5092bcc2695611ff44d08d5b12ac18 ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb2fab774811fdf104d83389f7757a198b04ea3f2cbdabe077f7f828a386ee8e094 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#कंडीलिया_sense> ;
+            sh:resultMessage "No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources." ;
+            sh:resultPath _:cb1a72600e74421ae55208c3ac7265394951e5092bcc2695611ff44d08d5b12ac18 ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb2fab774811fdf104d83389f7757a198b04ea3f2cbdabe077f7f828a386ee8e094 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#रसीद_sense> ;
+            sh:resultMessage "No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources." ;
+            sh:resultPath _:cb1a72600e74421ae55208c3ac7265394951e5092bcc2695611ff44d08d5b12ac18 ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb2fab774811fdf104d83389f7757a198b04ea3f2cbdabe077f7f828a386ee8e094 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#बस_entry> ;
+            sh:resultMessage "Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#बस_entry>->rdfs:label" ;
+            sh:resultPath rdfs:label ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb26aa2c513faab5f19c992249d0af488489dec1d50170b874f7fc6e2f4fd836648 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#फ़ीता_entry> ;
+            sh:resultMessage "Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#फ़ीता_entry>->rdfs:label" ;
+            sh:resultPath rdfs:label ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape _:cb26aa2c513faab5f19c992249d0af488489dec1d50170b874f7fc6e2f4fd836648 ] .
+
+_:N0a716ed918b4456ca7561c71a2d3f1fd rdf:first ontolex:reference ;
+    rdf:rest ( [ sh:inversePath ontolex:isReferenceOf ] ) .
+
+_:N7564537835b74c8cbc91023ead7ce98d rdf:first ontolex:reference ;
+    rdf:rest ( [ sh:inversePath ontolex:isReferenceOf ] ) .
+
+_:N9e47017e2473401fa8ab0472a4446959 sh:alternativePath _:N0a716ed918b4456ca7561c71a2d3f1fd .
+
+_:cb26aa2c513faab5f19c992249d0af488489dec1d50170b874f7fc6e2f4fd836648 sh:minCount 1 ;
+    sh:name "Lexical Entry Label" ;
+    sh:path rdfs:label ;
+    sh:severity sh:Warning .
+
+_:cb1a72600e74421ae55208c3ac7265394951e5092bcc2695611ff44d08d5b12ac18 sh:alternativePath _:N7564537835b74c8cbc91023ead7ce98d .
+
+_:cb2fab774811fdf104d83389f7757a198b04ea3f2cbdabe077f7f828a386ee8e094 sh:description "A lexical sense should refer to an ontological resource." ;
+    sh:message "No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources." ;
+    sh:minCount 1 ;
+    sh:name "Reference Existence" ;
+    sh:path _:N9e47017e2473401fa8ab0472a4446959 ;
+    sh:severity sh:Warning .
+

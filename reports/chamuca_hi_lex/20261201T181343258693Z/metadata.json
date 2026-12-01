@@ -1,0 +1,28 @@
+{
+    "dataset": "C:\\Users\\ANASFAHADASLAMKHAN\\Github\\SHACL4OntoLex\\datasets\\chamuca_hi_lex.rdf",
+    "dataset_sha256": "41d0ea395af4ee7780f1df35400711efc24bd8aac7e0c31ace2df372a055cbe5",
+    "shapes": "C:\\Users\\ANASFAHADASLAMKHAN\\Github\\SHACL4OntoLex\\shapes\\ontolex-shapes.ttl",
+    "shapes_sha256": "56624ea4bcf7a03482aee672f77d013aba0c7b01e7d0093809c1460497a10a3f",
+    "validation_date_utc": "2026-12-01T18:13:43.258693+00:00",
+    "inference": "none",
+    "allow_warnings": false,
+    "allow_infos": false,
+    "conforms": false,
+    "rdf_triples": 3410,
+    "explicit_lexical_entries": 106,
+    "explicit_forms": 277,
+    "explicit_senses": 127,
+    "explicit_lexical_concepts": 0,
+    "explicit_lexicons": 1,
+    "validation_results": 233,
+    "violations": 0,
+    "warnings": 233,
+    "infos": 0,
+    "distinct_focus_nodes": 233,
+    "loading_seconds": 0.152,
+    "validation_seconds": 0.216,
+    "software_versions": {
+        "rdflib": "7.6.0",
+        "pyshacl": "0.40.2"
+    }
+}

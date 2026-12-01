@@ -1,0 +1,1401 @@
+Validation Report
+Conforms: False
+Results (233):
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:description Literal("A lexical sense should refer to an ontological resource.") ; sh:message Literal("No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.") ; sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Reference Existence") ; sh:path [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ] ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#अँग्रेज़_sense>
+	Result Path: [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ]
+	Message: No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:description Literal("A lexical sense should refer to an ontological resource.") ; sh:message Literal("No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.") ; sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Reference Existence") ; sh:path [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ] ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#अंग्रेज़_sense>
+	Result Path: [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ]
+	Message: No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:description Literal("A lexical sense should refer to an ontological resource.") ; sh:message Literal("No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.") ; sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Reference Existence") ; sh:path [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ] ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#अंबर_sense>
+	Result Path: [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ]
+	Message: No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:description Literal("A lexical sense should refer to an ontological resource.") ; sh:message Literal("No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.") ; sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Reference Existence") ; sh:path [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ] ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#अक्तूबर_sense>
+	Result Path: [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ]
+	Message: No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:description Literal("A lexical sense should refer to an ontological resource.") ; sh:message Literal("No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.") ; sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Reference Existence") ; sh:path [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ] ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#अगस्त_sense>
+	Result Path: [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ]
+	Message: No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:description Literal("A lexical sense should refer to an ontological resource.") ; sh:message Literal("No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.") ; sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Reference Existence") ; sh:path [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ] ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#अचार_sense>
+	Result Path: [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ]
+	Message: No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:description Literal("A lexical sense should refer to an ontological resource.") ; sh:message Literal("No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.") ; sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Reference Existence") ; sh:path [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ] ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#अनन्नास_sense>
+	Result Path: [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ]
+	Message: No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:description Literal("A lexical sense should refer to an ontological resource.") ; sh:message Literal("No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.") ; sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Reference Existence") ; sh:path [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ] ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#अनीसून_sense>
+	Result Path: [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ]
+	Message: No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:description Literal("A lexical sense should refer to an ontological resource.") ; sh:message Literal("No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.") ; sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Reference Existence") ; sh:path [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ] ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#अलमारी_sense>
+	Result Path: [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ]
+	Message: No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:description Literal("A lexical sense should refer to an ontological resource.") ; sh:message Literal("No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.") ; sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Reference Existence") ; sh:path [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ] ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#अस्तबल_sense>
+	Result Path: [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ]
+	Message: No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:description Literal("A lexical sense should refer to an ontological resource.") ; sh:message Literal("No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.") ; sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Reference Existence") ; sh:path [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ] ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#अस्पताल_sense>
+	Result Path: [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ]
+	Message: No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:description Literal("A lexical sense should refer to an ontological resource.") ; sh:message Literal("No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.") ; sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Reference Existence") ; sh:path [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ] ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#आमीन_sense>
+	Result Path: [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ]
+	Message: No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:description Literal("A lexical sense should refer to an ontological resource.") ; sh:message Literal("No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.") ; sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Reference Existence") ; sh:path [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ] ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#आया_sense>
+	Result Path: [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ]
+	Message: No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:description Literal("A lexical sense should refer to an ontological resource.") ; sh:message Literal("No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.") ; sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Reference Existence") ; sh:path [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ] ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#आलपीन_sense_1>
+	Result Path: [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ]
+	Message: No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:description Literal("A lexical sense should refer to an ontological resource.") ; sh:message Literal("No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.") ; sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Reference Existence") ; sh:path [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ] ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#आलपीन_sense_2>
+	Result Path: [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ]
+	Message: No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:description Literal("A lexical sense should refer to an ontological resource.") ; sh:message Literal("No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.") ; sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Reference Existence") ; sh:path [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ] ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#आलमनक_sense>
+	Result Path: [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ]
+	Message: No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:description Literal("A lexical sense should refer to an ontological resource.") ; sh:message Literal("No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.") ; sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Reference Existence") ; sh:path [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ] ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#इस्तरी_sense>
+	Result Path: [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ]
+	Message: No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:description Literal("A lexical sense should refer to an ontological resource.") ; sh:message Literal("No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.") ; sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Reference Existence") ; sh:path [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ] ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#इस्पात_sense>
+	Result Path: [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ]
+	Message: No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:description Literal("A lexical sense should refer to an ontological resource.") ; sh:message Literal("No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.") ; sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Reference Existence") ; sh:path [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ] ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#ओलंदेज़_sense>
+	Result Path: [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ]
+	Message: No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:description Literal("A lexical sense should refer to an ontological resource.") ; sh:message Literal("No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.") ; sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Reference Existence") ; sh:path [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ] ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#कंडीलिया_sense>
+	Result Path: [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ]
+	Message: No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:description Literal("A lexical sense should refer to an ontological resource.") ; sh:message Literal("No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.") ; sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Reference Existence") ; sh:path [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ] ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#कंदील_sense>
+	Result Path: [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ]
+	Message: No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:description Literal("A lexical sense should refer to an ontological resource.") ; sh:message Literal("No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.") ; sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Reference Existence") ; sh:path [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ] ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#कंपू_sense_1>
+	Result Path: [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ]
+	Message: No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:description Literal("A lexical sense should refer to an ontological resource.") ; sh:message Literal("No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.") ; sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Reference Existence") ; sh:path [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ] ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#कंपू_sense_2>
+	Result Path: [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ]
+	Message: No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:description Literal("A lexical sense should refer to an ontological resource.") ; sh:message Literal("No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.") ; sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Reference Existence") ; sh:path [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ] ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#कंपू_sense_3>
+	Result Path: [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ]
+	Message: No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:description Literal("A lexical sense should refer to an ontological resource.") ; sh:message Literal("No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.") ; sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Reference Existence") ; sh:path [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ] ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#कंपू_sense_4>
+	Result Path: [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ]
+	Message: No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:description Literal("A lexical sense should refer to an ontological resource.") ; sh:message Literal("No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.") ; sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Reference Existence") ; sh:path [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ] ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#कप्तान_sense>
+	Result Path: [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ]
+	Message: No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:description Literal("A lexical sense should refer to an ontological resource.") ; sh:message Literal("No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.") ; sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Reference Existence") ; sh:path [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ] ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#कमरा_sense>
+	Result Path: [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ]
+	Message: No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:description Literal("A lexical sense should refer to an ontological resource.") ; sh:message Literal("No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.") ; sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Reference Existence") ; sh:path [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ] ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#करमरिया_sense>
+	Result Path: [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ]
+	Message: No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:description Literal("A lexical sense should refer to an ontological resource.") ; sh:message Literal("No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.") ; sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Reference Existence") ; sh:path [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ] ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#करूबीम_sense>
+	Result Path: [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ]
+	Message: No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:description Literal("A lexical sense should refer to an ontological resource.") ; sh:message Literal("No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.") ; sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Reference Existence") ; sh:path [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ] ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#कर्नल_sense>
+	Result Path: [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ]
+	Message: No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:description Literal("A lexical sense should refer to an ontological resource.") ; sh:message Literal("No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.") ; sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Reference Existence") ; sh:path [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ] ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#कलापट्टी_sense_1>
+	Result Path: [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ]
+	Message: No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:description Literal("A lexical sense should refer to an ontological resource.") ; sh:message Literal("No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.") ; sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Reference Existence") ; sh:path [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ] ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#कलापट्टी_sense_2>
+	Result Path: [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ]
+	Message: No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:description Literal("A lexical sense should refer to an ontological resource.") ; sh:message Literal("No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.") ; sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Reference Existence") ; sh:path [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ] ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#क़मीज़_sense>
+	Result Path: [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ]
+	Message: No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:description Literal("A lexical sense should refer to an ontological resource.") ; sh:message Literal("No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.") ; sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Reference Existence") ; sh:path [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ] ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#काज_sense>
+	Result Path: [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ]
+	Message: No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:description Literal("A lexical sense should refer to an ontological resource.") ; sh:message Literal("No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.") ; sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Reference Existence") ; sh:path [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ] ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#काजू_sense>
+	Result Path: [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ]
+	Message: No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:description Literal("A lexical sense should refer to an ontological resource.") ; sh:message Literal("No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.") ; sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Reference Existence") ; sh:path [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ] ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#कारतूस_sense>
+	Result Path: [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ]
+	Message: No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:description Literal("A lexical sense should refer to an ontological resource.") ; sh:message Literal("No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.") ; sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Reference Existence") ; sh:path [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ] ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#कारबाइन_sense>
+	Result Path: [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ]
+	Message: No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:description Literal("A lexical sense should refer to an ontological resource.") ; sh:message Literal("No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.") ; sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Reference Existence") ; sh:path [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ] ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#किराँची_sense_1>
+	Result Path: [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ]
+	Message: No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:description Literal("A lexical sense should refer to an ontological resource.") ; sh:message Literal("No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.") ; sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Reference Existence") ; sh:path [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ] ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#किराँची_sense_2>
+	Result Path: [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ]
+	Message: No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:description Literal("A lexical sense should refer to an ontological resource.") ; sh:message Literal("No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.") ; sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Reference Existence") ; sh:path [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ] ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#कुनिया_sense>
+	Result Path: [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ]
+	Message: No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:description Literal("A lexical sense should refer to an ontological resource.") ; sh:message Literal("No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.") ; sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Reference Existence") ; sh:path [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ] ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#कैथोलिक_sense>
+	Result Path: [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ]
+	Message: No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:description Literal("A lexical sense should refer to an ontological resource.") ; sh:message Literal("No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.") ; sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Reference Existence") ; sh:path [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ] ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#कोचवान_sense>
+	Result Path: [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ]
+	Message: No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:description Literal("A lexical sense should refer to an ontological resource.") ; sh:message Literal("No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.") ; sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Reference Existence") ; sh:path [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ] ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#क्रिस्तान_sense>
+	Result Path: [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ]
+	Message: No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:description Literal("A lexical sense should refer to an ontological resource.") ; sh:message Literal("No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.") ; sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Reference Existence") ; sh:path [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ] ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#क्रूस_sense_1>
+	Result Path: [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ]
+	Message: No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:description Literal("A lexical sense should refer to an ontological resource.") ; sh:message Literal("No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.") ; sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Reference Existence") ; sh:path [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ] ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#क्रूस_sense_2>
+	Result Path: [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ]
+	Message: No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:description Literal("A lexical sense should refer to an ontological resource.") ; sh:message Literal("No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.") ; sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Reference Existence") ; sh:path [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ] ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#गिरजा_sense_1>
+	Result Path: [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ]
+	Message: No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:description Literal("A lexical sense should refer to an ontological resource.") ; sh:message Literal("No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.") ; sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Reference Existence") ; sh:path [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ] ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#गिरजा_sense_2>
+	Result Path: [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ]
+	Message: No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:description Literal("A lexical sense should refer to an ontological resource.") ; sh:message Literal("No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.") ; sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Reference Existence") ; sh:path [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ] ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#गुदाम_sense>
+	Result Path: [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ]
+	Message: No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:description Literal("A lexical sense should refer to an ontological resource.") ; sh:message Literal("No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.") ; sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Reference Existence") ; sh:path [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ] ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#गोदाम_sense>
+	Result Path: [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ]
+	Message: No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:description Literal("A lexical sense should refer to an ontological resource.") ; sh:message Literal("No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.") ; sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Reference Existence") ; sh:path [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ] ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#गोभी_sense_1>
+	Result Path: [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ]
+	Message: No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:description Literal("A lexical sense should refer to an ontological resource.") ; sh:message Literal("No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.") ; sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Reference Existence") ; sh:path [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ] ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#गोभी_sense_2>
+	Result Path: [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ]
+	Message: No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:description Literal("A lexical sense should refer to an ontological resource.") ; sh:message Literal("No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.") ; sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Reference Existence") ; sh:path [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ] ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#चपात_sense>
+	Result Path: [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ]
+	Message: No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:description Literal("A lexical sense should refer to an ontological resource.") ; sh:message Literal("No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.") ; sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Reference Existence") ; sh:path [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ] ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#चाबी_sense>
+	Result Path: [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ]
+	Message: No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:description Literal("A lexical sense should refer to an ontological resource.") ; sh:message Literal("No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.") ; sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Reference Existence") ; sh:path [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ] ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#चाय_sense_1>
+	Result Path: [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ]
+	Message: No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:description Literal("A lexical sense should refer to an ontological resource.") ; sh:message Literal("No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.") ; sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Reference Existence") ; sh:path [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ] ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#चाय_sense_2>
+	Result Path: [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ]
+	Message: No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:description Literal("A lexical sense should refer to an ontological resource.") ; sh:message Literal("No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.") ; sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Reference Existence") ; sh:path [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ] ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#छापा_sense>
+	Result Path: [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ]
+	Message: No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:description Literal("A lexical sense should refer to an ontological resource.") ; sh:message Literal("No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.") ; sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Reference Existence") ; sh:path [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ] ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#जंगला_sense_1>
+	Result Path: [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ]
+	Message: No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:description Literal("A lexical sense should refer to an ontological resource.") ; sh:message Literal("No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.") ; sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Reference Existence") ; sh:path [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ] ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#जंगला_sense_2>
+	Result Path: [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ]
+	Message: No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:description Literal("A lexical sense should refer to an ontological resource.") ; sh:message Literal("No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.") ; sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Reference Existence") ; sh:path [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ] ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#जुआ_sense>
+	Result Path: [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ]
+	Message: No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:description Literal("A lexical sense should refer to an ontological resource.") ; sh:message Literal("No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.") ; sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Reference Existence") ; sh:path [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ] ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#जुआरी_sense>
+	Result Path: [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ]
+	Message: No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:description Literal("A lexical sense should refer to an ontological resource.") ; sh:message Literal("No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.") ; sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Reference Existence") ; sh:path [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ] ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#जेंटू_sense>
+	Result Path: [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ]
+	Message: No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:description Literal("A lexical sense should refer to an ontological resource.") ; sh:message Literal("No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.") ; sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Reference Existence") ; sh:path [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ] ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#डीसिल्वा_sense>
+	Result Path: [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ]
+	Message: No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:description Literal("A lexical sense should refer to an ontological resource.") ; sh:message Literal("No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.") ; sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Reference Existence") ; sh:path [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ] ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#तंबाकू_sense>
+	Result Path: [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ]
+	Message: No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:description Literal("A lexical sense should refer to an ontological resource.") ; sh:message Literal("No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.") ; sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Reference Existence") ; sh:path [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ] ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#तंबूरा_sense>
+	Result Path: [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ]
+	Message: No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:description Literal("A lexical sense should refer to an ontological resource.") ; sh:message Literal("No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.") ; sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Reference Existence") ; sh:path [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ] ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#तुरंज_sense>
+	Result Path: [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ]
+	Message: No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:description Literal("A lexical sense should refer to an ontological resource.") ; sh:message Literal("No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.") ; sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Reference Existence") ; sh:path [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ] ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#तूफ़ान_sense_1>
+	Result Path: [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ]
+	Message: No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:description Literal("A lexical sense should refer to an ontological resource.") ; sh:message Literal("No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.") ; sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Reference Existence") ; sh:path [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ] ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#तूफ़ान_sense_2>
+	Result Path: [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ]
+	Message: No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:description Literal("A lexical sense should refer to an ontological resource.") ; sh:message Literal("No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.") ; sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Reference Existence") ; sh:path [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ] ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#तूसदान_sense>
+	Result Path: [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ]
+	Message: No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:description Literal("A lexical sense should refer to an ontological resource.") ; sh:message Literal("No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.") ; sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Reference Existence") ; sh:path [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ] ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#तौलिया_sense>
+	Result Path: [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ]
+	Message: No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:description Literal("A lexical sense should refer to an ontological resource.") ; sh:message Literal("No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.") ; sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Reference Existence") ; sh:path [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ] ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#दिसंबर_sense>
+	Result Path: [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ]
+	Message: No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:description Literal("A lexical sense should refer to an ontological resource.") ; sh:message Literal("No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.") ; sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Reference Existence") ; sh:path [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ] ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#नीलाम_sense>
+	Result Path: [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ]
+	Message: No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:description Literal("A lexical sense should refer to an ontological resource.") ; sh:message Literal("No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.") ; sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Reference Existence") ; sh:path [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ] ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#पपीता_sense>
+	Result Path: [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ]
+	Message: No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:description Literal("A lexical sense should refer to an ontological resource.") ; sh:message Literal("No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.") ; sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Reference Existence") ; sh:path [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ] ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#परात_sense>
+	Result Path: [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ]
+	Message: No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:description Literal("A lexical sense should refer to an ontological resource.") ; sh:message Literal("No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.") ; sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Reference Existence") ; sh:path [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ] ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#पादरी_sense>
+	Result Path: [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ]
+	Message: No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:description Literal("A lexical sense should refer to an ontological resource.") ; sh:message Literal("No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.") ; sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Reference Existence") ; sh:path [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ] ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#पाव-रोटी_sense>
+	Result Path: [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ]
+	Message: No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:description Literal("A lexical sense should refer to an ontological resource.") ; sh:message Literal("No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.") ; sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Reference Existence") ; sh:path [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ] ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#पिरिच_sense_1>
+	Result Path: [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ]
+	Message: No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:description Literal("A lexical sense should refer to an ontological resource.") ; sh:message Literal("No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.") ; sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Reference Existence") ; sh:path [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ] ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#पिरिच_sense_2>
+	Result Path: [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ]
+	Message: No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:description Literal("A lexical sense should refer to an ontological resource.") ; sh:message Literal("No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.") ; sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Reference Existence") ; sh:path [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ] ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#पिस्तौल_sense>
+	Result Path: [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ]
+	Message: No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:description Literal("A lexical sense should refer to an ontological resource.") ; sh:message Literal("No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.") ; sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Reference Existence") ; sh:path [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ] ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#पीपा_sense>
+	Result Path: [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ]
+	Message: No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:description Literal("A lexical sense should refer to an ontological resource.") ; sh:message Literal("No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.") ; sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Reference Existence") ; sh:path [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ] ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#पीरू_sense>
+	Result Path: [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ]
+	Message: No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:description Literal("A lexical sense should refer to an ontological resource.") ; sh:message Literal("No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.") ; sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Reference Existence") ; sh:path [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ] ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#पुलिस_sense>
+	Result Path: [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ]
+	Message: No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:description Literal("A lexical sense should refer to an ontological resource.") ; sh:message Literal("No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.") ; sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Reference Existence") ; sh:path [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ] ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#फ़ालतू_sense_1>
+	Result Path: [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ]
+	Message: No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:description Literal("A lexical sense should refer to an ontological resource.") ; sh:message Literal("No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.") ; sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Reference Existence") ; sh:path [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ] ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#फ़ालतू_sense_2>
+	Result Path: [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ]
+	Message: No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:description Literal("A lexical sense should refer to an ontological resource.") ; sh:message Literal("No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.") ; sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Reference Existence") ; sh:path [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ] ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#फ़ालतू_sense_3>
+	Result Path: [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ]
+	Message: No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:description Literal("A lexical sense should refer to an ontological resource.") ; sh:message Literal("No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.") ; sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Reference Existence") ; sh:path [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ] ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#बंबा_sense_1>
+	Result Path: [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ]
+	Message: No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:description Literal("A lexical sense should refer to an ontological resource.") ; sh:message Literal("No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.") ; sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Reference Existence") ; sh:path [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ] ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#बंबा_sense_2>
+	Result Path: [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ]
+	Message: No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:description Literal("A lexical sense should refer to an ontological resource.") ; sh:message Literal("No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.") ; sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Reference Existence") ; sh:path [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ] ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#बजरा_sense>
+	Result Path: [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ]
+	Message: No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:description Literal("A lexical sense should refer to an ontological resource.") ; sh:message Literal("No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.") ; sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Reference Existence") ; sh:path [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ] ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#बटन_sense_1>
+	Result Path: [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ]
+	Message: No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:description Literal("A lexical sense should refer to an ontological resource.") ; sh:message Literal("No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.") ; sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Reference Existence") ; sh:path [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ] ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#बटन_sense_2>
+	Result Path: [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ]
+	Message: No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:description Literal("A lexical sense should refer to an ontological resource.") ; sh:message Literal("No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.") ; sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Reference Existence") ; sh:path [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ] ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#बरमा_sense>
+	Result Path: [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ]
+	Message: No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:description Literal("A lexical sense should refer to an ontological resource.") ; sh:message Literal("No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.") ; sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Reference Existence") ; sh:path [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ] ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#बरामदा_sense>
+	Result Path: [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ]
+	Message: No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:description Literal("A lexical sense should refer to an ontological resource.") ; sh:message Literal("No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.") ; sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Reference Existence") ; sh:path [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ] ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#बस_sense>
+	Result Path: [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ]
+	Message: No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:description Literal("A lexical sense should refer to an ontological resource.") ; sh:message Literal("No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.") ; sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Reference Existence") ; sh:path [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ] ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#बाप्तिस्मा_sense>
+	Result Path: [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ]
+	Message: No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:description Literal("A lexical sense should refer to an ontological resource.") ; sh:message Literal("No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.") ; sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Reference Existence") ; sh:path [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ] ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#बालटी_sense>
+	Result Path: [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ]
+	Message: No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:description Literal("A lexical sense should refer to an ontological resource.") ; sh:message Literal("No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.") ; sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Reference Existence") ; sh:path [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ] ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#बासन_sense>
+	Result Path: [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ]
+	Message: No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:description Literal("A lexical sense should refer to an ontological resource.") ; sh:message Literal("No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.") ; sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Reference Existence") ; sh:path [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ] ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#बिस्कुट_sense>
+	Result Path: [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ]
+	Message: No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:description Literal("A lexical sense should refer to an ontological resource.") ; sh:message Literal("No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.") ; sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Reference Existence") ; sh:path [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ] ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#बैंगन_sense>
+	Result Path: [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ]
+	Message: No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:description Literal("A lexical sense should refer to an ontological resource.") ; sh:message Literal("No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.") ; sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Reference Existence") ; sh:path [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ] ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#बोतल_sense>
+	Result Path: [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ]
+	Message: No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:description Literal("A lexical sense should refer to an ontological resource.") ; sh:message Literal("No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.") ; sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Reference Existence") ; sh:path [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ] ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#भाप_sense_1>
+	Result Path: [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ]
+	Message: No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:description Literal("A lexical sense should refer to an ontological resource.") ; sh:message Literal("No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.") ; sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Reference Existence") ; sh:path [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ] ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#भाप_sense_2>
+	Result Path: [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ]
+	Message: No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:description Literal("A lexical sense should refer to an ontological resource.") ; sh:message Literal("No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.") ; sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Reference Existence") ; sh:path [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ] ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#मरमर_sense>
+	Result Path: [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ]
+	Message: No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:description Literal("A lexical sense should refer to an ontological resource.") ; sh:message Literal("No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.") ; sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Reference Existence") ; sh:path [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ] ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#मस्तीसा_sense>
+	Result Path: [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ]
+	Message: No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:description Literal("A lexical sense should refer to an ontological resource.") ; sh:message Literal("No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.") ; sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Reference Existence") ; sh:path [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ] ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#मस्तूल_sense>
+	Result Path: [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ]
+	Message: No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:description Literal("A lexical sense should refer to an ontological resource.") ; sh:message Literal("No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.") ; sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Reference Existence") ; sh:path [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ] ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#मारतौल_sense>
+	Result Path: [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ]
+	Message: No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:description Literal("A lexical sense should refer to an ontological resource.") ; sh:message Literal("No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.") ; sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Reference Existence") ; sh:path [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ] ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#मास-कबार_sense>
+	Result Path: [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ]
+	Message: No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:description Literal("A lexical sense should refer to an ontological resource.") ; sh:message Literal("No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.") ; sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Reference Existence") ; sh:path [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ] ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#मिस्तरी_sense>
+	Result Path: [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ]
+	Message: No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:description Literal("A lexical sense should refer to an ontological resource.") ; sh:message Literal("No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.") ; sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Reference Existence") ; sh:path [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ] ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#मिस्त्री_sense>
+	Result Path: [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ]
+	Message: No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:description Literal("A lexical sense should refer to an ontological resource.") ; sh:message Literal("No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.") ; sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Reference Existence") ; sh:path [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ] ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#मुसंबी_sense>
+	Result Path: [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ]
+	Message: No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:description Literal("A lexical sense should refer to an ontological resource.") ; sh:message Literal("No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.") ; sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Reference Existence") ; sh:path [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ] ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#मेज़_sense>
+	Result Path: [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ]
+	Message: No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:description Literal("A lexical sense should refer to an ontological resource.") ; sh:message Literal("No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.") ; sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Reference Existence") ; sh:path [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ] ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#रतल_sense>
+	Result Path: [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ]
+	Message: No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:description Literal("A lexical sense should refer to an ontological resource.") ; sh:message Literal("No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.") ; sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Reference Existence") ; sh:path [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ] ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#रसीद_sense>
+	Result Path: [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ]
+	Message: No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:description Literal("A lexical sense should refer to an ontological resource.") ; sh:message Literal("No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.") ; sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Reference Existence") ; sh:path [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ] ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#लंगूचा_sense>
+	Result Path: [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ]
+	Message: No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:description Literal("A lexical sense should refer to an ontological resource.") ; sh:message Literal("No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.") ; sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Reference Existence") ; sh:path [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ] ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#लैंप_sense>
+	Result Path: [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ]
+	Message: No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:description Literal("A lexical sense should refer to an ontological resource.") ; sh:message Literal("No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.") ; sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Reference Existence") ; sh:path [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ] ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#वरमेल्हो_sense>
+	Result Path: [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ]
+	Message: No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:description Literal("A lexical sense should refer to an ontological resource.") ; sh:message Literal("No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.") ; sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Reference Existence") ; sh:path [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ] ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#शर्ती_sense_1>
+	Result Path: [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ]
+	Message: No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:description Literal("A lexical sense should refer to an ontological resource.") ; sh:message Literal("No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.") ; sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Reference Existence") ; sh:path [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ] ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#शर्ती_sense_2>
+	Result Path: [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ]
+	Message: No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:description Literal("A lexical sense should refer to an ontological resource.") ; sh:message Literal("No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.") ; sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Reference Existence") ; sh:path [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ] ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#सलाद_sense>
+	Result Path: [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ]
+	Message: No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:description Literal("A lexical sense should refer to an ontological resource.") ; sh:message Literal("No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.") ; sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Reference Existence") ; sh:path [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ] ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#सागू_sense>
+	Result Path: [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ]
+	Message: No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:description Literal("A lexical sense should refer to an ontological resource.") ; sh:message Literal("No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.") ; sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Reference Existence") ; sh:path [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ] ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#साबुन_sense>
+	Result Path: [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ]
+	Message: No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:description Literal("A lexical sense should refer to an ontological resource.") ; sh:message Literal("No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.") ; sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Reference Existence") ; sh:path [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ] ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#साया_sense>
+	Result Path: [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ]
+	Message: No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:description Literal("A lexical sense should refer to an ontological resource.") ; sh:message Literal("No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.") ; sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Reference Existence") ; sh:path [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ] ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#सालसा_sense>
+	Result Path: [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ]
+	Message: No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:description Literal("A lexical sense should refer to an ontological resource.") ; sh:message Literal("No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.") ; sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Reference Existence") ; sh:path [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ] ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#सितंबर_sense>
+	Result Path: [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ]
+	Message: No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:description Literal("A lexical sense should refer to an ontological resource.") ; sh:message Literal("No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.") ; sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Reference Existence") ; sh:path [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ] ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#हलमरिया_sense>
+	Result Path: [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ]
+	Message: No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:description Literal("A lexical sense should refer to an ontological resource.") ; sh:message Literal("No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.") ; sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Reference Existence") ; sh:path [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ] ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#फ़रमा_sense>
+	Result Path: [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ]
+	Message: No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:description Literal("A lexical sense should refer to an ontological resource.") ; sh:message Literal("No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.") ; sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Reference Existence") ; sh:path [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ] ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#फ़ीता_sense_1>
+	Result Path: [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ]
+	Message: No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:description Literal("A lexical sense should refer to an ontological resource.") ; sh:message Literal("No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.") ; sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Reference Existence") ; sh:path [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ] ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#फ़ीता_sense_2>
+	Result Path: [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ]
+	Message: No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:description Literal("A lexical sense should refer to an ontological resource.") ; sh:message Literal("No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.") ; sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Reference Existence") ; sh:path [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ] ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#फ़ीता_sense_3>
+	Result Path: [ sh:alternativePath ( ontolex:reference [ sh:inversePath ontolex:isReferenceOf ] ) ]
+	Message: No ontological reference has been specified for this lexical sense. Although OntoLex formally requires a reference, its absence may be justified in traditional lexicographic resources.
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Lexical Entry Label") ; sh:path rdfs:label ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#अँग्रेज़_entry>
+	Result Path: rdfs:label
+	Message: Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#अँग्रेज़_entry>->rdfs:label
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Lexical Entry Label") ; sh:path rdfs:label ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#अंग्रेज़_entry>
+	Result Path: rdfs:label
+	Message: Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#अंग्रेज़_entry>->rdfs:label
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Lexical Entry Label") ; sh:path rdfs:label ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#अंबर_entry>
+	Result Path: rdfs:label
+	Message: Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#अंबर_entry>->rdfs:label
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Lexical Entry Label") ; sh:path rdfs:label ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#अक्तूबर_entry>
+	Result Path: rdfs:label
+	Message: Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#अक्तूबर_entry>->rdfs:label
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Lexical Entry Label") ; sh:path rdfs:label ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#अगस्त_entry>
+	Result Path: rdfs:label
+	Message: Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#अगस्त_entry>->rdfs:label
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Lexical Entry Label") ; sh:path rdfs:label ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#अचार_entry>
+	Result Path: rdfs:label
+	Message: Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#अचार_entry>->rdfs:label
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Lexical Entry Label") ; sh:path rdfs:label ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#अनन्नास_entry>
+	Result Path: rdfs:label
+	Message: Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#अनन्नास_entry>->rdfs:label
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Lexical Entry Label") ; sh:path rdfs:label ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#अनीसून_entry>
+	Result Path: rdfs:label
+	Message: Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#अनीसून_entry>->rdfs:label
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Lexical Entry Label") ; sh:path rdfs:label ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#अलमारी_entry>
+	Result Path: rdfs:label
+	Message: Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#अलमारी_entry>->rdfs:label
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Lexical Entry Label") ; sh:path rdfs:label ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#अस्तबल_entry>
+	Result Path: rdfs:label
+	Message: Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#अस्तबल_entry>->rdfs:label
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Lexical Entry Label") ; sh:path rdfs:label ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#अस्पताल_entry>
+	Result Path: rdfs:label
+	Message: Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#अस्पताल_entry>->rdfs:label
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Lexical Entry Label") ; sh:path rdfs:label ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#आमीन_entry>
+	Result Path: rdfs:label
+	Message: Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#आमीन_entry>->rdfs:label
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Lexical Entry Label") ; sh:path rdfs:label ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#आया_entry>
+	Result Path: rdfs:label
+	Message: Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#आया_entry>->rdfs:label
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Lexical Entry Label") ; sh:path rdfs:label ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#आलपीन_entry>
+	Result Path: rdfs:label
+	Message: Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#आलपीन_entry>->rdfs:label
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Lexical Entry Label") ; sh:path rdfs:label ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#आलमनक_entry>
+	Result Path: rdfs:label
+	Message: Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#आलमनक_entry>->rdfs:label
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Lexical Entry Label") ; sh:path rdfs:label ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#इस्तरी_entry>
+	Result Path: rdfs:label
+	Message: Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#इस्तरी_entry>->rdfs:label
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Lexical Entry Label") ; sh:path rdfs:label ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#इस्पात_entry>
+	Result Path: rdfs:label
+	Message: Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#इस्पात_entry>->rdfs:label
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Lexical Entry Label") ; sh:path rdfs:label ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#ओलंदेज़_entry>
+	Result Path: rdfs:label
+	Message: Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#ओलंदेज़_entry>->rdfs:label
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Lexical Entry Label") ; sh:path rdfs:label ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#कंडीलिया_entry>
+	Result Path: rdfs:label
+	Message: Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#कंडीलिया_entry>->rdfs:label
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Lexical Entry Label") ; sh:path rdfs:label ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#कंदील_entry>
+	Result Path: rdfs:label
+	Message: Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#कंदील_entry>->rdfs:label
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Lexical Entry Label") ; sh:path rdfs:label ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#कंपू_entry>
+	Result Path: rdfs:label
+	Message: Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#कंपू_entry>->rdfs:label
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Lexical Entry Label") ; sh:path rdfs:label ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#कप्तान_entry>
+	Result Path: rdfs:label
+	Message: Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#कप्तान_entry>->rdfs:label
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Lexical Entry Label") ; sh:path rdfs:label ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#कमरा_entry>
+	Result Path: rdfs:label
+	Message: Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#कमरा_entry>->rdfs:label
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Lexical Entry Label") ; sh:path rdfs:label ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#करमरिया_entry>
+	Result Path: rdfs:label
+	Message: Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#करमरिया_entry>->rdfs:label
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Lexical Entry Label") ; sh:path rdfs:label ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#करूबीम_entry>
+	Result Path: rdfs:label
+	Message: Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#करूबीम_entry>->rdfs:label
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Lexical Entry Label") ; sh:path rdfs:label ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#कर्नल_entry>
+	Result Path: rdfs:label
+	Message: Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#कर्नल_entry>->rdfs:label
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Lexical Entry Label") ; sh:path rdfs:label ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#कलापट्टी_entry>
+	Result Path: rdfs:label
+	Message: Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#कलापट्टी_entry>->rdfs:label
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Lexical Entry Label") ; sh:path rdfs:label ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#क़मीज़_entry>
+	Result Path: rdfs:label
+	Message: Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#क़मीज़_entry>->rdfs:label
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Lexical Entry Label") ; sh:path rdfs:label ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#काज_entry>
+	Result Path: rdfs:label
+	Message: Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#काज_entry>->rdfs:label
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Lexical Entry Label") ; sh:path rdfs:label ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#काजू_entry>
+	Result Path: rdfs:label
+	Message: Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#काजू_entry>->rdfs:label
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Lexical Entry Label") ; sh:path rdfs:label ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#कारतूस_entry>
+	Result Path: rdfs:label
+	Message: Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#कारतूस_entry>->rdfs:label
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Lexical Entry Label") ; sh:path rdfs:label ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#कारबाइन_entry>
+	Result Path: rdfs:label
+	Message: Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#कारबाइन_entry>->rdfs:label
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Lexical Entry Label") ; sh:path rdfs:label ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#किराँची_entry>
+	Result Path: rdfs:label
+	Message: Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#किराँची_entry>->rdfs:label
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Lexical Entry Label") ; sh:path rdfs:label ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#कुनिया_entry>
+	Result Path: rdfs:label
+	Message: Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#कुनिया_entry>->rdfs:label
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Lexical Entry Label") ; sh:path rdfs:label ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#कैथोलिक_entry>
+	Result Path: rdfs:label
+	Message: Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#कैथोलिक_entry>->rdfs:label
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Lexical Entry Label") ; sh:path rdfs:label ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#कोचवान_entry>
+	Result Path: rdfs:label
+	Message: Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#कोचवान_entry>->rdfs:label
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Lexical Entry Label") ; sh:path rdfs:label ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#क्रिस्तान_entry>
+	Result Path: rdfs:label
+	Message: Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#क्रिस्तान_entry>->rdfs:label
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Lexical Entry Label") ; sh:path rdfs:label ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#क्रूस_entry>
+	Result Path: rdfs:label
+	Message: Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#क्रूस_entry>->rdfs:label
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Lexical Entry Label") ; sh:path rdfs:label ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#गिरजा_entry>
+	Result Path: rdfs:label
+	Message: Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#गिरजा_entry>->rdfs:label
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Lexical Entry Label") ; sh:path rdfs:label ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#गुदाम_entry>
+	Result Path: rdfs:label
+	Message: Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#गुदाम_entry>->rdfs:label
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Lexical Entry Label") ; sh:path rdfs:label ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#गोदाम_entry>
+	Result Path: rdfs:label
+	Message: Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#गोदाम_entry>->rdfs:label
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Lexical Entry Label") ; sh:path rdfs:label ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#गोभी_entry>
+	Result Path: rdfs:label
+	Message: Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#गोभी_entry>->rdfs:label
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Lexical Entry Label") ; sh:path rdfs:label ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#चपात_entry>
+	Result Path: rdfs:label
+	Message: Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#चपात_entry>->rdfs:label
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Lexical Entry Label") ; sh:path rdfs:label ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#चाबी_entry>
+	Result Path: rdfs:label
+	Message: Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#चाबी_entry>->rdfs:label
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Lexical Entry Label") ; sh:path rdfs:label ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#चाय_entry>
+	Result Path: rdfs:label
+	Message: Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#चाय_entry>->rdfs:label
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Lexical Entry Label") ; sh:path rdfs:label ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#छापा_entry>
+	Result Path: rdfs:label
+	Message: Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#छापा_entry>->rdfs:label
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Lexical Entry Label") ; sh:path rdfs:label ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#जंगला_entry>
+	Result Path: rdfs:label
+	Message: Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#जंगला_entry>->rdfs:label
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Lexical Entry Label") ; sh:path rdfs:label ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#जुआ_entry>
+	Result Path: rdfs:label
+	Message: Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#जुआ_entry>->rdfs:label
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Lexical Entry Label") ; sh:path rdfs:label ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#जुआरी_entry>
+	Result Path: rdfs:label
+	Message: Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#जुआरी_entry>->rdfs:label
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Lexical Entry Label") ; sh:path rdfs:label ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#जेंटू_entry>
+	Result Path: rdfs:label
+	Message: Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#जेंटू_entry>->rdfs:label
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Lexical Entry Label") ; sh:path rdfs:label ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#डीसिल्वा_entry>
+	Result Path: rdfs:label
+	Message: Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#डीसिल्वा_entry>->rdfs:label
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Lexical Entry Label") ; sh:path rdfs:label ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#तंबाकू_entry>
+	Result Path: rdfs:label
+	Message: Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#तंबाकू_entry>->rdfs:label
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Lexical Entry Label") ; sh:path rdfs:label ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#तंबूरा_entry>
+	Result Path: rdfs:label
+	Message: Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#तंबूरा_entry>->rdfs:label
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Lexical Entry Label") ; sh:path rdfs:label ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#तुरंज_entry>
+	Result Path: rdfs:label
+	Message: Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#तुरंज_entry>->rdfs:label
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Lexical Entry Label") ; sh:path rdfs:label ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#तूफ़ान_entry>
+	Result Path: rdfs:label
+	Message: Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#तूफ़ान_entry>->rdfs:label
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Lexical Entry Label") ; sh:path rdfs:label ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#तूसदान_entry>
+	Result Path: rdfs:label
+	Message: Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#तूसदान_entry>->rdfs:label
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Lexical Entry Label") ; sh:path rdfs:label ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#तौलिया_entry>
+	Result Path: rdfs:label
+	Message: Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#तौलिया_entry>->rdfs:label
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Lexical Entry Label") ; sh:path rdfs:label ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#दिसंबर_entry>
+	Result Path: rdfs:label
+	Message: Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#दिसंबर_entry>->rdfs:label
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Lexical Entry Label") ; sh:path rdfs:label ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#नीलाम_entry>
+	Result Path: rdfs:label
+	Message: Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#नीलाम_entry>->rdfs:label
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Lexical Entry Label") ; sh:path rdfs:label ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#पपीता_entry>
+	Result Path: rdfs:label
+	Message: Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#पपीता_entry>->rdfs:label
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Lexical Entry Label") ; sh:path rdfs:label ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#परात_entry>
+	Result Path: rdfs:label
+	Message: Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#परात_entry>->rdfs:label
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Lexical Entry Label") ; sh:path rdfs:label ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#पादरी_entry>
+	Result Path: rdfs:label
+	Message: Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#पादरी_entry>->rdfs:label
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Lexical Entry Label") ; sh:path rdfs:label ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#पाव-रोटी_entry>
+	Result Path: rdfs:label
+	Message: Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#पाव-रोटी_entry>->rdfs:label
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Lexical Entry Label") ; sh:path rdfs:label ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#पिरिच_entry>
+	Result Path: rdfs:label
+	Message: Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#पिरिच_entry>->rdfs:label
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Lexical Entry Label") ; sh:path rdfs:label ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#पिस्तौल_entry>
+	Result Path: rdfs:label
+	Message: Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#पिस्तौल_entry>->rdfs:label
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Lexical Entry Label") ; sh:path rdfs:label ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#पीपा_entry>
+	Result Path: rdfs:label
+	Message: Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#पीपा_entry>->rdfs:label
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Lexical Entry Label") ; sh:path rdfs:label ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#पीरू_entry>
+	Result Path: rdfs:label
+	Message: Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#पीरू_entry>->rdfs:label
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Lexical Entry Label") ; sh:path rdfs:label ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#पुलिस_entry>
+	Result Path: rdfs:label
+	Message: Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#पुलिस_entry>->rdfs:label
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Lexical Entry Label") ; sh:path rdfs:label ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#फ़ालतू_entry>
+	Result Path: rdfs:label
+	Message: Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#फ़ालतू_entry>->rdfs:label
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Lexical Entry Label") ; sh:path rdfs:label ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#बंबा_entry>
+	Result Path: rdfs:label
+	Message: Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#बंबा_entry>->rdfs:label
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Lexical Entry Label") ; sh:path rdfs:label ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#बजरा_entry>
+	Result Path: rdfs:label
+	Message: Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#बजरा_entry>->rdfs:label
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Lexical Entry Label") ; sh:path rdfs:label ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#बटन_entry>
+	Result Path: rdfs:label
+	Message: Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#बटन_entry>->rdfs:label
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Lexical Entry Label") ; sh:path rdfs:label ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#बरमा_entry>
+	Result Path: rdfs:label
+	Message: Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#बरमा_entry>->rdfs:label
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Lexical Entry Label") ; sh:path rdfs:label ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#बरामदा_entry>
+	Result Path: rdfs:label
+	Message: Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#बरामदा_entry>->rdfs:label
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Lexical Entry Label") ; sh:path rdfs:label ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#बस_entry>
+	Result Path: rdfs:label
+	Message: Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#बस_entry>->rdfs:label
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Lexical Entry Label") ; sh:path rdfs:label ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#बाप्तिस्मा_entry>
+	Result Path: rdfs:label
+	Message: Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#बाप्तिस्मा_entry>->rdfs:label
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Lexical Entry Label") ; sh:path rdfs:label ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#बालटी_entry>
+	Result Path: rdfs:label
+	Message: Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#बालटी_entry>->rdfs:label
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Lexical Entry Label") ; sh:path rdfs:label ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#बासन_entry>
+	Result Path: rdfs:label
+	Message: Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#बासन_entry>->rdfs:label
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Lexical Entry Label") ; sh:path rdfs:label ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#बिस्कुट_entry>
+	Result Path: rdfs:label
+	Message: Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#बिस्कुट_entry>->rdfs:label
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Lexical Entry Label") ; sh:path rdfs:label ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#बैंगन_entry>
+	Result Path: rdfs:label
+	Message: Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#बैंगन_entry>->rdfs:label
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Lexical Entry Label") ; sh:path rdfs:label ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#बोतल_entry>
+	Result Path: rdfs:label
+	Message: Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#बोतल_entry>->rdfs:label
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Lexical Entry Label") ; sh:path rdfs:label ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#भाप_entry>
+	Result Path: rdfs:label
+	Message: Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#भाप_entry>->rdfs:label
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Lexical Entry Label") ; sh:path rdfs:label ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#मरमर_entry>
+	Result Path: rdfs:label
+	Message: Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#मरमर_entry>->rdfs:label
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Lexical Entry Label") ; sh:path rdfs:label ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#मस्तीसा_entry>
+	Result Path: rdfs:label
+	Message: Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#मस्तीसा_entry>->rdfs:label
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Lexical Entry Label") ; sh:path rdfs:label ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#मस्तूल_entry>
+	Result Path: rdfs:label
+	Message: Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#मस्तूल_entry>->rdfs:label
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Lexical Entry Label") ; sh:path rdfs:label ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#मारतौल_entry>
+	Result Path: rdfs:label
+	Message: Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#मारतौल_entry>->rdfs:label
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Lexical Entry Label") ; sh:path rdfs:label ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#मास-कबार_entry>
+	Result Path: rdfs:label
+	Message: Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#मास-कबार_entry>->rdfs:label
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Lexical Entry Label") ; sh:path rdfs:label ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#मिस्तरी_entry>
+	Result Path: rdfs:label
+	Message: Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#मिस्तरी_entry>->rdfs:label
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Lexical Entry Label") ; sh:path rdfs:label ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#मिस्त्री_entry>
+	Result Path: rdfs:label
+	Message: Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#मिस्त्री_entry>->rdfs:label
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Lexical Entry Label") ; sh:path rdfs:label ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#मुसंबी_entry>
+	Result Path: rdfs:label
+	Message: Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#मुसंबी_entry>->rdfs:label
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Lexical Entry Label") ; sh:path rdfs:label ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#मेज़_entry>
+	Result Path: rdfs:label
+	Message: Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#मेज़_entry>->rdfs:label
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Lexical Entry Label") ; sh:path rdfs:label ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#रतल_entry>
+	Result Path: rdfs:label
+	Message: Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#रतल_entry>->rdfs:label
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Lexical Entry Label") ; sh:path rdfs:label ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#रसीद_entry>
+	Result Path: rdfs:label
+	Message: Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#रसीद_entry>->rdfs:label
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Lexical Entry Label") ; sh:path rdfs:label ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#लंगूचा_entry>
+	Result Path: rdfs:label
+	Message: Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#लंगूचा_entry>->rdfs:label
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Lexical Entry Label") ; sh:path rdfs:label ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#लैंप_entry>
+	Result Path: rdfs:label
+	Message: Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#लैंप_entry>->rdfs:label
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Lexical Entry Label") ; sh:path rdfs:label ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#वरमेल्हो_entry>
+	Result Path: rdfs:label
+	Message: Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#वरमेल्हो_entry>->rdfs:label
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Lexical Entry Label") ; sh:path rdfs:label ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#शर्ती_entry>
+	Result Path: rdfs:label
+	Message: Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#शर्ती_entry>->rdfs:label
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Lexical Entry Label") ; sh:path rdfs:label ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#सलाद_entry>
+	Result Path: rdfs:label
+	Message: Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#सलाद_entry>->rdfs:label
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Lexical Entry Label") ; sh:path rdfs:label ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#सागू_entry>
+	Result Path: rdfs:label
+	Message: Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#सागू_entry>->rdfs:label
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Lexical Entry Label") ; sh:path rdfs:label ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#साबुन_entry>
+	Result Path: rdfs:label
+	Message: Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#साबुन_entry>->rdfs:label
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Lexical Entry Label") ; sh:path rdfs:label ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#साया_entry>
+	Result Path: rdfs:label
+	Message: Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#साया_entry>->rdfs:label
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Lexical Entry Label") ; sh:path rdfs:label ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#सालसा_entry>
+	Result Path: rdfs:label
+	Message: Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#सालसा_entry>->rdfs:label
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Lexical Entry Label") ; sh:path rdfs:label ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#सितंबर_entry>
+	Result Path: rdfs:label
+	Message: Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#सितंबर_entry>->rdfs:label
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Lexical Entry Label") ; sh:path rdfs:label ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#हलमरिया_entry>
+	Result Path: rdfs:label
+	Message: Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#हलमरिया_entry>->rdfs:label
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Lexical Entry Label") ; sh:path rdfs:label ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#फ़रमा_entry>
+	Result Path: rdfs:label
+	Message: Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#फ़रमा_entry>->rdfs:label
+Validation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Warning
+	Source Shape: [ sh:minCount Literal("1", datatype=xsd:integer) ; sh:name Literal("Lexical Entry Label") ; sh:path rdfs:label ; sh:severity sh:Warning ]
+	Focus Node: <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#फ़ीता_entry>
+	Result Path: rdfs:label
+	Message: Less than 1 values on <https://lari-datasets.ilc.cnr.it/chamuca_hi_lex#फ़ीता_entry>->rdfs:label
