@@ -9,7 +9,7 @@ The objective is not to reproduce OWL semantics mechanically in SHACL, but to es
 **Status:** First drafting phase in progress. Sections 3.1–7.7 of the CR covered; section 8 deliberately excluded from systematic validation. Consolidation, ontology cross-checks and validation engine testing pending.
 ## Contributors
 
-- Fahad Khan, Consiglio nazionale delle Ricerche - Istituto di Linguistica Computazionale 
+- Fahad Khan, Consiglio Nazionale delle Ricerche - Istituto di Linguistica Computazionale 
 
 ## Sources
 
@@ -68,7 +68,7 @@ The headings below reproduce the CR's substantive section numbering. Sections 1�
 
 **Status:** Proposed by FK ; not yet tested with a SHACL engine.
 
-#### Guideline and OWL formalisation
+#### CR and OWL formalisation
 
 Section 3.1 of the CR defines lexical entries as "\[units\] of analysis" grouping "grammatically related" forms and " a set of base meanings that are associated with these form", with a single part of speech, morphological pattern, etymology and set of senses. The report and supplied OWL ontology specify the following restrictions (Manchester syntax):
 
@@ -79,7 +79,7 @@ ontolex:canonicalForm max 1 ontolex:Form
 
 The ontology also makes `canonicalForm` and `otherForm` subproperties of `lexicalForm`.
 
-#### Validation requirements and motivation
+#### Validation requirements and motivations
 
 | Requirement                                                                                          | Provenance                                         | Severity  |
 | ---------------------------------------------------------------------------------------------------- | -------------------------------------------------- | --------- |
@@ -131,14 +131,14 @@ OWL permits an existentially required form to remain unnamed under the open-worl
 
 Assuming correctly typed form resources and no other errors:
 
-| Case | Expected result |
-| --- | --- |
-| No form | Violation |
-| One canonical form | No result |
-| Only otherForm or lexicalForm | No result |
-| Two distinct canonical forms | Violation |
-| No part of speech | No result |
-| Two distinct LexInfo part-of-speech values | Warning |
+| Case                                       | Expected result |
+| ------------------------------------------ | --------------- |
+| No form                                    | Violation       |
+| One canonical form                         | No result       |
+| Only otherForm or lexicalForm              | No result       |
+| Two distinct canonical forms               | Violation       |
+| No part of speech                          | No result       |
+| Two distinct LexInfo part-of-speech values | Warning         |
 
 #### Design decisions and limitations
 
@@ -154,7 +154,7 @@ Every instance of `ontolex:Form` must have at least one written representation (
 
 #### Provenance of Constraints
 
-| Case                                         | Provenance | Severity  |
+| Constraint                                   | Provenance | Severity  |
 | -------------------------------------------- | ---------- | --------- |
 | At least one written representation          | OWL, CR    | Violation |
 | Representations must be of type `langString` | OWL, CR    | Violation |
@@ -218,19 +218,18 @@ Every instance of `ontolex:Form` must have at least one written representation (
     ] .
 ```
 
-#### Risultati attesi
+#### Expected validation results
 
-| Caso | Esito |
-|---|---|
-| Solo rappresentazione fonetica | Violation |
-| Rappresentazione scritta senza tag di lingua | Violation |
-| Più rappresentazioni scritte con tag di lingua | Conforme |
-| Nessuna rappresentazione fonetica | Conforme |
-| Pattern morfologico letterale | Violation |
-| Più pattern morfologici | Warning |
-| Nessun pattern morfologico | Conforme |
-| Forma canonica senza etichetta | Warning |
-| Nessuna forma canonica (ma almeno una forma lessicale) | Nessun nuovo avvertimento |
+| Case                                | Result    |
+| ----------------------------------- | --------- |
+| Phonetic representation only        | Violation |
+| Representation without language tag | Violation |
+| No phonetic representation          | No result |
+| Literal as a morphological pattern  | Violation |
+| More than one morphological pattern | Warning   |
+| No morphological pattern            | No result |
+| Canonical form without label        | Warning   |
+| No canonical form, but one form     | No result |
 
 #### Design Decisions and Limitations
 
@@ -238,17 +237,17 @@ Orthographic variants must be represented by distinct values of `writtenRep` of 
 
 ### 3.3 Semantics
 
-**Stato:** vincoli concordati; non ancora verificati mediante un motore SHACL.
+**Status:** Proposed by FK; not yet tested with a SHACL engine.
 
-#### Linee guida e formalizzazione OWL
+#### CRs and OWL formalisation
 
-La proprietà `ontolex:denotes` collega un’entrata lessicale a una risorsa ontologica secondo il paradigma della *semantics by reference*. Il dominio è `ontolex:LexicalEntry`, il codominio è `rdfs:Resource` e la proprietà inversa è `ontolex:isDenotedBy`. La catena di proprietà `ontolex:sense` / `ontolex:reference` implica `ontolex:denotes`, ma non vale necessariamente il contrario.
+The object property `ontolex:denotes`, as described in Section 3.3 of the CR, links a lexical entry to an ontological resource according to the  *semantics by reference* paradigm. The domain is `ontolex:LexicalEntry`, the range is `rdfs:Resource`and the inverse property is `ontolex:isDenotedBy`. The property chain `ontolex:sense` / `ontolex:reference` implies `ontolex:denotes`, but the contrary doesn't necessarily hold.
 
-#### Requisiti di validazione e motivazione
+#### Validation requirements and motivations
 
-| Requisito | Provenienza | Severità |
-| --- | --- | --- |
-| I valori di `denotes` devono essere IRI o nodi anonimi | OWL: proprietà oggetto | Violation |
+| Requirements                                                             | Provenance                         | Severity  |
+| ------------------------------------------------------------------------ | ---------------------------------- | --------- |
+| I valori di `denotes` devono essere IRI o nodi anonimi                   | OWL: proprietà oggetto             | Violation |
 | I valori di `isDenotedBy` devono essere risorse di classe `LexicalEntry` | OWL: codominio e proprietà oggetto | Violation |
 
 Non si impone una classe OWL specifica alla risorsa denotata: essa può rappresentare un individuo, una classe, una proprietà o un’espressione di classe anonima. Non si introducono vincoli di cardinalità, poiché sono ammesse entrate prive di denotazione esplicita oppure associate a più risorse.
