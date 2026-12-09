@@ -2,11 +2,14 @@
 
 ## Purpose and scope
 
-This document develops and motivates SHACL constraints for validating linguistic linked data represented using OntoLex-lemon. It follows the numbering and organisation of the *Lexicon Model for Ontologies: Community Report, 10 May 2016*.
+This document develops and motivates SHACL constraints for validating linguistic linked data represented using OntoLex-lemon. It follows the numbering and organisation of the *Lexicon Model for Ontologies: Community Report, 10 May 2016* (CR from hereon in). 
 
 The objective is not to reproduce OWL semantics mechanically in SHACL, but to establish explicit, justified validation requirements for lexical data. Under the open-world assumption, missing information need not constitute an OWL inconsistency; a SHACL profile can nevertheless require that information to be present in the graph being validated.
 
-**Status:** First drafting phase complete. Sections 3.1–7.7 agreed; section 8 deliberately excluded from systematic validation. Consolidation, ontology cross-checks and validation engine testing pending.
+**Status:** First drafting phase in progress. Sections 3.1–7.7 of the CR covered; section 8 deliberately excluded from systematic validation. Consolidation, ontology cross-checks and validation engine testing pending.
+## Contributors
+
+- Fahad Khan, Consiglio nazionale delle Ricerche - Istituto di Linguistica Computazionale 
 
 ## Sources
 
@@ -34,13 +37,13 @@ Prefer SHACL Core where it expresses the intended constraint adequately. Use SHA
 - Use warnings for mild guideline-derived checks, especially those dependent on external vocabularies.
 - Do not impose restrictions on formally permitted representations unless motivated by the guidelines.
 
-### Adattamento alla pratica linguistica e lessicografica
+### Adaptation to Linguistic and Lexicographic Practices
 
-Anche un vincolo formalizzato in OWL può ricevere il livello `sh:Warning` quando sussistono motivazioni linguistiche o lessicografiche concrete. Ogni eccezione deve essere esplicitamente motivata e documentata.
+A constraint formalised in OWL may also be associated with a `sh:Warning` severity level when formulated as a SHACL constraint, in cases where there is a concrete linguistic or lexicographic reason for doing so. Every exception must be explicitly motivated and documented. 
 
-### Validazione del dominio delle proprietà
+### Validation of Property Domains
 
-Gli assiomi relativi al dominio delle proprietà OWL non vengono sistematicamente tradotti in vincoli SHACL. L’assenza di un’asserzione esplicita di appartenenza a una determinata classe non costituisce necessariamente un errore nella modellazione dei dati. Si introducono vincoli specifici sul dominio soltanto quando rispondono a una concreta esigenza di validazione dei dati linguistici, mantenendo una certa flessibilità nell’utilizzo del modello e nella sua integrazione con altre ontologie.
+OWL property domain axioms are not automatically translated into SHACL constraints. The absence of an explicit subclass relation with respect to a given class does not necessarily constitute an error in data modelling.  Specific constraints are introduced into a domain only when they respond to concrete requirements for the validation of linguistic data, allowing for a certain flexibility in the use of the model and its integration with other ontologies. 
 
 ### Section template
 
@@ -57,17 +60,17 @@ Only agreed shapes will be incorporated into the substantive sections. A cumulat
 
 ## Guideline coverage
 
-The headings below reproduce the report's substantive section numbering. Sections 1–2 and 11 are introductory or administrative and are not assigned shape sections. Section 8 is deliberately excluded from systematic validation; see the rationale below. Sections 9 and 10 are deferred and outside the current scope.
+The headings below reproduce the CR's substantive section numbering. Sections 1–2 and 11 are introductory or administrative and are not assigned shape sections. Section 8 is deliberately excluded from systematic validation; see the rationale below. Sections 9 and 10 are deferred and outside the scope of the current work.
 
 ## 3. Core
 
 ### 3.1 Lexical Entries
 
-**Status:** Agreed; not yet tested with a SHACL engine.
+**Status:** Proposed by FK ; not yet tested with a SHACL engine.
 
 #### Guideline and OWL formalisation
 
-Section 3.1 (pp. 5–6) defines lexical entries as units of analysis grouping grammatically related forms and shared base meanings, with a single part of speech, morphological pattern, etymology and set of senses. The report and supplied OWL ontology specify the following restrictions (Manchester syntax):
+Section 3.1 of the CR defines lexical entries as "\[units\] of analysis" grouping "grammatically related" forms and " a set of base meanings that are associated with these form", with a single part of speech, morphological pattern, etymology and set of senses. The report and supplied OWL ontology specify the following restrictions (Manchester syntax):
 
 ```text
 ontolex:lexicalForm min 1 ontolex:Form
@@ -78,11 +81,11 @@ The ontology also makes `canonicalForm` and `otherForm` subproperties of `lexica
 
 #### Validation requirements and motivation
 
-| Requirement | Provenance | Severity |
-| --- | --- | --- |
-| At least one form through any of the three form properties; values must be resources of class `Form` | OWL and guidelines | Violation |
-| At most one canonical form | OWL and guidelines | Violation |
-| At most one explicit `lexinfo:partOfSpeech` value | Guideline-derived; LexInfo-specific implementation | Warning |
+| Requirement                                                                                          | Provenance                                         | Severity  |
+| ---------------------------------------------------------------------------------------------------- | -------------------------------------------------- | --------- |
+| At least one form through any of the three form properties; values must be resources of class `Form` | OWL and guidelines                                 | Violation |
+| At most one canonical form                                                                           | OWL and guidelines                                 | Violation |
+| At most one explicit `lexinfo:partOfSpeech` value                                                    | Guideline-derived; LexInfo-specific implementation | Warning   |
 
 OWL permits an existentially required form to remain unnamed under the open-world assumption; SHACL requires an accessible value. OWL may identify two canonical form individuals, whereas SHACL counts distinct RDF value nodes. The alternative path accommodates the OntoLex subproperties without requiring inferred superproperty triples.
 
@@ -144,23 +147,20 @@ No canonical form is required: a lexical entry may have no single privileged lem
 
 ### 3.2 Forms
 
-#### Requisiti e motivazione
+#### Requirements and Motivations
 
-Ogni istanza di `ontolex:Form` deve avere almeno una rappresentazione scritta (`ontolex:writtenRep`). Le proprietà `writtenRep`, `phoneticRep` e `representation` hanno come range `rdf:langString`. Una rappresentazione esclusivamente fonetica non soddisfa il requisito minimo relativo alla rappresentazione scritta. Il controllo SHACL rende esplicita questa limitazione, anche nel messaggio di errore.
+Every instance of `ontolex:Form` must have at least one written representation (`ontolex:writtenRep`) according to Section 3.2 of the CR. The properties `writtenRep`, `phoneticRep` and `representation`have `rdf:langString` as Range. The property `ontolex:morphologicalPattern` is an Object Property, it must therefore have an RDF resource as its value- The definition of `LexicalEntry` given in Section 3.1 of the CR states that individuals of this class have a single morphological pattern; the presence of more than one such individual generates a warning . The CR recommends the use of  `rdfs:label` "to indicate the canonical form in addition to the property `canonicalForm` to ensure compatibility with RDFS-based systems that expect an RDFS label". The absence of such a label in this case generates a warning.
 
-La proprietà `ontolex:morphologicalPattern` è una proprietà oggetto: il suo valore deve quindi essere una risorsa RDF. In coerenza con la definizione di entrata lessicale nella sezione 3.1, la presenza di più valori genera un avvertimento, senza rendere obbligatoria la proprietà.
 
-Le linee guida raccomandano inoltre l'uso di `rdfs:label` per le entrate dotate di forma canonica, al fine di favorire l'interoperabilità con applicazioni RDFS. L'assenza dell'etichetta in questo caso genera un avvertimento.
+#### Provenance of Constraints
 
-#### Provenienza dei vincoli
-
-| Vincolo | Provenienza | Severità |
-|---|---|---|
-| Almeno una rappresentazione scritta | OWL | Violation |
-| Rappresentazioni con tag di lingua | OWL | Violation |
-| Pattern morfologico come risorsa | OWL | Violation |
-| Al massimo un pattern morfologico | Linee guida | Warning |
-| Etichetta in presenza di forma canonica | Linee guida | Warning |
+| Case                                         | Provenance | Severity  |
+| -------------------------------------------- | ---------- | --------- |
+| At least one written representation          | OWL, CR    | Violation |
+| Representations must be of type `langString` | OWL, CR    | Violation |
+| Morphological Patterns must be RDF resources | OWL, CR    | Violation |
+| One Morphological Pattern per resource       | CR         | Violation |
+| Label in addition to a canonical form        | CR         | Warning   |
 
 #### Shape SHACL
 
@@ -177,7 +177,7 @@ Le linee guida raccomandano inoltre l'uso di `rdfs:label` per le entrate dotate 
         sh:path ontolex:writtenRep ;
         sh:datatype rdf:langString ;
         sh:minCount 1 ;
-        sh:message "A form must have at least one written representation expressed as a language-tagged string. A phonetic representation alone is insufficient to satisfy this requirement." ;
+        sh:message "A form must have at least one written representation expressed as a language-tagged string. " ;
         sh:severity sh:Violation ;
     ] ;
     sh:property [
@@ -232,10 +232,9 @@ Le linee guida raccomandano inoltre l'uso di `rdfs:label` per le entrate dotate 
 | Forma canonica senza etichetta | Warning |
 | Nessuna forma canonica (ma almeno una forma lessicale) | Nessun nuovo avvertimento |
 
-#### Decisioni e limiti
+#### Design Decisions and Limitations
 
-Le varianti ortografiche dovrebbero essere rappresentate come valori distinti di `writtenRep` della stessa forma, mentre le diverse realizzazioni grammaticali dovrebbero corrispondere a forme distinte. Non si introduce un vincolo automatico: senza informazioni linguistiche supplementari non è possibile distinguere in modo affidabile questi casi. Non si introduce neppure un avvertimento per l'uso diretto di `lexicalForm`, nonostante la preferenza espressa nelle linee guida per `canonicalForm` e `otherForm`. Le sottoproprietà definite da terzi non vengono individuate automaticamente in assenza di inferenza. I risultati indicati sono attesi, non ancora verificati mediante un motore SHACL.
-
+Orthographic variants must be represented by distinct values of `writtenRep` of the same form, while different grammatical realisations of must be realised by distinct forms. There is no automatic constraint to this effect. Without additional linguistic information it is not possible to distinguish these cases in a realiable way.  There is no warning of the use of `lexicalForm` notwithstanding the preference expressed in the CR for `canonicalForm` and `otherForm`. Subproperties of these introduced by other aren't identifiable without the use of inference.
 
 ### 3.3 Semantics
 
