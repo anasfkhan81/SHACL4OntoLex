@@ -170,6 +170,7 @@ Every instance of `ontolex:Form` must have at least one written representation (
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 
+
 <FormShape> a sh:NodeShape ;
     sh:targetClass ontolex:Form ;
     sh:property [
@@ -177,7 +178,7 @@ Every instance of `ontolex:Form` must have at least one written representation (
         sh:path ontolex:writtenRep ;
         sh:datatype rdf:langString ;
         sh:minCount 1 ;
-        sh:message "A form must have at least one written representation expressed as a language-tagged string. " ;
+        sh:message "A form must have at least one written representation expressed as a language-tagged string. A phonetic representation alone is insufficient to satisfy this requirement." ;
         sh:severity sh:Violation ;
     ] ;
     sh:property [
@@ -216,6 +217,7 @@ Every instance of `ontolex:Form` must have at least one written representation (
         sh:minCount 1 ;
         sh:severity sh:Warning ;
     ] .
+
 ```
 
 #### Expected validation results
