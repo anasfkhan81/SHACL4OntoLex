@@ -241,18 +241,18 @@ Orthographic variants must be represented by distinct values of `writtenRep` of 
 
 **Status:** Proposed by FK; not yet tested with a SHACL engine.
 
-#### CRs and OWL formalisation
+#### CR and OWL formalisation
 
 The object property `ontolex:denotes`, as described in Section 3.3 of the CR, links a lexical entry to an ontological resource according to the  *semantics by reference* paradigm. The domain is `ontolex:LexicalEntry`, the range is `rdfs:Resource`and the inverse property is `ontolex:isDenotedBy`. The property chain `ontolex:sense` / `ontolex:reference` implies `ontolex:denotes`, but the contrary doesn't necessarily hold.
 
 #### Validation requirements and motivations
 
-| Requirements                                                             | Provenance                         | Severity  |
-| ------------------------------------------------------------------------ | ---------------------------------- | --------- |
-| I valori di `denotes` devono essere IRI o nodi anonimi                   | OWL: proprietà oggetto             | Violation |
-| I valori di `isDenotedBy` devono essere risorse di classe `LexicalEntry` | OWL: codominio e proprietà oggetto | Violation |
+| Requirements                                                              | Provenance                                | Severity  |
+| ------------------------------------------------------------------------- | ----------------------------------------- | --------- |
+| The values of `denotes` must be IRIs or blank nodes                       | OWL: object property definition           | Violation |
+| The values of `isDenotedBy` must be resources of the class `LexicalEntry` | OWL: range and object property definition | Violation |
 
-Non si impone una classe OWL specifica alla risorsa denotata: essa può rappresentare un individuo, una classe, una proprietà o un’espressione di classe anonima. Non si introducono vincoli di cardinalità, poiché sono ammesse entrate prive di denotazione esplicita oppure associate a più risorse.
+We do not associate any specific kind of OWL entity with a denoted resource: it can be an individual, a class, or a property. No cardinality constraints have been introduced either.
 
 #### Shape SHACL
 
@@ -283,28 +283,27 @@ Non si impone una classe OWL specifica alla risorsa denotata: essa può rapprese
     ] .
 ```
 
-#### Risultati attesi
+#### Expected validation results
 
-| Caso | Esito rispetto ai vincoli di questa sezione |
-| --- | --- |
-| Nessuna denotazione esplicita | Conforme |
-| Una o più risorse denotate | Conforme |
-| Denotazione di un letterale da parte di un’entrata lessicale | Violazione |
-| Denotazione rappresentata soltanto tramite sense/reference | Conforme |
-| Proprietà inversa non esplicitata | Conforme |
-| Valore di isDenotedBy privo dell’appartenenza alla classe richiesta | Violazione |
+| Case                                            | Expected result |
+| ----------------------------------------------- | --------------- |
+| No explicit denotation                          | Conforms        |
+| One or more resources denoted                   | Conforms        |
+| A literal is the denotation of a lexical entry  | Violation       |
+| Denotation represented only via sense/reference | Conforms        |
+| The value of isDenotedBy isn't a lexical entry  | Violation       |
 
-#### Decisioni e limiti
+#### Design Decisions and Limitations
 
-La catena di proprietà permette di inferire ulteriori relazioni di denotazione, ma non si richiede la materializzazione di tali inferenze, né l’asserzione esplicita delle proprietà inverse. Non si richiede neppure l’uguaglianza tra l’insieme delle denotazioni esplicite e quello dei riferimenti raggiungibili tramite i sensi.
+The existence of chains of properties allows us to infer further denotation relations between resources but does not require that these be explicitly asserted, nor do we require the explicit assertion of inverse properties. We do not require equivalence between the set of denotations explicitly asserted and that which can be reached via a chain. 
 
-In conformità con l’approccio permissivo concordato per i domini, non si introduce una shape autonoma per verificare il dominio di `denotes`. Di conseguenza, il vincolo sui suoi valori si applica alle entrate selezionate da `LexicalEntryShape`, non necessariamente a tutti i soggetti della proprietà. Il vincolo di classe su `isDenotedBy` rimane invece un controllo del codominio. I risultati sono attesi e non ancora verificati sperimentalmente.
+In accordance with the agreed permissive approach to domains, no standalone shape is introduced to validate the domain of `denotes`. Consequently, the constraint on its values applies to the entries selected by `LexicalEntryShape`, and not necessarily to all subjects of the property. The class constraint on `isDenotedBy`, on the other hand, remains a range check. The results are expected but have not yet been experimentally verified.
 
 ### 3.4 Lexical Sense & Reference
 
-**Stato:** vincoli concordati; non ancora verificati mediante un motore SHACL.
+**Status:** Proposed by FK; not yet tested with a SHACL engine.
 
-#### Linee guida e formalizzazione OWL
+#### CR and OWL formalisation
 
 Il senso lessicale (`ontolex:LexicalSense`) rappresenta la reificazione della relazione tra un’entrata lessicale e un referente ontologico. La specifica prevede esattamente un’entrata lessicale (`isSenseOf`) ed esattamente un referente (`reference`). Le rispettive proprietà inverse sono `sense` e `isReferenceOf`. Il dominio di `reference` comprende anche `synsem:OntoMap`.
 

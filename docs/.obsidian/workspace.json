@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "7573fc1ac0aeb707",
+        "id": "d12395b5cea1c432",
         "type": "tabs",
         "children": [
           {
-            "id": "943afd1c49a90a6d",
+            "id": "9e9bc058b3e7ff16",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -20,8 +20,37 @@
               "icon": "lucide-file",
               "title": "SHACL4OntoLex"
             }
+          },
+          {
+            "id": "7053ea96d0b9f552",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "file:C:/Users/ANASFAHADASLAMKHAN/OneDrive - CNR/MDs/Articolo_SHACL_OntoLex.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Articolo_SHACL_OntoLex"
+            }
+          },
+          {
+            "id": "a52dc23b45a59321",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "file:C:/Users/ANASFAHADASLAMKHAN/OneDrive - CNR/MDs/Articolo_SHACL_OntoLex.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Articolo_SHACL_OntoLex"
+            }
           }
-        ]
+        ],
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -83,8 +112,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "right": {
     "id": "aafc3c68024bead5",
@@ -189,7 +217,7 @@
       "bases:Create new base": false
     }
   },
-  "active": "943afd1c49a90a6d",
+  "active": "a52dc23b45a59321",
   "lastOpenFiles": [
     "SHACL4OntoLex.md",
     "SHACL4OntoLex_comparison.md",
