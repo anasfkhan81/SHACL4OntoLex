@@ -305,21 +305,19 @@ In accordance with the agreed permissive approach to domains, no standalone shap
 
 #### CR and OWL formalisation
 
-Il senso lessicale (`ontolex:LexicalSense`) rappresenta la reificazione della relazione tra un’entrata lessicale e un referente ontologico. La specifica prevede esattamente un’entrata lessicale (`isSenseOf`) ed esattamente un referente (`reference`). Le rispettive proprietà inverse sono `sense` e `isReferenceOf`. Il dominio di `reference` comprende anche `synsem:OntoMap`.
+The lexical sense (`ontolex:LexicalSense`) represents the "reification of a pair of a uniquely determined lexical entry and a uniquely determined ontology entity it refers to": that is, the specification requires exactly one lexical entry (`isSenseOf`) and exactly one referent (`reference`). The corresponding inverse properties are `sense` and `isReferenceOf`, respectively. The domain of `reference` also includes `synsem:OntoMap`. This is described in Section 3.4 of the CR. 
+#### Validation requirements and motivations
 
-#### Requisiti di validazione e motivazione
+| Requirement                                                        | Provenance                           | Severity  |
+| ------------------------------------------------------------------ | ------------------------------------ | --------- |
+| Exactly one lexical entry associated with the sense                | OWL, CR                              | Violation |
+| Exactly one referent, represented by an RDF resource               | OWL: cardinality and object property | Violation |
+| Values of `sense` belonging to `LexicalSense`                      | OWL: range                           | Violation |
+| Values of `isReferenceOf` belonging to `LexicalSense` or `OntoMap` | OWL: range                           | Violation |
 
-| Requisito | Provenienza | Severità |
-| --- | --- | --- |
-| Esattamente un’entrata lessicale associata al senso | OWL: cardinalità e codominio | Violation |
-| Almeno un referente ontologico | OWL: cardinalità minima; adattamento lessicografico | Warning |
-| Al massimo un referente, rappresentato da una risorsa RDF | OWL: cardinalità e proprietà oggetto | Violation |
-| Valori di `sense` appartenenti a `LexicalSense` | OWL: codominio | Violation |
-| Valori di `isReferenceOf` appartenenti a `LexicalSense` oppure `OntoMap` | OWL: codominio | Violation |
+The alternative and inverse paths make it possible to verify cardinalities without explicitly asserting the inferences derived via `owl:inverseOf`. If both directions identify the same node, it is counted only once; if they identify distinct nodes, a violation of the maximum cardinality is detected.
 
-I percorsi alternativi e inversi consentono di verificare le cardinalità senza materializzare le inferenze derivanti da `owl:inverseOf`. Se entrambe le direzioni identificano lo stesso nodo, questo viene contato una sola volta; se identificano nodi distinti, si rileva il superamento della cardinalità massima.
-
-L’obbligatorietà del referente ontologico risulta potenzialmente problematica nella rappresentazione di risorse lessicografiche tradizionali, nelle quali il significato può essere espresso mediante una definizione in linguaggio naturale senza identificare un’entità ontologica. Per questo motivo l’assenza del referente genera un avvertimento, pur costituendo una mancata conformità alla specifica formale. La cardinalità massima e il divieto di utilizzare letterali rimangono invece vincoli con severità `sh:Violation`.
+The requirement for an ontological referent may be problematic when representing traditional lexicographic resources, in which meaning may be expressed through a natural-language definition without identifying an ontological entity. For this reason, the absence of a referent generates a warning, even though it constitutes non-compliance with the formal specification. The maximum cardinality and the prohibition against using literals, on the other hand, remain constraints with severity `sh:Violation`.
 
 #### Shape SHACL
 
@@ -392,25 +390,24 @@ L’obbligatorietà del referente ontologico risulta potenzialmente problematica
         sh:severity sh:Violation ;
     ] .
 ```
+#### Expected Results
 
-#### Risultati attesi
+| Case                                                               | Outcome with respect to the constraints in this section |
+| ------------------------------------------------------------------ | ------------------------------------------------------- |
+| Sense with no associated lexical entry                             | Violation                                               |
+| Sense associated with multiple lexical entries                     | Violation                                               |
+| Sense with no referent, even when a definition is present          | Warning                                                 |
+| Sense with multiple referents                                      | Violation                                               |
+| Literal referent                                                   | Violation                                               |
+| Referent expressed only through `isReferenceOf`                    | Conforms                                                |
+| Relationship with the lexical entry expressed only through `sense` | Conforms                                                |
+| Both directions of the same relationship explicitly stated         | Conforms                                                |
+| Lexical entry with no senses                                       | Conforms                                                |
+| Value of `isReferenceOf` belonging to `synsem:OntoMap`             | Conforms                                                |
 
-| Caso | Esito rispetto ai vincoli di questa sezione |
-| --- | --- |
-| Senso privo di entrata associata | Violazione |
-| Senso associato a più entrate | Violazione |
-| Senso privo di referente, anche in presenza di una definizione | Avvertimento |
-| Senso con più referenti | Violazione |
-| Referente letterale | Violazione |
-| Referente espresso soltanto mediante `isReferenceOf` | Conforme |
-| Relazione con l’entrata espressa soltanto mediante `sense` | Conforme |
-| Entrambe le direzioni della stessa relazione esplicitate | Conforme |
-| Entrata priva di sensi | Conforme |
-| Valore di `isReferenceOf` appartenente a `synsem:OntoMap` | Conforme |
+#### Decisions and Limitations
 
-#### Decisioni e limiti
-
-Non si introducono vincoli autonomi sul dominio né si richiede l’asserzione esplicita delle proprietà inverse. I vincoli di cardinalità relativi a `reference` si applicano qui ai sensi lessicali; quelli relativi a `OntoMap` sono rinviati alla sezione 4. I controlli di classe richiedono che l’appartenenza alla classe sia riconoscibile nel grafo di dati. Si precisa inoltre che, secondo SHACL, anche un risultato con severità `sh:Warning` può determinare `sh:conforms false`: l’eventuale accettazione degli avvertimenti dipende dalla politica di validazione adottata. I risultati riportati sono attesi, non ancora verificati sperimentalmente.
+No independent domain constraints are introduced, nor is the explicit assertion of inverse properties required. The cardinality constraints relating to `reference` apply here to lexical senses; those relating to `OntoMap` are deferred to Section 4. Class checks require class membership to be identifiable in the data graph.
 
 ### 3.5 Usage
 

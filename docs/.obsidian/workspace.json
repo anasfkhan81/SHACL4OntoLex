@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "file:C:/Users/ANASFAHADASLAMKHAN/OneDrive - CNR/MDs/Articolo_SHACL_OntoLex.md",
+                "file": "SHACL4OntoLex.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Articolo_SHACL_OntoLex"
+              "title": "SHACL4OntoLex"
             }
           },
           {
@@ -50,7 +50,7 @@
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -217,8 +217,9 @@
       "bases:Create new base": false
     }
   },
-  "active": "a52dc23b45a59321",
+  "active": "7053ea96d0b9f552",
   "lastOpenFiles": [
+    "file:C:/Users/ANASFAHADASLAMKHAN/OneDrive - CNR/MDs/Articolo_SHACL_OntoLex.md",
     "SHACL4OntoLex.md",
     "SHACL4OntoLex_comparison.md",
     "SHACL4OntoLex_SHACL_tutorial.md"
