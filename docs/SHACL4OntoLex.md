@@ -422,7 +422,19 @@ La proprietà `ontolex:usage` permette di arricchire la rappresentazione di un s
 Le linee guida non prescrivono una particolare modalità di rappresentazione delle condizioni d’uso. Queste possono essere descritte mediante espressioni in linguaggio naturale oppure attraverso risorse appartenenti a vocabolari controllati o ad altre ontologie.
 
 Il vincolo SHACL proposto si limita pertanto a verificare che il valore della proprietà sia un IRI o un nodo anonimo, in conformità con la sua definizione come proprietà oggetto. Non vengono introdotti ulteriori vincoli relativi alla struttura interna, alla tipizzazione o alla cardinalità delle risorse associate.
+### 3.5 Usage
 
+#### Formal Specification and Constraint Provenance
+
+The property `ontolex:usage` is defined as an `owl:ObjectProperty`, with `ontolex:LexicalSense` as its domain and `rdfs:Resource` as its range. No cardinality restrictions are specified. The constraint derives from the formal OWL specification and complements the shape already defined for lexical senses.
+
+#### Motivation
+
+The property `ontolex:usage` makes it possible to enrich the representation of a lexical sense with information concerning usage conditions, linguistic register, connotations, and nuances of meaning that are not necessarily represented in the reference ontology. Indeed, two lexical entries may refer to the same ontological entity while exhibiting significant differences from a semantic or pragmatic perspective.
+
+The CR does not prescribe any particular method for representing usage conditions. These may be described through natural-language expressions or through resources belonging to controlled vocabularies or other ontologies.
+
+The proposed SHACL constraint therefore only checks that the property value is an IRI or a blank node, in accordance with its definition as an object property. No additional constraints are introduced regarding the internal structure, typing, or cardinality of the associated resources.elea
 #### Shape SHACL
 
 ```turtle
@@ -445,10 +457,9 @@ Il vincolo SHACL proposto si limita pertanto a verificare che il valore della pr
     ] .
 ```
 
-#### Esempi di validazione
+#### Validation Example
 
-Esempio conforme al vincolo relativo a `usage`, con una descrizione in linguaggio naturale:
-
+Example that confirms to the constraint on `usage`, with a description in natural language
 ```turtle
 :fleuve_sense a ontolex:LexicalSense ;
     ontolex:reference dbo:River ;
@@ -457,14 +468,14 @@ Esempio conforme al vincolo relativo a `usage`, con una descrizione in linguaggi
     ] .
 ```
 
-Esempio conforme, con una risorsa di un vocabolario controllato:
+Another example confirming to this constraint:
 
 ```turtle
 :sense1 a ontolex:LexicalSense ;
     ontolex:usage :ColloquialRegister .
 ```
 
-Esempio non conforme, in cui il valore è direttamente un letterale:
+Non-conforming example, with a literal usage
 
 ```turtle
 :sense1 a ontolex:LexicalSense ;
