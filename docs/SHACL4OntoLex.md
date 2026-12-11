@@ -1108,29 +1108,23 @@ No additional shapes are introduced: the publication scenarios motivate the deci
 |Specialized dataset without metadata|No specific constraint|
 
 The results are expected outcomes and have not been verified using a SHACL engine. The lime OWL file has not been independently verified.
-## **8. Linguistic Description**
+## 8. Linguistic Description
 
 _Excluded from systematic analysis._
 
-Section 8 of the guidelines, dedicated to linguistic description, is not subjected to systematic analysis within the scope of this work. Unlike the preceding sections, it primarily concerns the integration of the OntoLex model with external vocabularies for the representation of linguistic information.
+Section 8 of the CR, which is dedicated to linguistic description, is not subjected to systematic analysis within the scope of this work. This is because it primarily concerns the integration of the OntoLex model with external vocabularies for the representation of linguistic information and defining constraints relating to these vocabularies would require further linguistic and methodological considerations (related both to the characteristics of individual languages and to the theoretical and descriptive choices adopted in constructing lexical resources). For the time being then we have decided to delegate the validation of such information to future, complementary SHACL profiles, developed according to the vocabularies used and the specific requirements of the resources being validated.
 
-Defining constraints relating to these vocabularies would require further linguistic and methodological considerations, related both to the characteristics of individual languages and to the theoretical and descriptive choices adopted in constructing lexical resources.
-
-It is therefore considered preferable to delegate the validation of such information to complementary SHACL profiles, developed according to the vocabularies used and the specific requirements of the resources being validated.
-
-The warning concerning `lexinfo:partOfSpeech` introduced in Section 3.1 remains unchanged, as it is motivated by the discussion of lexical entries in the Core module. No additional shapes are introduced in Section 8.
-
-## **Appendix A — Critical Observations on the Shapes Derived from the OntoLex Validator**
+## Appendix A — Critical Observations on the Shapes Derived from the OntoLex Validator
 
 _Working document for discussion among co-authors._
 
-### **A.1 Introduction**
+### A.1 Introduction
 
 The file `ontolex-shapes (1).ttl` appears to be a SHACL translation of the Python validator `src/ontolex-validator.py`, with the stated aim of preserving the diagnostic codes and severity levels of the original program. The following observations concern the behaviour of the shapes in relation to the OntoLex specification, rather than the fidelity of the translation to the Python program, which has not been examined. Potential technical errors, questionable modelling choices, and methodological differences are considered separately. The analysis is static: the proposed test cases have not yet been executed.
 
-### **A.2 Potential Technical Errors**
+### A.2 Potential Technical Errors
 
-#### **A.2.1 Direction of** `isLexicalizedSenseOf` **in Targeting**
+#### A.2.1 Direction of `isLexicalizedSenseOf` in Targeting
 
 In `:LexicalSenseShape`, the following branch of the SPARQL target appears:
 
@@ -1149,7 +1143,7 @@ Test case:
 
 The concept `:c` may be selected as a sense and incorrectly receive the `SENSE_NO_REF` message. The branch concerning `synsem:ontoMapping` and the one concerning the object of `vartrans:senseRel` also warrant verification when the corresponding modules are analysed.
 
-#### **A.2.2 Numeric Properties Treated as Text with Language Tags**
+#### A.2.2 Numeric Properties Treated as Text with Language Tags
 
 `:LemonTextPropertyShape` applies `NO_LANG` and `BAD_LANG` not only to form representations but also to LIME properties such as `lime:lexicalEntries`, `lime:percentage`, and `lime:avgAmbiguity`. The `NO_LANG` filter is:
 
@@ -1159,27 +1153,27 @@ FILTER ( isLiteral(?value) && LANG(?value) = "" )
 
 Consequently, a numeric value such as `lime:lexicalEntries 100` satisfies the error condition. A language tag is not appropriate for a numeric value. Constraints on the datatypes of individual properties must be distinguished. The systematic verification of LIME property ranges is deferred to Section 7.
 
-#### **A.2.3 Classification of** `lime:referenceDataset`
+#### A.2.3 Classification of `lime:referenceDataset`
 
 The property appears both in the list of textual properties and in the list used for `DP_INVALID_OBJ`. A link to a dataset expressed through an IRI would therefore be rejected by the latter rule. Its classification as a datatype property must be verified against the LIME module; the corresponding OWL file has not been examined at this stage.
 
-#### **A.2.4 Regular Expression for Language Codes**
+#### A.2.4 Regular Expression for Language Codes
 
 The `BAD_LANG` rules of `:LimeLanguageShape` and `:LemonTextPropertyShape` use a regular expression whose initial segment is `^(...?)`. The dot represents any character, not a letter, and the segment allows only two or three characters. For example, an identifier such as `12` may pass the check, whereas a tag consisting exclusively of private-use subtags, such as `x-example`, is excluded. It is therefore not a complete check of BCP 47 syntax.
 
 Furthermore, syntactic correctness and subtag registration are two distinct issues. It is proposed that the rule be tested against a suite of valid and invalid examples before being reused.
 
-### **A.3 Modelling Choices for Discussion**
+### A.3 Modelling Choices for Discussion
 
-|Rule|Observation|
-|---|---|
-|`ENTRY_NO_CAN_FORM`|The warning presupposes that a privileged lemma can normally be identified. OntoLex allows entries without a canonical form; our profile does not flag this absence.|
-|`SENSE_NO_REF`|The violation reflects the formal minimum cardinality, but may be too severe for lexicographic resources without a reference ontology. In our profile, it is treated as a warning.|
-|`SENSE_MANY_REF`|The warning is less severe than our constraint: multiple distinct referents compromise the interpretation of a sense as the reification of an entry–referent pair.|
-|`BNODE`|The warning concerns every triple with a blank node as its subject, except for `rdf:first` and `rdf:rest`. It may therefore flag legitimate representations, such as a blank-node description of usage conditions. This is a publication preference, not an error inherent to the model.|
-|`UNRECOGNIZED`|The list of permitted namespaces does not include, for example, SKOS, Dublin Core, or LexInfo 3.0. Apart from the exception for properties declared as `owl:AnnotationProperty`, the informational message may concern ordinary vocabulary integrations.|
+| Rule                | Observation                                                                                                                                                                                                                                                                              |
+| ------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `ENTRY_NO_CAN_FORM` | The warning presupposes that a privileged lemma can normally be identified. OntoLex allows entries without a canonical form; our profile does not flag this absence.                                                                                                                     |
+| `SENSE_NO_REF`      | The violation reflects the formal minimum cardinality, but may be too severe for lexicographic resources without a reference ontology. In our profile, it is treated as a warning.                                                                                                       |
+| `SENSE_MANY_REF`    | The warning is less severe than our constraint: multiple distinct referents compromise the interpretation of a sense as the reification of an entry–referent pair.                                                                                                                       |
+| `BNODE`             | The warning concerns every triple with a blank node as its subject, except for `rdf:first` and `rdf:rest`. It may therefore flag legitimate representations, such as a blank-node description of usage conditions. This is a publication preference, not an error inherent to the model. |
+| `UNRECOGNIZED`      | The list of permitted namespaces does not include, for example, SKOS, Dublin Core, or LexInfo 3.0. Apart from the exception for properties declared as `owl:AnnotationProperty`, the informational message may concern ordinary vocabulary integrations.                                 |
 
-### **A.4 Methodological Differences and Coverage**
+### A.4 Methodological Differences and Coverage
 
 **Inverse properties.** `:LexicalSenseShape` counts only the direct values of `ontolex:reference`. A referent expressed exclusively through `ontolex:isReferenceOf` does not satisfy the minimum cardinality without inference; moreover, a second referent expressed in the inverse direction is not counted. Our profile uses alternative and inverse paths. We do not propose requiring the materialization of inferences.
 
@@ -1189,7 +1183,7 @@ Furthermore, syntactic correctness and subtag registration are two distinct issu
 
 **Vocabulary inventories.** `NOT_LEMON_URI` is useful for identifying spelling errors in OntoLex IRIs. However, a static inventory requires maintenance and precise identification of the model version. One possible alternative is to generate it from the OWL files of the versions under consideration. Similarly, the generic rules `DP_INVALID_OBJ` and `OP_INVALID_OBJ` depend on the correctness of the classification of properties.
 
-### **A.5 Proposed Joint Verification**
+### A.5 Proposed Joint Verification
 
 It is proposed that the two profiles be compared using small, controlled RDF graphs, including at least: a concept that can be incorrectly selected as a sense; numeric LIME metadata; references expressed through inverse properties; entries without a privileged lemma; senses without a referent; legitimate blank nodes; subclass instances; and untyped resources. The validator's stable diagnostic codes provide a useful basis for comparing the results.
 
