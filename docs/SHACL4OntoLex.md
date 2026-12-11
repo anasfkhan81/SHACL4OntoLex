@@ -913,21 +913,21 @@ The ranges of direct relationships and the binary nature of reified relationship
     ] .
 ```
 
-### **6.2 Translation**
+### 6.2 Translation
 
-#### **6.2.1 Translation as Shared Reference**
+#### 6.2.1 Translation as Shared Reference
 
 No additional constraints are introduced beyond those of the Core module. Sharing a reference does not require an explicit translation relationship.
 
-#### **6.2.2 Translation as a Relation Between Lexical Senses**
+#### 6.2.2 Translation as a Relation Between Lexical Senses
 
 The constraints in Section 6.1 already include `vartrans:translation` and `vartrans:Translation`. It is not checked whether the entries belong to different languages, nor is the sharing of an ontological reference required.
 
-#### **6.2.3 Translatable As**
+#### 6.2.3 Translatable As
 
 Only the range is checked, without requiring explicit symmetric triples or relationships between senses.
 
-```
+```turtle
 <LexicalEntryShape>
     sh:property [
         sh:path vartrans:translatableAs ;
@@ -937,11 +937,11 @@ Only the range is checked, without requiring explicit symmetric triples or relat
     ] .
 ```
 
-#### **6.2.4 Translation Set**
+#### 6.2.4 Translation Set
 
 The type of the grouped translations is checked, without imposing minimum cardinalities or provenance information.
 
-```
+```turtle
 <TranslationSetShape> a sh:NodeShape ;
     sh:targetClass vartrans:TranslationSet ;
     sh:property [
@@ -952,39 +952,39 @@ The type of the grouped translations is checked, without imposing minimum cardin
     ] .
 ```
 
-#### **Expected Results and Limitations**
+#### Expected Results and Limitations
 
-|Case|Expected Result|
-|---|---|
-|Reified relation with two distinct resources of appropriate types|Conforms|
-|Reified relation with one or three distinct endpoints|Violation|
-|Translation between senses with the same language tag|No specific constraint|
-|Literal category|Violation|
-|Missing or multiple categories|No specific constraint|
-|Empty translation set|No specific constraint|
+| Case                                                              | Expected Result        |
+| ----------------------------------------------------------------- | ---------------------- |
+| Reified relation with two distinct resources of appropriate types | Conforms               |
+| Reified relation with one or three distinct endpoints             | Violation              |
+| Translation between senses with the same language tag             | No specific constraint |
+| Literal category                                                  | Violation              |
+| Missing or multiple categories                                    | No specific constraint |
+| Empty translation set                                             | No specific constraint |
 
-No warnings are introduced. The results are expected outcomes and have not been verified using a SHACL engine. The vartrans OWL file has not been independently verified.
+No warnings are introduced. 
 
-## **7. Metadata (lime)**
+## 7. Metadata (lime)
 
 Prefixes used:
 
-```
+```turtle
 @prefix sh: <http://www.w3.org/ns/shacl#> .
 @prefix lime: <http://www.w3.org/ns/lemon/lime#> .
 @prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 ```
 
-### **7.1 Lexicon and Lexicon Metadata**
+### 7.1 Lexicon and Lexicon Metadata
 
-The lexicon constitutes a central structure of the model. A distinction is made between the correctness of values and the completeness of the graph: the absence of `lime:entry` generates a warning, since the graph may contain only metadata; values that are present, however, must be lexical entries. Exactly one value of `lime:language` is required per lexicon (formal restriction specified in Section 7.1). For lexical entries, the language is optional; multiple values generate an additional warning.
+The lexicon constitutes a central structure of the model. A distinction is made between the correctness of values and the completeness of the graph: the absence of `lime:entry` generates a warning, since the graph may contain only metadata; values that are present, however, must be lexical entries. Exactly one value of `lime:language` is required per lexicon (formal restriction specified in Section 7.1 of the CR). For lexical entries, the language is optional; multiple values generate an additional warning.
 
-Both `xsd:language` (formal range) and `xsd:string` (as used in the guideline examples) are allowed. The language shape is also applied to ConceptSet and LexicalizationSet, in accordance with the declared domain. The use of external identifiers through Dublin Core is not required, nor is explicit typing as `void:Dataset`. The number of entries, when present, must be a non-negative integer; the lower bound is an additional requirement motivated by the nature of the count. The linguistic catalogue must be an RDF resource.
+Both `xsd:language` (formal range) and `xsd:string` (as used in the guideline examples) are allowed. The language shape is also applied to `ConceptSet` and `LexicalizationSet`, in accordance with the declared domain. The use of external identifiers through Dublin Core is not required, nor is explicit typing as `void:Dataset`. The number of entries, when present, must be a non-negative integer; the lower bound is an additional requirement motivated by the nature of the count. The linguistic catalogue must be an RDF resource.
 
 Verification of the syntax of language codes and consistency between the lexicon language, entry languages, and form tags is deferred, since subtags, transliterations, and equivalences between ISO codes must be taken into account. The declared count is not compared with the observed triples, which may represent a partial export.
 
-```
+```turtle
 <LexiconShape> a sh:NodeShape ;
     sh:targetClass lime:Lexicon ;
     sh:property [ sh:path lime:entry ; sh:minCount 1 ; sh:severity sh:Warning ;
@@ -1013,11 +1013,11 @@ Verification of the syntax of language codes and consistency between the lexicon
 <ConceptSetShape> sh:property <LanguagePropertyShape> .
 ```
 
-### **7.2 Lexicalization Set**
+### 7.2 Lexicalization Set
 
 For Sections 7.2–7.5, only the values that are present are checked, without imposing the formal cardinalities of the linked datasets. Explicit typing of external reference datasets is not required. Statistics are validated using shared shapes (Section 7.6).
 
-```
+```turtle
 <LexicalizationSetShape> a sh:NodeShape ;
     sh:targetClass lime:LexicalizationSet ;
     sh:property <ReferenceDatasetShape>, <LexiconDatasetShape>, <LanguagePropertyShape> ;
@@ -1033,11 +1033,11 @@ For Sections 7.2–7.5, only the values that are present are checked, without im
     sh:message "A lexicon dataset must be a lexicon." .
 ```
 
-### **7.3 Partitions**
+### 7.3 Partitions
 
 Both types of partition are allowed, without requiring correspondence between the type of the parent dataset and that of the partition. For `resourceType`, only its nature as an RDF resource is checked, without requiring explicit typing as `rdfs:Class` (formal range). Cycles and completeness are not checked.
 
-```
+```turtle
 <PartitionPropertyShape> a sh:PropertyShape ;
     sh:path lime:partition ; sh:or ( [ sh:class lime:LexicalizationSet ] [ sh:class lime:LexicalLinkset ] ) ;
     sh:severity sh:Violation ; sh:message "A partition must be a lexicalization set or lexical linkset." .
@@ -1050,11 +1050,11 @@ Both types of partition are allowed, without requiring correspondence between th
 <LexicalLinksetShape> sh:property <PartitionPropertyShape>, <ResourceTypePropertyShape> .
 ```
 
-### **7.4 Lexical Linkset**
+### 7.4 Lexical Linkset
 
 The values of dataset links and statistics are checked, without requiring the presence of links or explicit typing as `void:Linkset`.
 
-```
+```turtle
 <LexicalLinksetShape> a sh:NodeShape ;
     sh:targetClass lime:LexicalLinkset ;
     sh:property <ReferenceDatasetShape>, <ConceptualDatasetShape> .
@@ -1067,21 +1067,21 @@ The values of dataset links and statistics are checked, without requiring the pr
     sh:severity sh:Violation ; sh:message "The number of concepts must be a non-negative integer." ] .
 ```
 
-### **7.5 Conceptualization Set**
+### 7.5- Conceptualization Set
 
 The constraints on linked datasets are reused, without mandatory cardinalities.
 
-```
+```turtle
 <ConceptualizationSetShape> a sh:NodeShape ;
     sh:targetClass lime:ConceptualizationSet ;
     sh:property <LexiconDatasetShape>, <ConceptualDatasetShape> .
 ```
 
-### **7.6 Formal Definition of Properties**
+### 7.6 Formal Definition of Properties
 
 Statistical properties are grouped according to their declared datatypes. Non-negativity is an additional requirement. Formulas, denominators, and correspondence with the actual data are not checked. Alternative paths make the shapes more compact, but the report may identify the path rather than the individual predicate.
 
-```
+```turtle
 <LexicalStatisticsShape> a sh:NodeShape ;
     sh:targetClass lime:LexicalizationSet, lime:LexicalLinkset, lime:ConceptualizationSet ;
     sh:property [ sh:path [ sh:alternativePath ( lime:lexicalEntries lime:references lime:lexicalizations lime:concepts lime:links lime:conceptualizations ) ] ;
@@ -1092,7 +1092,7 @@ Statistical properties are grouped according to their declared datatypes. Non-ne
         sh:message "Lexical statistics expressed as decimals must be non-negative decimals." ] .
 ```
 
-### **7.7 Publication Scenarios**
+### 7.7 Publication Scenarios
 
 No additional shapes are introduced: the publication scenarios motivate the decision not to impose metadata completeness or validate statistics against potentially partial graphs.
 
@@ -1108,89 +1108,89 @@ No additional shapes are introduced: the publication scenarios motivate the deci
 |Specialized dataset without metadata|No specific constraint|
 
 The results are expected outcomes and have not been verified using a SHACL engine. The lime OWL file has not been independently verified.
-## 8. Linguistic Description
+## **8. Linguistic Description**
 
-*Esclusa dall’analisi sistematica.*
+_Excluded from systematic analysis._
 
-La sezione 8 delle linee guida, dedicata alla descrizione linguistica, non viene sottoposta a un’analisi sistematica nell’ambito del presente lavoro. A differenza delle sezioni precedenti, essa riguarda principalmente l’integrazione del modello OntoLex con vocabolari esterni per la rappresentazione delle informazioni linguistiche.
+Section 8 of the guidelines, dedicated to linguistic description, is not subjected to systematic analysis within the scope of this work. Unlike the preceding sections, it primarily concerns the integration of the OntoLex model with external vocabularies for the representation of linguistic information.
 
-La definizione di vincoli relativi a tali vocabolari richiederebbe ulteriori considerazioni di carattere linguistico e metodologico, legate sia alle caratteristiche delle singole lingue sia alle scelte teoriche e descrittive adottate nella costruzione delle risorse lessicali.
+Defining constraints relating to these vocabularies would require further linguistic and methodological considerations, related both to the characteristics of individual languages and to the theoretical and descriptive choices adopted in constructing lexical resources.
 
-Si ritiene pertanto preferibile demandare la validazione di tali informazioni a profili SHACL complementari, sviluppati in funzione dei vocabolari utilizzati e delle esigenze specifiche delle risorse da validare.
+It is therefore considered preferable to delegate the validation of such information to complementary SHACL profiles, developed according to the vocabularies used and the specific requirements of the resources being validated.
 
-Rimane invariato il warning relativo a `lexinfo:partOfSpeech` introdotto nella sezione 3.1, in quanto motivato dalla discussione delle entrate lessicali nel modulo Core. Non vengono introdotte ulteriori shape nella sezione 8.
+The warning concerning `lexinfo:partOfSpeech` introduced in Section 3.1 remains unchanged, as it is motivated by the discussion of lexical entries in the Core module. No additional shapes are introduced in Section 8.
 
----
+## **Appendix A — Critical Observations on the Shapes Derived from the OntoLex Validator**
 
-## Appendice A — Osservazioni critiche sulle shape derivate dal validatore OntoLex
+_Working document for discussion among co-authors._
 
-*Documento di lavoro per la discussione tra coautori.*
+### **A.1 Introduction**
 
-### A.1 Premessa
+The file `ontolex-shapes (1).ttl` appears to be a SHACL translation of the Python validator `src/ontolex-validator.py`, with the stated aim of preserving the diagnostic codes and severity levels of the original program. The following observations concern the behaviour of the shapes in relation to the OntoLex specification, rather than the fidelity of the translation to the Python program, which has not been examined. Potential technical errors, questionable modelling choices, and methodological differences are considered separately. The analysis is static: the proposed test cases have not yet been executed.
 
-Il file `ontolex-shapes (1).ttl` si presenta come una traduzione in SHACL del validatore Python `src/ontolex-validator.py`, con l'obiettivo dichiarato di conservare i codici diagnostici e i livelli di severità del programma originale. Le osservazioni seguenti riguardano il comportamento delle shape in rapporto alla specifica OntoLex, non la fedeltà della traduzione al programma Python, che non è stato esaminato. Si distinguono possibili errori tecnici, scelte di modellazione discutibili e differenze metodologiche. L'analisi è statica: i casi di prova proposti non sono ancora stati eseguiti.
+### **A.2 Potential Technical Errors**
 
-### A.2 Possibili errori tecnici
+#### **A.2.1 Direction of** `isLexicalizedSenseOf` **in Targeting**
 
-#### A.2.1 Direzione di `isLexicalizedSenseOf` nel targeting
+In `:LexicalSenseShape`, the following branch of the SPARQL target appears:
 
-In `:LexicalSenseShape` compare il seguente ramo del target SPARQL:
-
-```sparql
+```
 ?s2 <http://www.w3.org/ns/lemon/ontolex#isLexicalizedSenseOf> ?this .
 ```
 
-Il nodo oggetto di questa proprietà è un `ontolex:LexicalConcept`, non un `ontolex:LexicalSense`. Il filtro successivo richiede inoltre che il nodo abbia almeno una proprietà uscente appartenente ai namespace OntoLex considerati; tale filtro non risolve il problema di identificazione della classe.
+The object node of this property is an `ontolex:LexicalConcept`, not an `ontolex:LexicalSense`. The subsequent filter also requires the node to have at least one outgoing property belonging to the considered OntoLex namespaces; however, this filter does not resolve the class identification problem.
 
-Caso di prova:
+Test case:
 
-```turtle
+```
 :s a ontolex:LexicalSense ; ontolex:isLexicalizedSenseOf :c .
 :c a ontolex:LexicalConcept ; ontolex:lexicalizedSense :s .
 ```
 
-Il concetto `:c` può essere selezionato come senso e ricevere erroneamente il messaggio `SENSE_NO_REF`. Anche il ramo relativo a `synsem:ontoMapping` e quello relativo all'oggetto di `vartrans:senseRel` meritano una verifica quando verranno analizzati i rispettivi moduli.
+The concept `:c` may be selected as a sense and incorrectly receive the `SENSE_NO_REF` message. The branch concerning `synsem:ontoMapping` and the one concerning the object of `vartrans:senseRel` also warrant verification when the corresponding modules are analysed.
 
-#### A.2.2 Proprietà numeriche trattate come testo con tag di lingua
+#### **A.2.2 Numeric Properties Treated as Text with Language Tags**
 
-`:LemonTextPropertyShape` applica `NO_LANG` e `BAD_LANG` non soltanto alle rappresentazioni di forme, ma anche a proprietà LIME quali `lime:lexicalEntries`, `lime:percentage` e `lime:avgAmbiguity`. Il filtro di `NO_LANG` è:
+`:LemonTextPropertyShape` applies `NO_LANG` and `BAD_LANG` not only to form representations but also to LIME properties such as `lime:lexicalEntries`, `lime:percentage`, and `lime:avgAmbiguity`. The `NO_LANG` filter is:
 
-```sparql
+```
 FILTER ( isLiteral(?value) && LANG(?value) = "" )
 ```
 
-Di conseguenza, un valore numerico come `lime:lexicalEntries 100` soddisfa la condizione di errore. Un tag di lingua non è appropriato per un valore numerico. Occorre distinguere i vincoli sui tipi di dato delle singole proprietà. La verifica sistematica dei codomini LIME è rinviata alla sezione 7.
+Consequently, a numeric value such as `lime:lexicalEntries 100` satisfies the error condition. A language tag is not appropriate for a numeric value. Constraints on the datatypes of individual properties must be distinguished. The systematic verification of LIME property ranges is deferred to Section 7.
 
-#### A.2.3 Classificazione di `lime:referenceDataset`
+#### **A.2.3 Classification of** `lime:referenceDataset`
 
-La proprietà compare sia nell'elenco delle proprietà testuali sia nell'elenco utilizzato per `DP_INVALID_OBJ`. Un collegamento a un dataset mediante IRI verrebbe quindi rifiutato da quest'ultima regola. La classificazione come proprietà di dato è da verificare rispetto al modulo LIME; il relativo file OWL non è stato esaminato in questa fase.
+The property appears both in the list of textual properties and in the list used for `DP_INVALID_OBJ`. A link to a dataset expressed through an IRI would therefore be rejected by the latter rule. Its classification as a datatype property must be verified against the LIME module; the corresponding OWL file has not been examined at this stage.
 
-#### A.2.4 Espressione regolare per i codici di lingua
+#### **A.2.4 Regular Expression for Language Codes**
 
-Le regole `BAD_LANG` di `:LimeLanguageShape` e `:LemonTextPropertyShape` utilizzano una regex il cui segmento iniziale è `^(...?)`. Il punto indica un carattere generico, non una lettera, e il segmento ammette soltanto due o tre caratteri. Ad esempio, un identificatore come `12` può superare il controllo, mentre un tag costituito esclusivamente da subtags di uso privato come `x-example` viene escluso. Non si tratta dunque di un controllo completo della sintassi BCP 47. Inoltre, la correttezza sintattica e la registrazione dei subtags sono problemi distinti. Si propone di verificare la regola con una suite di esempi validi e non validi prima di riutilizzarla.
+The `BAD_LANG` rules of `:LimeLanguageShape` and `:LemonTextPropertyShape` use a regular expression whose initial segment is `^(...?)`. The dot represents any character, not a letter, and the segment allows only two or three characters. For example, an identifier such as `12` may pass the check, whereas a tag consisting exclusively of private-use subtags, such as `x-example`, is excluded. It is therefore not a complete check of BCP 47 syntax.
 
-### A.3 Scelte di modellazione da discutere
+Furthermore, syntactic correctness and subtag registration are two distinct issues. It is proposed that the rule be tested against a suite of valid and invalid examples before being reused.
 
-| Regola | Osservazione |
+### **A.3 Modelling Choices for Discussion**
+
+|Rule|Observation|
 |---|---|
-| `ENTRY_NO_CAN_FORM` | Il warning presuppone che sia normalmente individuabile un lemma privilegiato. OntoLex ammette entrate senza forma canonica; il nostro profilo non segnala tale assenza. |
-| `SENSE_NO_REF` | La violazione rispecchia la cardinalità minima formale, ma può risultare troppo severa per risorse lessicografiche prive di ontologia di riferimento. Nel nostro profilo è un warning. |
-| `SENSE_MANY_REF` | Il warning è meno severo del nostro vincolo: più referenti distinti compromettono l'interpretazione del senso come reificazione di una coppia entrata–referente. |
-| `BNODE` | Il warning riguarda ogni tripla con soggetto anonimo, salvo `rdf:first` e `rdf:rest`. Può quindi segnalare rappresentazioni legittime, ad esempio una descrizione anonima delle condizioni d'uso. Si tratta di una preferenza di pubblicazione, non di un errore intrinseco al modello. |
-| `UNRECOGNIZED` | La lista dei namespace ammessi non include, ad esempio, SKOS, Dublin Core o LexInfo 3.0. Salvo l'eccezione per proprietà dichiarate `owl:AnnotationProperty`, il messaggio informativo può riguardare normali integrazioni tra vocabolari. |
+|`ENTRY_NO_CAN_FORM`|The warning presupposes that a privileged lemma can normally be identified. OntoLex allows entries without a canonical form; our profile does not flag this absence.|
+|`SENSE_NO_REF`|The violation reflects the formal minimum cardinality, but may be too severe for lexicographic resources without a reference ontology. In our profile, it is treated as a warning.|
+|`SENSE_MANY_REF`|The warning is less severe than our constraint: multiple distinct referents compromise the interpretation of a sense as the reification of an entry–referent pair.|
+|`BNODE`|The warning concerns every triple with a blank node as its subject, except for `rdf:first` and `rdf:rest`. It may therefore flag legitimate representations, such as a blank-node description of usage conditions. This is a publication preference, not an error inherent to the model.|
+|`UNRECOGNIZED`|The list of permitted namespaces does not include, for example, SKOS, Dublin Core, or LexInfo 3.0. Apart from the exception for properties declared as `owl:AnnotationProperty`, the informational message may concern ordinary vocabulary integrations.|
 
-### A.4 Differenze metodologiche e copertura
+### **A.4 Methodological Differences and Coverage**
 
-**Proprietà inverse.** `:LexicalSenseShape` conta soltanto i valori diretti di `ontolex:reference`. Un referente espresso esclusivamente mediante `ontolex:isReferenceOf` non soddisfa il minimo senza inferenza; inoltre, un secondo referente espresso nella direzione inversa non viene contato. Il nostro profilo utilizza percorsi alternativi e inversi. Non si propone di imporre la materializzazione delle inferenze.
+**Inverse properties.** `:LexicalSenseShape` counts only the direct values of `ontolex:reference`. A referent expressed exclusively through `ontolex:isReferenceOf` does not satisfy the minimum cardinality without inference; moreover, a second referent expressed in the inverse direction is not counted. Our profile uses alternative and inverse paths. We do not propose requiring the materialization of inferences.
 
-**Cardinalità e codomini.** Nel modulo Core, il validatore non presenta vincoli dedicati per l'esistenza di almeno una forma per entrata, per l'associazione univoca tra senso ed entrata, o per l'appartenenza di almeno un concetto lessicale a un `ConceptSet`. Le verifiche generiche della natura dei nodi non sostituiscono necessariamente i controlli di appartenenza alle classi previste dai codomini. Si tratta di differenze di copertura, non necessariamente di errori rispetto agli obiettivi del validatore originale.
+**Cardinality and ranges.** In the Core module, the validator does not provide dedicated constraints for the existence of at least one form per entry, the unique association between a sense and a lexical entry, or the membership of at least one lexical concept in a `ConceptSet`. Generic checks on node kinds do not necessarily replace checks for membership in the classes specified by the property ranges. These are differences in coverage, not necessarily errors with respect to the objectives of the original validator.
 
-**Identificazione dei nodi da validare.** Il targeting basato sulle proprietà consente di individuare risorse prive di tipizzazione esplicita, costituendo un vantaggio rispetto al nostro approccio prevalentemente basato su `sh:targetClass`. Tuttavia, i rami SPARQL che utilizzano direttamente `rdf:type` non includono automaticamente tutte le istanze delle sottoclassi in assenza di inferenza; gli altri rami possono recuperare alcune di tali istanze. Occorre valutare congiuntamente copertura e falsi positivi, nonché il requisito di supporto dei target SPARQL da parte del motore di validazione.
+**Identification of nodes to be validated.** Property-based targeting makes it possible to identify resources without explicit typing, representing an advantage over our predominantly `sh:targetClass`-based approach. However, SPARQL target branches that directly use `rdf:type` do not automatically include all subclass instances in the absence of inference; other branches may retrieve some of these instances. Coverage and false positives must be assessed jointly, together with the requirement that the validation engine support SPARQL targets.
 
-**Inventari del vocabolario.** `NOT_LEMON_URI` è utile per individuare errori ortografici negli IRI OntoLex. L'inventario statico richiede però manutenzione e una precisa identificazione della versione del modello. Una possibile alternativa consiste nel generarlo a partire dai file OWL delle versioni considerate. Analogamente, le regole generiche `DP_INVALID_OBJ` e `OP_INVALID_OBJ` dipendono dalla correttezza della classificazione delle proprietà.
+**Vocabulary inventories.** `NOT_LEMON_URI` is useful for identifying spelling errors in OntoLex IRIs. However, a static inventory requires maintenance and precise identification of the model version. One possible alternative is to generate it from the OWL files of the versions under consideration. Similarly, the generic rules `DP_INVALID_OBJ` and `OP_INVALID_OBJ` depend on the correctness of the classification of properties.
 
-### A.5 Verifiche congiunte proposte
+### **A.5 Proposed Joint Verification**
 
-Si propone di confrontare i due profili su piccoli grafi RDF controllati, includendo almeno: un concetto erroneamente selezionabile come senso; metadati numerici LIME; riferimenti espressi mediante proprietà inverse; entrate senza lemma privilegiato; sensi privi di referente; risorse anonime legittime; istanze di sottoclassi e risorse non tipizzate. I codici diagnostici stabili del validatore costituiscono un elemento utile per il confronto dei risultati.
+It is proposed that the two profiles be compared using small, controlled RDF graphs, including at least: a concept that can be incorrectly selected as a sense; numeric LIME metadata; references expressed through inverse properties; entries without a privileged lemma; senses without a referent; legitimate blank nodes; subclass instances; and untyped resources. The validator's stable diagnostic codes provide a useful basis for comparing the results.
 
-L'obiettivo non è stabilire a priori la superiorità di un insieme di shape, bensì distinguere gli errori effettivi dalle differenze tra profili di validazione e concordare con i coautori le eventuali modifiche. Per il momento le shape sviluppate nelle sezioni 3.1–3.6 restano invariate.
+The objective is not to establish the superiority of one set of shapes over the other in advance, but rather to distinguish actual errors from differences between validation profiles and to agree with the co-authors on any necessary modifications. For the time being, the shapes developed in Sections 3.1–3.6 remain unchanged.
