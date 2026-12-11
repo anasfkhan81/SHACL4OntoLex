@@ -573,7 +573,7 @@ The equivalence axiom in the provided OWL specification (and in the CR in Sectio
 
 The interpretation suggested by the natural-language description and RDF examples is therefore preferred over a literal reproduction of the OWL axiom. The constraint corresponds to the restriction `inverse skos:inScheme min 1 ontolex:LexicalConcept`. The use of `sh:inversePath` makes it possible to identify the concepts belonging to the set, while `sh:qualifiedMinCount` verifies that at least one of them is a lexical concept, without excluding other types of members. Provenance: corrective interpretation of the guidelines and the OWL axiom; severity: `sh:Violation`.
 
-```
+```turtle
 <ConceptSetShape> a sh:NodeShape ;
     sh:targetClass ontolex:ConceptSet ;
     sh:property [
@@ -589,7 +589,7 @@ The interpretation suggested by the natural-language description and RDF example
 
 #### Examples and Expected Results
 
-```
+```turtle
 :conceptLexicon a ontolex:ConceptSet .
 :consumption1 a ontolex:LexicalConcept ;
     skos:inScheme :conceptLexicon .
@@ -615,13 +615,13 @@ The warning from Section 3.4 for senses lacking an ontological referent is retai
 The discrepancy concerning ConceptSet illustrates how constraint definition can contribute to identifying potential inconsistencies in the ontological specification. 
 ## 4. Syntax and Semantics (synsem)
 
-**Stato:** vincoli concordati; verifica sperimentale da effettuare.
+**Status:** Proposed by FK; experimental verification pending.
 
-Rispetto al modulo Core, per il modulo synsem si adotta un approccio meno restrittivo. Le strutture di rappresentazione sintattica e di corrispondenza tra sintassi e semantica rispondono a esigenze specialistiche, non necessariamente condivise da tutte le risorse lessicali. Si privilegia la correttezza strutturale delle informazioni effettivamente rappresentate, evitando requisiti di completezza descrittiva. Alcune caratteristiche formali, tra cui la funzionalità inversa, non vengono tradotte in vincoli. Le proposte si basano sulle linee guida; il file OWL specifico di synsem non è stato ancora verificato.
+Compared with the Core module, a less restrictive approach is adopted for the synsem module. Structures representing syntactic information and correspondences between syntax and semantics address specialized requirements that are not necessarily shared by all lexical resources. Priority is given to the structural correctness of the information actually represented, avoiding requirements for descriptive completeness. Some formal characteristics, including inverse functionality, are not translated into constraints. The proposals are based on the content of the CR; the synsem-specific OWL file has not yet been verified.
 
 ### 4.1 Syntactic Frames
 
-Non si richiede la presenza di frame sintattici né un determinato numero di argomenti. Si verificano i codomini delle proprietà utilizzate. Non si impone la funzionalità inversa di `synsem:synBehavior`, per consentire il riutilizzo dei frame. Non si richiede la materializzazione di `synsem:synArg` quando si utilizzano sottoproprietà specializzate, né si tenta di enumerare tutte le sottoproprietà esterne.
+The presence of syntactic frames or any specific number of arguments is not required. The ranges of the properties used are checked. The inverse functionality of `synsem:synBehavior` is not enforced, allowing frames to be reused. The materialization of `synsem:synArg` is not required when specialized subproperties are used, nor is there an attempt to enumerate all external subproperties.
 
 ```turtle
 @prefix synsem: <http://www.w3.org/ns/lemon/synsem#> .
@@ -649,7 +649,7 @@ Non si richiede la presenza di frame sintattici né un determinato numero di arg
 
 ### 4.2 Ontology Mappings
 
-La rappresentazione delle corrispondenze tra sintassi e semantica presuppone un livello di formalizzazione non necessariamente richiesto dagli obiettivi di una risorsa lessicale. Si verifica la correttezza strutturale delle corrispondenze eventualmente rappresentate, senza imporne la completezza. Il percorso alternativo comprende le sottoproprietà indicate senza richiedere inferenza. La cardinalità massima di `ontoMapping` viene trattata come warning; non si verifica la funzionalità inversa. Non si richiede un referente diretto per ogni mapping, anche perché la semantica può essere espressa mediante submapping.
+Representing correspondences between syntax and semantics presupposes a level of formalization that may not be required by the objectives of a lexical resource. The structural correctness of any correspondences represented is checked, without imposing completeness requirements. The alternative path includes the indicated subproperties without requiring inference. The maximum cardinality of `ontoMapping` is treated as a warning; inverse functionality is not checked. A direct referent is not required for every mapping, also because semantics may be expressed through submappings.
 
 ```turtle
 <OntoCorrespondenceShape> a sh:PropertyShape ;
@@ -701,9 +701,9 @@ La rappresentazione delle corrispondenze tra sintassi e semantica presuppone un 
     ] .
 ```
 
-### 4.3 Complex ontology mappings / submappings
+### 4.3 Complex Ontology Mappings / Submappings
 
-Per `submap` si verifica il codominio, senza controllare cicli, completezza semantica o numero minimo di submapping. Per `optional` si verifica il tipo booleano. La presenza di più valori viene segnalata mediante warning come vincolo aggiuntivo di qualità dei dati: il conteggio riguarda i nodi RDF distinti e non necessariamente valori booleani semanticamente diversi.
+For `submap`, the range is checked, without checking for cycles, semantic completeness, or a minimum number of submappings. For `optional`, the Boolean datatype is checked. The presence of multiple values is reported as a warning, as an additional data quality constraint: the count concerns distinct RDF nodes and does not necessarily correspond to semantically different Boolean values.
 
 ```turtle
 <OntoMapShape>
@@ -732,7 +732,7 @@ Per `submap` si verifica il codominio, senza controllare cicli, completezza sema
 
 ### 4.4 Conditions
 
-Analogamente a `ontolex:usage`, si verifica la natura dei valori senza imporre una particolare formalizzazione delle condizioni. Non si richiede la tipizzazione come `owl:Class` e non si verifica la soddisfacibilità delle condizioni rispetto all'ontologia di riferimento.
+As with `ontolex:usage`, the nature of the values is checked without imposing any particular formalization of the conditions. Typing as `owl:Class` is not required, nor is the satisfiability of the conditions with respect to the reference ontology checked.
 
 ```turtle
 <LexicalSenseShape>
@@ -747,29 +747,31 @@ Analogamente a `ontolex:usage`, si verifica la natura dei valori senza imporre u
     ] .
 ```
 
-#### Risultati attesi e limiti del modulo
+#### Expected Results and Module Limitations
 
-| Situazione | Risultato atteso (solo synsem) |
-| --- | --- |
-| Entrata senza frame | Nessuna segnalazione |
-| Frame senza argomenti espliciti | Nessuna segnalazione |
-| Valore di synBehavior di classe incompatibile | Violation |
-| Mapping senza referente diretto | Nessuna segnalazione |
-| Mapping con più referenti | Violation |
-| Più valori di ontoMapping | Warning |
-| optional con valore non booleano | Violation |
-| optional con true e false | Warning |
-| Condizione rappresentata da un letterale | Violation |
+| Situation                                                 | Expected Result (synsem only) |
+| --------------------------------------------------------- | ----------------------------- |
+| Entry without a frame                                     | Conforms                      |
+| Frame without explicitly declared arguments               | Conforms                      |
+| Value of `synBehavior` belonging to an incompatible class | Violation                     |
+| Mapping without a direct referent                         | Conforms                      |
+| Mapping with multiple referents                           | Violation                     |
+| Multiple values of `ontoMapping`                          | Warning                       |
+| `optional` with a non-Boolean value                       | Violation                     |
+| `optional` with both `true` and `false`                   | Warning                       |
+| Condition represented by a literal                        | Violation                     |
 
-I vincoli di codominio e tipo di nodo derivano dalla lettura delle specifiche nelle linee guida; il warning sulla cardinalità di `optional` è una scelta aggiuntiva del profilo. Non si introducono ulteriori vincoli sul dominio. I risultati sono attesi, non verificati mediante un motore SHACL. Occorre confrontare le direzioni, i codomini e le caratteristiche delle proprietà con il file OWL synsem prima di considerare definitivo il modulo.
+The range and node-kind constraints derive from the interpretation of the specifications in the guidelines; the warning concerning the cardinality of `optional` is an additional design choice of this profile. No further domain constraints are introduced. 
+
+**The directions, ranges, and characteristics of the properties must be compared with the synsem OWL file before the module can be considered final.**
 
 ## 5. Decomposition (decomp)
 
-Per il modulo decomp si adotta un approccio minimale, limitando la validazione alla verifica dei codomini di `decomp:subterm` e `decomp:constituent` e della natura dei valori di `decomp:correspondsTo`.
+As with the last module, a minimal approach is adopted for the decomp module, limiting validation to checking the ranges of `decomp:subterm` and `decomp:constituent`, and the nature of the values of `decomp:correspondsTo`.
 
 ### 5.1 Subterms
 
-Si verifica che il valore di `decomp:subterm` sia un'entrata lessicale, senza imporre la presenza di una decomposizione o un numero minimo di sottotermini.
+The value of `decomp:subterm` is checked to ensure that it is a lexical entry, without requiring the presence of a decomposition or a minimum number of subterms.
 
 ```turtle
 @prefix decomp: <http://www.w3.org/ns/lemon/decomp#> .
@@ -786,7 +788,7 @@ Si verifica che il valore di `decomp:subterm` sia un'entrata lessicale, senza im
 
 ### 5.2 Components
 
-La shape relativa a `decomp:constituent` viene condivisa dalle entrate lessicali e dai componenti, consentendo la decomposizione ricorsiva. Per `decomp:correspondsTo` si escludono soltanto i valori letterali, alla luce della discrepanza discussa nella sezione 5.3.
+The shape relating to `decomp:constituent` is shared by lexical entries and components, allowing recursive decomposition. For `decomp:correspondsTo`, only literal values are excluded, in light of the discrepancy discussed in Section 5.3 of CR.
 
 ```turtle
 <ConstituentPropertyShape> a sh:PropertyShape ;
@@ -806,24 +808,24 @@ La shape relativa a `decomp:constituent` viene condivisa dalle entrate lessicali
     ] .
 ```
 
-### 5.3 Phrase structure
+### **5.3 Phrase Structure**
 
-La discrepanza tra la definizione formale del codominio di `decomp:correspondsTo` nella sezione 5.2 delle linee guida e l'utilizzo di `synsem:SyntacticFrame` come valore nella sezione 5.3 suggerisce l'opportunità di adottare un vincolo meno restrittivo, che escluda soltanto l'utilizzo di valori letterali.
+The discrepancy between the formal definition of the range of `decomp:correspondsTo` in Section 5.2 of the guidelines and the use of `synsem:SyntacticFrame` as a value in Section 5.3 suggests that a less restrictive constraint should be adopted, excluding only the use of literal values.
 
-Non vengono introdotti vincoli relativi alla cardinalità, al dominio, all'ordinamento dei componenti, alla circolarità, al riutilizzo dei componenti o alla struttura complessiva della decomposizione, lasciando agli autori delle risorse lessicali la possibilità di rappresentare tali informazioni con diversi livelli di granularità. Non si introducono vincoli SHACL-SPARQL.
+No constraints are introduced regarding cardinality, domain, component ordering, cyclicity, component reuse, or the overall decomposition structure, thus allowing authors of lexical resources to represent such information at different levels of granularity. No SHACL-SPARQL constraints are introduced.
 
-#### Risultati attesi e limiti
+#### **Expected Results and Limitations**
 
-| Situazione | Risultato atteso (solo decomp) |
-| --- | --- |
-| Entrata senza decomposizione | Nessuna segnalazione |
-| Sottotermine di classe incompatibile | Violation |
-| Costituente di classe incompatibile | Violation |
-| `correspondsTo` con valore letterale | Violation |
-| `correspondsTo` con valore IRI o blank node | Nessuna segnalazione |
-| Componenti senza ordinamento o corrispondenza esplicita | Nessuna segnalazione |
+|Situation|Expected Result (decomp only)|
+|---|---|
+|Entry without a decomposition|No finding|
+|Subterm belonging to an incompatible class|Violation|
+|Constituent belonging to an incompatible class|Violation|
+|`correspondsTo` with a literal value|Violation|
+|`correspondsTo` with an IRI or blank node|No finding|
+|Components without ordering or an explicit correspondence|No finding|
 
-I risultati sono attesi, non verificati mediante un motore SHACL. Il file OWL decomp non è stato verificato separatamente.
+The results are expected outcomes and have not been verified using a SHACL engine. The decomp OWL file has not been independently verified.
 
 ## 6. Variation & Translation (vartrans)
 
