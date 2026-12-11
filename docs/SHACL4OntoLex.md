@@ -808,32 +808,32 @@ The shape relating to `decomp:constituent` is shared by lexical entries and comp
     ] .
 ```
 
-### **5.3 Phrase Structure**
+### 5.3 Phrase Structure
 
 The discrepancy between the formal definition of the range of `decomp:correspondsTo` in Section 5.2 of the guidelines and the use of `synsem:SyntacticFrame` as a value in Section 5.3 suggests that a less restrictive constraint should be adopted, excluding only the use of literal values.
 
 No constraints are introduced regarding cardinality, domain, component ordering, cyclicity, component reuse, or the overall decomposition structure, thus allowing authors of lexical resources to represent such information at different levels of granularity. No SHACL-SPARQL constraints are introduced.
 
-#### **Expected Results and Limitations**
+#### Expected Results and Limitations
 
-|Situation|Expected Result (decomp only)|
-|---|---|
-|Entry without a decomposition|No finding|
-|Subterm belonging to an incompatible class|Violation|
-|Constituent belonging to an incompatible class|Violation|
-|`correspondsTo` with a literal value|Violation|
-|`correspondsTo` with an IRI or blank node|No finding|
-|Components without ordering or an explicit correspondence|No finding|
+| Situation                                                 | Expected Result (decomp only) |
+| --------------------------------------------------------- | ----------------------------- |
+| Entry without a decomposition                             | Conforms                      |
+| Subterm belonging to an incompatible class                | Violation                     |
+| Constituent belonging to an incompatible class            | Violation                     |
+| `correspondsTo` with a literal value                      | Violation                     |
+| `correspondsTo` with an IRI or blank node                 | Conforms                      |
+| Components without ordering or an explicit correspondence | Conforms                      |
 
 The results are expected outcomes and have not been verified using a SHACL engine. The decomp OWL file has not been independently verified.
 
 ## 6. Variation & Translation (vartrans)
 
-Si adotta un profilo minimale, limitato alla correttezza strutturale delle relazioni e alla distinzione tra entrate, sensi e concetti lessicali. Tutti i vincoli sono espressi in SHACL Core con severità `sh:Violation`.
+As in the previous two sections a minimal profile is adopted, limited to the structural correctness of relationships and the distinction between lexical entries, lexical senses, and lexical concepts. All constraints are expressed in SHACL Core with severity `sh:Violation`.
 
 ### 6.1 Lexico-Semantic Relations
 
-Si verificano i codomini delle relazioni dirette e la natura binaria delle relazioni reificate. I percorsi alternativi comprendono le sottoproprietà esplicite del modulo senza richiedere inferenze. Non si impongono cardinalità separate per `source`, `target` o `category`, né la presenza di una categoria.
+The ranges of direct relationships and the binary nature of reified relationships are checked. The alternative paths include the explicit subproperties of the module without requiring inference. No separate cardinality constraints are imposed on `source`, `target`, or `category`, nor is the presence of a category required.
 
 ```turtle
 @prefix vartrans: <http://www.w3.org/ns/lemon/vartrans#> .
@@ -913,21 +913,21 @@ Si verificano i codomini delle relazioni dirette e la natura binaria delle relaz
     ] .
 ```
 
-### 6.2 Translation
+### **6.2 Translation**
 
-#### 6.2.1 Translation as shared reference
+#### **6.2.1 Translation as Shared Reference**
 
-Non si introducono ulteriori vincoli rispetto al modulo Core. La condivisione di un riferimento non richiede una relazione di traduzione esplicita.
+No additional constraints are introduced beyond those of the Core module. Sharing a reference does not require an explicit translation relationship.
 
-#### 6.2.2 Translation as a relation between lexical senses
+#### **6.2.2 Translation as a Relation Between Lexical Senses**
 
-I vincoli della sezione 6.1 includono già `vartrans:translation` e `vartrans:Translation`. Non si verifica che le entrate appartengano a lingue differenti, né si impone la condivisione di un riferimento ontologico.
+The constraints in Section 6.1 already include `vartrans:translation` and `vartrans:Translation`. It is not checked whether the entries belong to different languages, nor is the sharing of an ontological reference required.
 
-#### 6.2.3 Translatable As
+#### **6.2.3 Translatable As**
 
-Si verifica esclusivamente il codominio, senza richiedere triple simmetriche esplicite o relazioni tra sensi.
+Only the range is checked, without requiring explicit symmetric triples or relationships between senses.
 
-```turtle
+```
 <LexicalEntryShape>
     sh:property [
         sh:path vartrans:translatableAs ;
@@ -937,11 +937,11 @@ Si verifica esclusivamente il codominio, senza richiedere triple simmetriche esp
     ] .
 ```
 
-#### 6.2.4 Translation Set
+#### **6.2.4 Translation Set**
 
-Si verifica il tipo delle traduzioni raggruppate, senza imporre cardinalità minime o informazioni di provenienza.
+The type of the grouped translations is checked, without imposing minimum cardinalities or provenance information.
 
-```turtle
+```
 <TranslationSetShape> a sh:NodeShape ;
     sh:targetClass vartrans:TranslationSet ;
     sh:property [
@@ -952,39 +952,39 @@ Si verifica il tipo delle traduzioni raggruppate, senza imporre cardinalità min
     ] .
 ```
 
-#### Risultati attesi e limiti
+#### **Expected Results and Limitations**
 
-| Caso | Risultato atteso |
-| --- | --- |
-| Relazione reificata con due risorse distinte di tipo appropriato | Conforme |
-| Relazione reificata con uno o tre estremi distinti | Violation |
-| Traduzione tra sensi con lo stesso tag di lingua | Nessun vincolo specifico |
-| Categoria letterale | Violation |
-| Categoria assente o multipla | Nessun vincolo specifico |
-| Insieme di traduzioni vuoto | Nessun vincolo specifico |
+|Case|Expected Result|
+|---|---|
+|Reified relation with two distinct resources of appropriate types|Conforms|
+|Reified relation with one or three distinct endpoints|Violation|
+|Translation between senses with the same language tag|No specific constraint|
+|Literal category|Violation|
+|Missing or multiple categories|No specific constraint|
+|Empty translation set|No specific constraint|
 
-Non si introducono warning. I risultati sono attesi, non verificati mediante un motore SHACL. Il file OWL vartrans non è stato verificato separatamente.
+No warnings are introduced. The results are expected outcomes and have not been verified using a SHACL engine. The vartrans OWL file has not been independently verified.
 
-## 7. Metadata (lime)
+## **7. Metadata (lime)**
 
-Prefissi utilizzati:
+Prefixes used:
 
-```turtle
+```
 @prefix sh: <http://www.w3.org/ns/shacl#> .
 @prefix lime: <http://www.w3.org/ns/lemon/lime#> .
 @prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 ```
 
-### 7.1 Lexicon and Lexicon Metadata
+### **7.1 Lexicon and Lexicon Metadata**
 
-Il lessico costituisce una struttura centrale del modello. Si distingue la correttezza dei valori dalla completezza del grafo: l'assenza di `lime:entry` genera un warning, poiché il grafo potrebbe contenere soltanto metadati; i valori presenti devono invece essere entrate lessicali. Si richiede esattamente un valore di `lime:language` per lessico (restrizione formale della sezione 7.1). Per le entrate la lingua è facoltativa; più valori generano un warning aggiuntivo.
+The lexicon constitutes a central structure of the model. A distinction is made between the correctness of values and the completeness of the graph: the absence of `lime:entry` generates a warning, since the graph may contain only metadata; values that are present, however, must be lexical entries. Exactly one value of `lime:language` is required per lexicon (formal restriction specified in Section 7.1). For lexical entries, the language is optional; multiple values generate an additional warning.
 
-Si ammettono `xsd:language` (codominio formale) e `xsd:string` (come negli esempi delle linee guida). La shape linguistica viene applicata anche a ConceptSet e LexicalizationSet, conformemente al dominio dichiarato. Non si richiede l'uso di identificatori esterni mediante Dublin Core, né la tipizzazione esplicita come `void:Dataset`. Il conteggio delle entrate, se presente, deve essere un intero non negativo; il limite inferiore è un requisito aggiuntivo motivato dalla natura del conteggio. Il catalogo linguistico deve essere una risorsa RDF.
+Both `xsd:language` (formal range) and `xsd:string` (as used in the guideline examples) are allowed. The language shape is also applied to ConceptSet and LexicalizationSet, in accordance with the declared domain. The use of external identifiers through Dublin Core is not required, nor is explicit typing as `void:Dataset`. The number of entries, when present, must be a non-negative integer; the lower bound is an additional requirement motivated by the nature of the count. The linguistic catalogue must be an RDF resource.
 
-Si rinvia la verifica della sintassi dei codici linguistici e della coerenza tra lingua del lessico, lingua delle entrate e tag delle forme: occorre considerare sottotag, traslitterazioni ed equivalenze tra codici ISO. Non si confronta il conteggio dichiarato con le triple osservate, che potrebbero rappresentare un'esportazione parziale.
+Verification of the syntax of language codes and consistency between the lexicon language, entry languages, and form tags is deferred, since subtags, transliterations, and equivalences between ISO codes must be taken into account. The declared count is not compared with the observed triples, which may represent a partial export.
 
-```turtle
+```
 <LexiconShape> a sh:NodeShape ;
     sh:targetClass lime:Lexicon ;
     sh:property [ sh:path lime:entry ; sh:minCount 1 ; sh:severity sh:Warning ;
@@ -1013,69 +1013,75 @@ Si rinvia la verifica della sintassi dei codici linguistici e della coerenza tra
 <ConceptSetShape> sh:property <LanguagePropertyShape> .
 ```
 
-### 7.2 Lexicalization Set
+### **7.2 Lexicalization Set**
 
-Per le sezioni 7.2–7.5 si adottano esclusivamente controlli sui valori presenti, senza imporre le cardinalità formali dei dataset collegati. Non si richiede la tipizzazione dei dataset di riferimento esterni. Le statistiche sono validate mediante shape condivise (sezione 7.6).
+For Sections 7.2–7.5, only the values that are present are checked, without imposing the formal cardinalities of the linked datasets. Explicit typing of external reference datasets is not required. Statistics are validated using shared shapes (Section 7.6).
 
-```turtle
+```
 <LexicalizationSetShape> a sh:NodeShape ;
     sh:targetClass lime:LexicalizationSet ;
     sh:property <ReferenceDatasetShape>, <LexiconDatasetShape>, <LanguagePropertyShape> ;
     sh:property [ sh:path lime:lexicalizationModel ; sh:nodeKind sh:BlankNodeOrIRI ; sh:severity sh:Violation ;
         sh:message "A lexicalization model must be an RDF resource." ] .
+
 <ReferenceDatasetShape> a sh:PropertyShape ;
     sh:path lime:referenceDataset ; sh:nodeKind sh:BlankNodeOrIRI ; sh:severity sh:Violation ;
     sh:message "A reference dataset must be an RDF resource." .
+
 <LexiconDatasetShape> a sh:PropertyShape ;
     sh:path lime:lexiconDataset ; sh:class lime:Lexicon ; sh:severity sh:Violation ;
     sh:message "A lexicon dataset must be a lexicon." .
 ```
 
-### 7.3 Partitions
+### **7.3 Partitions**
 
-Si ammettono entrambi i tipi di partizione, senza imporre la corrispondenza tra il tipo del dataset padre e quello della partizione. Per `resourceType` si verifica soltanto la natura di risorsa RDF, senza richiedere la tipizzazione esplicita come `rdfs:Class` (codominio formale). Non si controllano cicli o completezza.
+Both types of partition are allowed, without requiring correspondence between the type of the parent dataset and that of the partition. For `resourceType`, only its nature as an RDF resource is checked, without requiring explicit typing as `rdfs:Class` (formal range). Cycles and completeness are not checked.
 
-```turtle
+```
 <PartitionPropertyShape> a sh:PropertyShape ;
     sh:path lime:partition ; sh:or ( [ sh:class lime:LexicalizationSet ] [ sh:class lime:LexicalLinkset ] ) ;
     sh:severity sh:Violation ; sh:message "A partition must be a lexicalization set or lexical linkset." .
+
 <ResourceTypePropertyShape> a sh:PropertyShape ;
     sh:path lime:resourceType ; sh:nodeKind sh:BlankNodeOrIRI ; sh:severity sh:Violation ;
     sh:message "A resource type must be an RDF resource." .
+
 <LexicalizationSetShape> sh:property <PartitionPropertyShape>, <ResourceTypePropertyShape> .
 <LexicalLinksetShape> sh:property <PartitionPropertyShape>, <ResourceTypePropertyShape> .
 ```
 
-### 7.4 Lexical Linkset
+### **7.4 Lexical Linkset**
 
-Si verificano i valori dei collegamenti ai dataset e delle statistiche, senza imporre la presenza dei collegamenti né la tipizzazione esplicita come `void:Linkset`.
+The values of dataset links and statistics are checked, without requiring the presence of links or explicit typing as `void:Linkset`.
 
-```turtle
+```
 <LexicalLinksetShape> a sh:NodeShape ;
     sh:targetClass lime:LexicalLinkset ;
     sh:property <ReferenceDatasetShape>, <ConceptualDatasetShape> .
+
 <ConceptualDatasetShape> a sh:PropertyShape ;
     sh:path lime:conceptualDataset ; sh:class ontolex:ConceptSet ; sh:severity sh:Violation ;
     sh:message "A conceptual dataset must be a concept set." .
+
 <ConceptSetShape> sh:property [ sh:path lime:concepts ; sh:datatype xsd:integer ; sh:minInclusive 0 ;
     sh:severity sh:Violation ; sh:message "The number of concepts must be a non-negative integer." ] .
 ```
 
-### 7.5 Conceptualization Set
+### **7.5 Conceptualization Set**
 
-Si riutilizzano i vincoli sui dataset collegati, senza cardinalità obbligatorie.
+The constraints on linked datasets are reused, without mandatory cardinalities.
 
-```turtle
+```
 <ConceptualizationSetShape> a sh:NodeShape ;
     sh:targetClass lime:ConceptualizationSet ;
     sh:property <LexiconDatasetShape>, <ConceptualDatasetShape> .
 ```
 
-### 7.6 Formal definition of properties
+### **7.6 Formal Definition of Properties**
 
-Si raggruppano le proprietà statistiche secondo il tipo di dato dichiarato. La non negatività è un requisito aggiuntivo. Non si verificano le formule, i denominatori o la corrispondenza con i dati effettivi. I percorsi alternativi rendono le shape compatte, ma il report può identificare il percorso anziché il singolo predicato.
+Statistical properties are grouped according to their declared datatypes. Non-negativity is an additional requirement. Formulas, denominators, and correspondence with the actual data are not checked. Alternative paths make the shapes more compact, but the report may identify the path rather than the individual predicate.
 
-```turtle
+```
 <LexicalStatisticsShape> a sh:NodeShape ;
     sh:targetClass lime:LexicalizationSet, lime:LexicalLinkset, lime:ConceptualizationSet ;
     sh:property [ sh:path [ sh:alternativePath ( lime:lexicalEntries lime:references lime:lexicalizations lime:concepts lime:links lime:conceptualizations ) ] ;
@@ -1086,23 +1092,22 @@ Si raggruppano le proprietà statistiche secondo il tipo di dato dichiarato. La 
         sh:message "Lexical statistics expressed as decimals must be non-negative decimals." ] .
 ```
 
-### 7.7 Publication Scenarios
+### **7.7 Publication Scenarios**
 
-Non si introducono ulteriori shape: gli scenari di pubblicazione motivano la scelta di non imporre la completezza dei metadati e di non verificare statistiche rispetto a grafi potenzialmente parziali.
+No additional shapes are introduced: the publication scenarios motivate the decision not to impose metadata completeness or validate statistics against potentially partial graphs.
 
-| Caso | Risultato atteso |
-| --- | --- |
-| Lessico senza entry | Warning |
-| Valore entry di tipo errato | Violation |
-| Lessico senza lingua o con più lingue | Violation |
-| Lingua come stringa o xsd:language | Conforme rispetto al tipo |
-| Entrata senza lingua | Nessun vincolo specifico |
-| Entrata con più lingue | Warning |
-| Statistica negativa | Violation |
-| Dataset specializzato senza metadati | Nessun vincolo specifico |
+|Case|Expected Result|
+|---|---|
+|Lexicon without entries|Warning|
+|Entry value of an incorrect type|Violation|
+|Lexicon without a language or with multiple languages|Violation|
+|Language represented as a string or `xsd:language`|Conforms with respect to the datatype|
+|Entry without a language|No specific constraint|
+|Entry with multiple languages|Warning|
+|Negative statistic|Violation|
+|Specialized dataset without metadata|No specific constraint|
 
-I risultati sono attesi, non verificati mediante un motore SHACL. Il file OWL lime non è stato verificato separatamente.
-
+The results are expected outcomes and have not been verified using a SHACL engine. The lime OWL file has not been independently verified.
 ## 8. Linguistic Description
 
 *Esclusa dall’analisi sistematica.*
