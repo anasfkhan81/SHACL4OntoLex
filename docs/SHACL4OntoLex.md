@@ -411,19 +411,6 @@ No independent domain constraints are introduced, nor is the explicit assertion 
 
 ### 3.5 Usage
 
-#### Specifica formale e provenienza del vincolo
-
-La proprietà `ontolex:usage` è definita come `owl:ObjectProperty`, con dominio `ontolex:LexicalSense` e codominio `rdfs:Resource`. Non sono previste restrizioni di cardinalità. Il vincolo deriva dalla specifica formale OWL e integra la shape già definita per i sensi lessicali.
-
-#### Motivazione
-
-La proprietà `ontolex:usage` permette di arricchire la rappresentazione di un senso lessicale mediante informazioni relative alle condizioni d’uso, al registro linguistico, alle connotazioni e alle sfumature di significato che non sono necessariamente rappresentate nell’ontologia di riferimento. Due entrate lessicali possono infatti riferirsi alla stessa entità ontologica pur presentando differenze significative dal punto di vista semantico o pragmatico.
-
-Le linee guida non prescrivono una particolare modalità di rappresentazione delle condizioni d’uso. Queste possono essere descritte mediante espressioni in linguaggio naturale oppure attraverso risorse appartenenti a vocabolari controllati o ad altre ontologie.
-
-Il vincolo SHACL proposto si limita pertanto a verificare che il valore della proprietà sia un IRI o un nodo anonimo, in conformità con la sua definizione come proprietà oggetto. Non vengono introdotti ulteriori vincoli relativi alla struttura interna, alla tipizzazione o alla cardinalità delle risorse associate.
-### 3.5 Usage
-
 #### Formal Specification and Constraint Provenance
 
 The property `ontolex:usage` is defined as an `owl:ObjectProperty`, with `ontolex:LexicalSense` as its domain and `rdfs:Resource` as its range. No cardinality restrictions are specified. The constraint derives from the formal OWL specification and complements the shape already defined for lexical senses.
@@ -482,41 +469,42 @@ Non-conforming example, with a literal usage
     ontolex:usage "Colloquial"@en .
 ```
 
-#### Risultati attesi
+#### Expected Results
 
-| Caso | Esito rispetto al solo vincolo di questa sezione |
-| --- | --- |
-| Nessuna informazione relativa all’uso | Conforme |
-| Una o più risorse associate | Conforme |
-| Valore costituito da un IRI | Conforme |
-| Valore costituito da un nodo anonimo | Conforme |
-| Valore costituito da un letterale | Violazione |
-| Risorsa priva di tipo esplicito | Conforme |
-| Risorsa priva di `rdf:value` | Conforme |
-| Descrizione testuale della risorsa priva di indicazione della lingua | Conforme |
 
-#### Decisioni e limiti
+| Case                                                                 | Outcome with respect to the constraint in this section alone |
+| -------------------------------------------------------------------- | ------------------------------------------------------------ |
+| No information relating to usage                                     | Conforms                                                     |
+| One or more associated resources                                     | Conforms                                                     |
+| Value consisting of an IRI                                           | Conforms                                                     |
+| Value consisting of a blank node                                     | Conforms                                                     |
+| Value consisting of a literal                                        | Violation                                                    |
+| Resource without an explicit type                                    | Conforms                                                     |
+| Resource without `rdf:value`                                         | Conforms                                                     |
+| Textual description of the resource without a language specification | Conforms                                                     |
 
-Non si introducono vincoli autonomi sul dominio, né si impone l’utilizzo di un vocabolario specifico. La conformità al vincolo non garantisce la correttezza linguistica delle informazioni relative alle condizioni d’uso né la loro pertinenza rispetto al senso lessicale. La verifica di tali aspetti richiederebbe conoscenze linguistiche aggiuntive ed eventualmente vincoli specifici per i vocabolari utilizzati. Gli esempi illustrano esclusivamente il vincolo di questa sezione, non la conformità complessiva a `LexicalSenseShape`. I risultati sono attesi e non ancora verificati sperimentalmente.
+#### Decisions and Limitations
+
+No independent constraints are introduced on the domain, nor is the use of any specific vocabulary required. Compliance with this constraint does not guarantee the linguistic correctness of the information relating to the conditions of use, or its relevance to the lexical meaning. Verifying these aspects would require additional linguistic knowledge and, potentially, specific constraints for the vocabularies being used.
 
 ### 3.6 Lexical Concept
 
-#### Specifica e motivazione
+#### Specification and Rationale
 
-La classe `ontolex:LexicalConcept` (sottoclasse di `skos:Concept` e `semiotics:Meaning`) permette di distinguere la rappresentazione del significato lessicale dal riferimento a un'entità ontologica. Tale distinzione risulta particolarmente rilevante nella lessicografia digitale e nella rappresentazione di risorse onomasiologiche, quali i wordnet.
+The class `ontolex:LexicalConcept` (a subclass of `skos:Concept`) makes it possible to "express the fact that a certain lexical entry evokes a certain mentalconcept". As stated in Section 3.6 of the CR, the class "represents _a mental abstraction, concept or unit of thought that can be lexicalized by a given collection of senses_" This distinction is particularly relevant in digital lexicography and in the representation of onomasiological resources, such as wordnets.
 
-| Proprietà | Dominio | Codominio |
-| --- | --- | --- |
-| `ontolex:evokes` | LexicalEntry | LexicalConcept |
-| `ontolex:isEvokedBy` | LexicalConcept | LexicalEntry |
-| `ontolex:lexicalizedSense` | LexicalConcept | LexicalSense |
-| `ontolex:isLexicalizedSenseOf` | LexicalSense | LexicalConcept |
-| `ontolex:concept` | Resource | LexicalConcept |
-| `ontolex:isConceptOf` | LexicalConcept | Resource |
+|Property|Domain|Range|
+|---|---|---|
+|`ontolex:evokes`|LexicalEntry|LexicalConcept|
+|`ontolex:isEvokedBy`|LexicalConcept|LexicalEntry|
+|`ontolex:lexicalizedSense`|LexicalConcept|LexicalSense|
+|`ontolex:isLexicalizedSenseOf`|LexicalSense|LexicalConcept|
+|`ontolex:concept`|Resource|LexicalConcept|
+|`ontolex:isConceptOf`|LexicalConcept|Resource|
 
-I vincoli verificano i codomini delle sei proprietà (provenienza: OWL; severità: `sh:Violation`). Non si richiede che ogni concetto lessicale sia associato a un'entrata, a un senso o a un referente ontologico. Si possono così rappresentare inventari concettuali indipendentemente dalle loro lessicalizzazioni, risorse in fase di costruzione e lacune lessicali.
+The constraints validate the ranges of the six properties (provenance: OWL; severity: `sh:Violation`). It is not required that every lexical concept be associated with an entry, a sense, or an ontological referent. This makes it possible to represent conceptual inventories independently of their lexicalizations, resources under development, and lexical gaps.
 
-Non si richiede la materializzazione della catena `ontolex:sense` / `ontolex:isLexicalizedSenseOf`, dalla quale si può inferire `ontolex:evokes`, né delle proprietà inverse. Il vincolo originale su `evokes` viene mantenuto, ma la severità passa da warning a violation.
+The materialization of the `ontolex:sense` / `ontolex:isLexicalizedSenseOf` chain, from which `ontolex:evokes` can be inferred, is not required, nor is the materialization of inverse properties. The original constraint on `evokes` is retained, but its severity is raised from warning to violation.
 
 #### Shapes
 
@@ -579,14 +567,13 @@ Non si richiede la materializzazione della catena `ontolex:sense` / `ontolex:isL
         sh:severity sh:Violation ;
     ] .
 ```
+### ConceptSet: Discrepancy in the Formal Specification
 
-#### ConceptSet: discrepanza nella specifica formale
+The equivalence axiom in the provided OWL specification (and in the CR in Section 3.6) is `skos:inScheme min 1 ontolex:LexicalConcept`. However, the direction of the relationship illustrated in the CR examples requires the inverse property: it is the concept that belongs to the scheme, not vice versa. The guidelines also indicate `void:Dataset` as a superclass, an axiom that is absent from the class definition in the provided OWL file.
 
-L'assioma di equivalenza nella specifica OWL fornita è `skos:inScheme min 1 ontolex:LexicalConcept`. Tuttavia, la direzione della relazione illustrata negli esempi delle linee guida richiede l'inversa della proprietà: è il concetto ad appartenere allo schema, non viceversa. Le linee guida indicano inoltre `void:Dataset` come superclasse, assioma non presente nella definizione della classe nel file OWL fornito.
+The interpretation suggested by the natural-language description and RDF examples is therefore preferred over a literal reproduction of the OWL axiom. The constraint corresponds to the restriction `inverse skos:inScheme min 1 ontolex:LexicalConcept`. The use of `sh:inversePath` makes it possible to identify the concepts belonging to the set, while `sh:qualifiedMinCount` verifies that at least one of them is a lexical concept, without excluding other types of members. Provenance: corrective interpretation of the guidelines and the OWL axiom; severity: `sh:Violation`.
 
-Si privilegia quindi l'interpretazione suggerita dalla descrizione in linguaggio naturale e dagli esempi RDF, anziché riprodurre letteralmente l'assioma OWL. Il vincolo corrisponde alla restrizione `inverse skos:inScheme min 1 ontolex:LexicalConcept`. L'utilizzo di `sh:inversePath` permette di individuare i concetti appartenenti all'insieme, mentre `sh:qualifiedMinCount` verifica che almeno uno sia un concetto lessicale senza escludere altri tipi di membri. Provenienza: interpretazione correttiva delle linee guida e dell'assioma OWL; severità: `sh:Violation`.
-
-```turtle
+```
 <ConceptSetShape> a sh:NodeShape ;
     sh:targetClass ontolex:ConceptSet ;
     sh:property [
@@ -600,31 +587,32 @@ Si privilegia quindi l'interpretazione suggerita dalla descrizione in linguaggio
     ] .
 ```
 
-#### Esempi e risultati attesi
+#### Examples and Expected Results
 
-```turtle
+```
 :conceptLexicon a ontolex:ConceptSet .
 :consumption1 a ontolex:LexicalConcept ;
     skos:inScheme :conceptLexicon .
 ```
 
-Questo esempio soddisfa il vincolo di appartenenza. Un insieme privo di concetti lessicali genera invece una violazione.
+This example satisfies the membership constraint. A set containing no lexical concepts, on the other hand, generates a violation.
 
-| Caso | Risultato atteso |
-| --- | --- |
-| Concetto senza entrate, sensi o referenti | Conforme |
-| Entrata che evoca più concetti | Conforme |
-| Concetto lessicalizzato da più sensi | Conforme |
-| Letterale come valore di `evokes` o `isConceptOf` | Violazione |
-| Classe errata del valore di `lexicalizedSense` | Violazione |
-| ConceptSet senza concetti lessicali | Violazione |
-| ConceptSet con concetti lessicali e altri membri | Conforme |
-| Concetto lessicale senza ConceptSet | Conforme |
+| Case                                               | Expected Result |
+| -------------------------------------------------- | --------------- |
+| Concept with no entries, senses, or referents      | Conforms        |
+| Entry that evokes multiple concepts                | Conforms        |
+| Concept lexicalized by multiple senses             | Conforms        |
+| Literal as the value of `evokes` or `isConceptOf`  | Violation       |
+| Incorrect class of the value of `lexicalizedSense` | Violation       |
+| ConceptSet with no lexical concepts                | Violation       |
+| ConceptSet with lexical concepts and other members | Conforms        |
+| Lexical concept with no ConceptSet                 | Conforms        |
 
-#### Decisioni e limiti
+#### **Decisions and Limitations**
 
-Si mantiene il warning della sezione 3.4 per i sensi privi di referente ontologico anche quando sono associati a un concetto lessicale: le due relazioni non sono intercambiabili nella specifica OntoLex. Non si impongono definizioni SKOS, asserzioni esplicite delle superclassi o ulteriori vincoli sul dominio. La validazione generale di SKOS rimane fuori ambito. La discrepanza relativa a ConceptSet evidenzia come la definizione di vincoli possa contribuire all'individuazione di possibili incongruenze nella specifica ontologica. I risultati sono attesi, non ancora verificati mediante un motore SHACL.
+The warning from Section 3.4 for senses lacking an ontological referent is retained, even when they are associated with a lexical concept: the two relationships are not interchangeable in the OntoLex specification. No SKOS definitions, explicit superclass assertions, or additional domain constraints are imposed. General SKOS validation remains outside the scope of this work.
 
+The discrepancy concerning ConceptSet illustrates how constraint definition can contribute to identifying potential inconsistencies in the ontological specification. 
 ## 4. Syntax and Semantics (synsem)
 
 **Stato:** vincoli concordati; verifica sperimentale da effettuare.
